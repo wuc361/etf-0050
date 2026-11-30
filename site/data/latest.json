@@ -1,6 +1,6 @@
 {
   "project": "0050 AI Forecast",
-  "generated_at_utc": "2026-11-30T02:58:50+00:00",
+  "generated_at_utc": "2026-11-30T03:29:26+00:00",
   "data_as_of": "2026-11-27",
   "latest_close": 92.4,
   "price_validation": {
@@ -19,13 +19,13 @@
   "forecasts": {
     "1d": {
       "direction": "UP",
-      "up_probability": 0.780453,
-      "down_probability": 0.219547,
+      "up_probability": 0.772407,
+      "down_probability": 0.227593,
       "backtest": {
         "accuracy": 0.6941896024464832,
         "balanced_accuracy": 0.6912701386286999,
         "up_recall": 0.7647058823529411,
-        "brier_score": 0.19511067129595214,
+        "brier_score": 0.19511067129595216,
         "majority_baseline_accuracy": 0.5198776758409785,
         "accuracy_lift_vs_baseline": 0.17431192660550465,
         "base_rate": 0.5198776758409785,
@@ -36,13 +36,13 @@
     },
     "2d": {
       "direction": "UP",
-      "up_probability": 0.641174,
-      "down_probability": 0.358826,
+      "up_probability": 0.630932,
+      "down_probability": 0.369068,
       "backtest": {
         "accuracy": 0.5638406537282942,
         "balanced_accuracy": 0.5559109692279032,
         "up_recall": 0.6222627737226277,
-        "brier_score": 0.2459221018335015,
+        "brier_score": 0.24592210183559465,
         "majority_baseline_accuracy": 0.5597548518896833,
         "accuracy_lift_vs_baseline": 0.0040858018386108474,
         "base_rate": 0.5597548518896833,
@@ -53,13 +53,13 @@
     },
     "3d": {
       "direction": "UP",
-      "up_probability": 0.599948,
-      "down_probability": 0.400052,
+      "up_probability": 0.597717,
+      "down_probability": 0.402283,
       "backtest": {
         "accuracy": 0.5516888433981576,
         "balanced_accuracy": 0.5311579307982186,
         "up_recall": 0.6714285714285714,
-        "brier_score": 0.25442932458802475,
+        "brier_score": 0.2544293245895096,
         "majority_baseline_accuracy": 0.5731832139201638,
         "accuracy_lift_vs_baseline": -0.0214943705220062,
         "base_rate": 0.5731832139201638,
@@ -71,13 +71,13 @@
   },
   "opening_gap_forecast": {
     "direction": "UP",
-    "up_probability": 0.87085,
-    "down_probability": 0.12915,
+    "up_probability": 0.870835,
+    "down_probability": 0.129165,
     "backtest": {
       "accuracy": 0.7737003058103975,
       "balanced_accuracy": 0.7716017474821584,
       "up_recall": 0.8104448742746615,
-      "brier_score": 0.1493005211810714,
+      "brier_score": 0.14930052118184087,
       "majority_baseline_accuracy": 0.527013251783894,
       "accuracy_lift_vs_baseline": 0.24668705402650348,
       "base_rate": 0.527013251783894,
@@ -136,7 +136,7 @@
       "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
       "fetched_rows": 2156,
       "stored_rows": 384,
-      "updated_at_taipei": "2026-11-30T10:58:57+08:00",
+      "updated_at_taipei": "2026-11-30T11:29:34+08:00",
       "errors": []
     },
     "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
@@ -148,12 +148,12 @@
     "total_features": 93,
     "signal_consensus": 1.0,
     "model_probabilities": {
-      "Logistic Regression": 0.5893692471896739,
-      "Random Forest": 0.7804530418078628,
-      "Extra Trees": 0.824938561799641
+      "Logistic Regression": 0.6142567233017207,
+      "Random Forest": 0.7724065596498475,
+      "Extra Trees": 0.8166671393481163
     },
     "historical_balanced_accuracy": 0.6849818908455101,
-    "historical_brier_score": 0.19615317579664593,
+    "historical_brier_score": 0.19615317579664596,
     "historical_test_count": 981,
     "label": "可信度需搭配資料品質、模型一致性及樣本外回測解讀；非獲利保證"
   },
@@ -169,7 +169,7 @@
         "name": "Logistic Regression",
         "accuracy": 0.6320081549439348,
         "balanced_accuracy": 0.630410890470838,
-        "brier_score": 0.22425778487769402,
+        "brier_score": 0.22425778409418262,
         "n_test": 981,
         "majority_baseline_accuracy": 0.5198776758409785
       },
@@ -177,7 +177,7 @@
         "name": "Random Forest",
         "accuracy": 0.6880733944954128,
         "balanced_accuracy": 0.6849818908455101,
-        "brier_score": 0.19615317579664593,
+        "brier_score": 0.19615317579664596,
         "n_test": 981,
         "majority_baseline_accuracy": 0.5198776758409785
       },
@@ -14595,8 +14595,8 @@
   ],
   "forecast": {
     "direction": "UP",
-    "up_probability": 0.780453,
-    "down_probability": 0.219547,
+    "up_probability": 0.772407,
+    "down_probability": 0.227593,
     "target_session": "下一個台灣交易日（未接官方交易日曆）"
   },
   "backtest": {
@@ -14642,12 +14642,12 @@
       },
       {
         "name": "台積電",
-        "latest_return": 0.020642,
+        "latest_return": 0.029817,
         "tone": "偏多"
       },
       {
         "name": "台灣加權指數",
-        "latest_return": 0.024911,
+        "latest_return": 0.032354,
         "tone": "偏多"
       },
       {
@@ -14657,7 +14657,7 @@
       },
       {
         "name": "美元兌新台幣",
-        "latest_return": 9.4e-05,
+        "latest_return": 0.000307,
         "tone": "偏多"
       },
       {
@@ -14677,31 +14677,29 @@
       }
     ],
     "news": {
-      "generated_at_utc": "2026-11-30T02:59:55+00:00",
+      "generated_at_utc": "2026-11-30T03:31:05+00:00",
       "method": "Google News RSS 標題關鍵字初步分類；非語意模型、非投資建議",
       "international": {
-        "tone": "偏空",
-        "keyword_score": -1,
-        "article_count": 10,
+        "tone": "偏多",
+        "keyword_score": 1,
+        "article_count": 9,
         "items": [
-          {
-            "category": "國際市場",
-            "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks - The Motley Fool",
-            "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWF5VVVlSlhsRnhFR0ZEQ0lUOE52N29TVDdsdTdlMHowX1FsOHBYYUhsTy1MbGUwdkpWaXdWYjFzVmZOZnpGbmctMDhLamJuVGctdmFLaC1zb3A5UVJGRXpSaE0zd1hwXzdDN1BhdTkzQUpETmNxQkwtMEtoRWdjeTBUNTNkYW1ud0NTSU5lS0hKM2xFcmVVX0RaMkV6TDJkNTBvdE9mZGZyRkxyT1daQkJtbnR1RmtoZmlrby1XV3NhdzBCdkZpWk8wTVZZcmhvOXhEU0R4RW5IODZRZTR5RHhBNFJjZldpVlpDc3dQUzVpdW9lc29IUVFxUDdfamI4?oc=5",
-            "source": "The Motley Fool",
-            "published_at": "2026-11-28T23:33+00:00",
-            "keyword_score": -1,
-            "positive_terms": [],
-            "negative_terms": [
-              "war"
-            ]
-          },
           {
             "category": "國際市場",
             "title": "What the Dec. 4 US jobs report could change for Bitcoin - Crypto News",
             "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNVVIRlRSdjVGWlRzOGNTaUN5YnhOZHhIMVV3bUJ2cG5NZXB6aXhIQVZEMlFZV04tNEl6QThtaWZiSE9xTEtCNEg3RVZTSmtaUEViNVBTVFRDeHFJSWM2Mmk3ZE5QTkR2MmpxTmJmTTNPZlV1SVNSaV9YeGFoRnF2ZQ?oc=5",
             "source": "Crypto News",
             "published_at": "2026-11-28T20:11+00:00",
+            "keyword_score": 0,
+            "positive_terms": [],
+            "negative_terms": []
+          },
+          {
+            "category": "國際市場",
+            "title": "Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months as AI Stocks Rebound - The Motley Fool",
+            "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2lOTVBlRXZFWDg2SUQ0MDVYejFLUUxDQUNXSEx4b2EwU2ppMThRMHpEbE4xejFXeDUwcGp5eWVrd3NtVl95NV84STE5d3hfTGt5N0dSNWFQR1pSbmVKRjNHekhwZ3lSZ2hrUG56YkpIRlNvMThPMV96VDVMZ1BhMlpFX2kzVjBISW00ZEIyZnY3R1BIVFpnYlpxZTZwZmVUY3k0aWZfVkx2Y1haVzBvTzl2ZGtMWGdlS1dkdlNJX0pVUnlPWVF6bFZOQTFvRDRFN2toWjZ2eWtNcWNMdTBSVDd3?oc=5",
+            "source": "The Motley Fool",
+            "published_at": "2026-11-27T21:30+00:00",
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
@@ -14742,20 +14740,22 @@
           },
           {
             "category": "國際市場",
-            "title": "Russell 2000 Today: Fed's Williams Keeps Hikes in Play - Admirals",
-            "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3JHZ1FLZzZyMXlrdkFfckwtbTEwUDg3MW1LZmhRa3hsdGNZSTN1b21uS0F5ZVBLOVpiTmpCSUVNOExEdk5PSjdQdEoyVFIxWFdrNi03UDh2TWJ4U3FHTFNDc1cydzZ6OTlhWkQ0SFp2d0w2dUVDYlRXYjdSeEhvUHo0QXFHUE9tY0JMMDlUWQ?oc=5",
-            "source": "Admirals",
-            "published_at": "2026-11-25T10:49+00:00",
-            "keyword_score": 0,
-            "positive_terms": [],
+            "title": "AI doubts and rate pressures shake US stock market rally - Chosunbiz",
+            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWWRBbXlkYjVPc2dHRHhPR1lxUk9mb0xMbm1lTkdqY3dtaG5YYnNxcThhV2loTzh5aEJrbUdIRzdnTzZCektHUFRvOXdRSThaNGdueHRJODNvcmNIVWtrMXZuNGF4QXY2dTM3TWFrWUpUNUU4dVIxZzhSRFhjVUg4WV9GcGZFV0Jq0gGcAUFVX3lxTE8xcnRkY0ZQZVhOLWhQRG5KaWh5a21QSjktVXAtTC1WT1BxU2hJWnEwdGY3R2J3eWp4cGw4QTZFdll3dXdmNGtYcFFVa2trNjA0RG55TjY2UG1DUF9wZmFKbnVCdTc1VkNhOVBHQ196REMzTWZMNHJKb0lOS0xqMWJtTi1Hc1RMdDFPQVJlRVpxLXZaVjlZTHVsN2R0WQ?oc=5",
+            "source": "Chosunbiz",
+            "published_at": "2026-11-23T01:24+00:00",
+            "keyword_score": 1,
+            "positive_terms": [
+              "rally"
+            ],
             "negative_terms": []
           }
         ]
       },
       "domestic": {
         "tone": "偏空",
-        "keyword_score": -4,
-        "article_count": 6,
+        "keyword_score": -5,
+        "article_count": 7,
         "items": [
           {
             "category": "台灣市場",
@@ -14807,23 +14807,25 @@
           },
           {
             "category": "台灣市場",
-            "title": "台幣匯率升值、貶值對台股有什麼影響？從歷史數據看懂外資動向與受惠股｜豐雲學堂2026 年 11 月 - 永豐金證券",
-            "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOUTBDWGZhZk4zcTlnVnREbGZ5UFplSG9RRl9ISFMyMC1DN0tyWjU3TGpUMTlvTzg5UF9uZjBRYzNBYzY0QXVnQmRydk9NcDhac0VhOGZqZ1UtWkpxVnQzVDJvWXBCeHRBQjlQWjRWZFNGM1pzejd3RDVNaWFwcXVVUXZYYmRhX0FWbjdmbTAzaWlkUThDQzB5MjRvMU93b3hHWElRVU5PNDJiT0oxNDRad3lQdHVuT0xTT19TbnRhZ2hlcXBleFJVQWtsUnExeEdpZXpkRm9QZS1FMnpIODV6cEVJM094Ul80NHFrUXpwdkVvVmlYT043dm8tbXRSRUIwQkJ3MFRCWGQzbnBoeTdlSms0Q0pZa0c2SzdIaW42VGpTeGFZbHVGQU0xaTJzSHVMVHRSeVVHMEVrVExIa0tMT3FMdHE1UE43bFRhNk5FdTZpbkxtc0M5NjhjckZGQWs3R1JGaWQtU2kxMGtsWVg1WWlFLXZ1aDhWc1piUVN4a2ZBUTZvQzlPMzhUc3BrOXluRzZxenZaM09US3dxV1JzSC1zNU52c19qVjd3VnhJYUx0U2JHZkVJYTlUclFobG5BX3BROHFtRGR2cnlMN014c29sRVhPVU03Xzh2cmc5cXJPakZvdkFBSFI5ZGNOQzJoNlE?oc=5",
+            "title": "加權指數重挫 1,926 點，創歷史第 6 大紀錄！股災 3 大潛在原因、重災區與避風港一次看｜股市話題 - 永豐金證券",
+            "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQVERtdnRSd0NLY0RscnhJcnZCcFhNeVVoRW1TOTZKLWRDWVRZbFdMV2lxWmJfMGJzZnNoNHlJQ3ZXR1VqY2RodG5BQ2dZNDktc0ZoRXFlT2Z3ZU82TmFpOEZnNVVLTGN2X05xZjYtWTY3MW9CMzJjX2o0VEpwZE04WUlBdW5qUkFTQnhCNnd0SVY0WTdIU00xcmp4MUwzb21ITnN4OVNUbDBlTlNQSEVCUlV2T0htcmNHbGxkd2FuQjVaOGFBMFppUTl1YTk4bm5aNUszQnlwT0dIQnlOcy04NmZMbnVMSVhmZWRBWEZIaERxVGxPcGMzcXZtMDdDVUdsLTZ5MnBqODcySmZkcXBmSDhrQi1kUDlaVzRMMHlaOVIteWdwUVZId191dFhBYXZGbHIwejR6V1dJbmJFQnF1elJwNngxd1Q2MGV4WkpsYzFvVjc3b2xXaGVFOE1BQ2tacFNQRmVfY0tQRUVxTEhJZjQ5ZGZ3LVJBXzBWckZTT0syS2hDLUFNMHIwWWNsd3VWQXh1bi1qQ216MEJiaWtfZkE5bXRDMEU0NGEzWXA4X0VCNFNZZVlBMDhQLTZMNEd3WUs1dEJLRWdoRzdSZjZESE9yVnAwS0V1cFZsQnQ3YzZHLXVVb213cTFtdks4SGl4dHNZRmdaeDdVOTlVVnBaVzRyZlliX1pyM1VzTUNaajNnYTlFZEtpTFpOaHo1TkF4RV9RRmVvZzk1NGdmc2VGOEZrYl9BVDg?oc=5",
             "source": "永豐金證券",
-            "published_at": "2026-11-17T06:35+00:00",
+            "published_at": "2026-11-25T09:33+00:00",
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
           },
           {
             "category": "台灣市場",
-            "title": "國安基金護盤助攻 台股早盤強勢反彈站回4萬3 - 公視新聞",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zd2ZlRXdTSGFWM1VlSUFCU2NWaVk1NGdwMEpGdFpEMUo0MW9QZzh4b0dxMW1FR3J5OXp0RDlEQU1wQmE3WlNaMnpvbEVJa1E?oc=5",
-            "source": "公視新聞",
-            "published_at": "2026-11-10T08:00+00:00",
-            "keyword_score": 0,
+            "title": "台股10月下跌5.7%衝擊投資評價 6大壽險共虧48億 - Rti 中央廣播電臺",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9veThTeE10cGhnTjJjeE9leGdGZUZwU0FaV09UdnhYTzBxR3UwMjEzYy1KUXBGVXBkakMtRXlkaVhVd1d2alEzMHEzSWZZa3h6eVBCQnRMY0M?oc=5",
+            "source": "Rti 中央廣播電臺",
+            "published_at": "2026-11-16T08:00+00:00",
+            "keyword_score": -1,
             "positive_terms": [],
-            "negative_terms": []
+            "negative_terms": [
+              "下跌"
+            ]
           }
         ]
       },
@@ -14857,18 +14859,6 @@
       "items": [
         {
           "category": "國際市場",
-          "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWF5VVVlSlhsRnhFR0ZEQ0lUOE52N29TVDdsdTdlMHowX1FsOHBYYUhsTy1MbGUwdkpWaXdWYjFzVmZOZnpGbmctMDhLamJuVGctdmFLaC1zb3A5UVJGRXpSaE0zd1hwXzdDN1BhdTkzQUpETmNxQkwtMEtoRWdjeTBUNTNkYW1ud0NTSU5lS0hKM2xFcmVVX0RaMkV6TDJkNTBvdE9mZGZyRkxyT1daQkJtbnR1RmtoZmlrby1XV3NhdzBCdkZpWk8wTVZZcmhvOXhEU0R4RW5IODZRZTR5RHhBNFJjZldpVlpDc3dQUzVpdW9lc29IUVFxUDdfamI4?oc=5",
-          "source": "The Motley Fool",
-          "published_at": "2026-11-28T23:33+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "war"
-          ]
-        },
-        {
-          "category": "國際市場",
           "title": "What the Dec. 4 US jobs report could change for Bitcoin - Crypto News",
           "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNVVIRlRSdjVGWlRzOGNTaUN5YnhOZHhIMVV3bUJ2cG5NZXB6aXhIQVZEMlFZV04tNEl6QThtaWZiSE9xTEtCNEg3RVZTSmtaUEViNVBTVFRDeHFJSWM2Mmk3ZE5QTkR2MmpxTmJmTTNPZlV1SVNSaV9YeGFoRnF2ZQ?oc=5",
           "source": "Crypto News",
@@ -14883,6 +14873,16 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83NnBhTGI0U3lNNVYzdUpzV3FhYjZTN2IyQ0cwV01ibFg2VjVxVTBqTHRqRXBkbGJQMVlNamF4YW1oNTMyMEFIa3lkdnI4aDdteUhZVlFWM0haT2ZBaDdn0gFkQVVfeXFMT1NiQm5rbDJ1V2FBMURYRGVFMEI1RVBvV2VrcDlwbEdtT0JjUE9FOFduYXdHWGZjWnNjcUlDUGZlb1BFWkdYdXdUb294SEoxUTNURjJFUktFVVFnNVhIYlBZUmdEYw?oc=5",
           "source": "自由財經",
           "published_at": "2026-11-28T06:39+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
+        {
+          "category": "國際市場",
+          "title": "Stock Market Today, Nov. 27: S&P 500 Posts Best Week in 19 Months as AI Stocks Rebound - The Motley Fool",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd2lOTVBlRXZFWDg2SUQ0MDVYejFLUUxDQUNXSEx4b2EwU2ppMThRMHpEbE4xejFXeDUwcGp5eWVrd3NtVl95NV84STE5d3hfTGt5N0dSNWFQR1pSbmVKRjNHekhwZ3lSZ2hrUG56YkpIRlNvMThPMV96VDVMZ1BhMlpFX2kzVjBISW00ZEIyZnY3R1BIVFpnYlpxZTZwZmVUY3k0aWZfVkx2Y1haVzBvTzl2ZGtMWGdlS1dkdlNJX0pVUnlPWVF6bFZOQTFvRDRFN2toWjZ2eWtNcWNMdTBSVDd3?oc=5",
+          "source": "The Motley Fool",
+          "published_at": "2026-11-27T21:30+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
@@ -14970,11 +14970,11 @@
           ]
         },
         {
-          "category": "國際市場",
-          "title": "Russell 2000 Today: Fed's Williams Keeps Hikes in Play - Admirals",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPQ3JHZ1FLZzZyMXlrdkFfckwtbTEwUDg3MW1LZmhRa3hsdGNZSTN1b21uS0F5ZVBLOVpiTmpCSUVNOExEdk5PSjdQdEoyVFIxWFdrNi03UDh2TWJ4U3FHTFNDc1cydzZ6OTlhWkQ0SFp2d0w2dUVDYlRXYjdSeEhvUHo0QXFHUE9tY0JMMDlUWQ?oc=5",
-          "source": "Admirals",
-          "published_at": "2026-11-25T10:49+00:00",
+          "category": "台灣市場",
+          "title": "加權指數重挫 1,926 點，創歷史第 6 大紀錄！股災 3 大潛在原因、重災區與避風港一次看｜股市話題 - 永豐金證券",
+          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQVERtdnRSd0NLY0RscnhJcnZCcFhNeVVoRW1TOTZKLWRDWVRZbFdMV2lxWmJfMGJzZnNoNHlJQ3ZXR1VqY2RodG5BQ2dZNDktc0ZoRXFlT2Z3ZU82TmFpOEZnNVVLTGN2X05xZjYtWTY3MW9CMzJjX2o0VEpwZE04WUlBdW5qUkFTQnhCNnd0SVY0WTdIU00xcmp4MUwzb21ITnN4OVNUbDBlTlNQSEVCUlV2T0htcmNHbGxkd2FuQjVaOGFBMFppUTl1YTk4bm5aNUszQnlwT0dIQnlOcy04NmZMbnVMSVhmZWRBWEZIaERxVGxPcGMzcXZtMDdDVUdsLTZ5MnBqODcySmZkcXBmSDhrQi1kUDlaVzRMMHlaOVIteWdwUVZId191dFhBYXZGbHIwejR6V1dJbmJFQnF1elJwNngxd1Q2MGV4WkpsYzFvVjc3b2xXaGVFOE1BQ2tacFNQRmVfY0tQRUVxTEhJZjQ5ZGZ3LVJBXzBWckZTT0syS2hDLUFNMHIwWWNsd3VWQXh1bi1qQ216MEJiaWtfZkE5bXRDMEU0NGEzWXA4X0VCNFNZZVlBMDhQLTZMNEd3WUs1dEJLRWdoRzdSZjZESE9yVnAwS0V1cFZsQnQ3YzZHLXVVb213cTFtdks4SGl4dHNZRmdaeDdVOTlVVnBaVzRyZlliX1pyM1VzTUNaajNnYTlFZEtpTFpOaHo1TkF4RV9RRmVvZzk1NGdmc2VGOEZrYl9BVDg?oc=5",
+          "source": "永豐金證券",
+          "published_at": "2026-11-25T09:33+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
@@ -14993,10 +14993,10 @@
         },
         {
           "category": "國際市場",
-          "title": "Will gold prices fall or rise? Watch these eight dates - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT21pLWhpR0tjQkhQLWE5NDc4SGNjMjVUdS12eDFpNTZEWEs5UWp3UGxaWVVDVTRSNG5VUi1rWnV5Ymd6MW5NQWNPUXlIWFdOUVF5bzVpWW9XRHJCRFIzR1JkMFhLUEFBMHN3SFREZkRrN1JJX2pSOWRRSkNJVll4SzRPaHZhTjI3LU5ZNVd5akctc09lVnhocThBYw?oc=5",
-          "source": "The Financial Express",
-          "published_at": "2026-11-22T11:27+00:00",
+          "title": "Week ahead – Flash PMIs and PCE inflation in focus ahead of Thanksgiving - FXStreet",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQelVmVE9DOVpkOWRLaUxLaGxlbElxbGRNcm5za0dYQnpmUzVCdzl6Q1NRZjRPVE9TTXM2NUJVcDRGVUJCb0dPUDlIQjZGeTlxR0lsMTE5M0E2UGRSUHZ6dnlJQjFMTVlLVkJMdjQxaWR4MlgzeGpkZ1k2dkNVcFBWQTNPS2RURXNCN24tSzk5ZzFIUDhZeURUQVFpbi1taFBxei1hcDM1MjhkRklTZGx3eTNQb21WOWFq?oc=5",
+          "source": "FXStreet",
+          "published_at": "2026-11-20T10:11+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
@@ -15012,16 +15012,6 @@
           "negative_terms": []
         },
         {
-          "category": "台灣市場",
-          "title": "台幣匯率升值、貶值對台股有什麼影響？從歷史數據看懂外資動向與受惠股｜豐雲學堂2026 年 11 月 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMi8gNBVV95cUxOUTBDWGZhZk4zcTlnVnREbGZ5UFplSG9RRl9ISFMyMC1DN0tyWjU3TGpUMTlvTzg5UF9uZjBRYzNBYzY0QXVnQmRydk9NcDhac0VhOGZqZ1UtWkpxVnQzVDJvWXBCeHRBQjlQWjRWZFNGM1pzejd3RDVNaWFwcXVVUXZYYmRhX0FWbjdmbTAzaWlkUThDQzB5MjRvMU93b3hHWElRVU5PNDJiT0oxNDRad3lQdHVuT0xTT19TbnRhZ2hlcXBleFJVQWtsUnExeEdpZXpkRm9QZS1FMnpIODV6cEVJM094Ul80NHFrUXpwdkVvVmlYT043dm8tbXRSRUIwQkJ3MFRCWGQzbnBoeTdlSms0Q0pZa0c2SzdIaW42VGpTeGFZbHVGQU0xaTJzSHVMVHRSeVVHMEVrVExIa0tMT3FMdHE1UE43bFRhNk5FdTZpbkxtc0M5NjhjckZGQWs3R1JGaWQtU2kxMGtsWVg1WWlFLXZ1aDhWc1piUVN4a2ZBUTZvQzlPMzhUc3BrOXluRzZxenZaM09US3dxV1JzSC1zNU52c19qVjd3VnhJYUx0U2JHZkVJYTlUclFobG5BX3BROHFtRGR2cnlMN014c29sRVhPVU03Xzh2cmc5cXJPakZvdkFBSFI5ZGNOQzJoNlE?oc=5",
-          "source": "永豐金證券",
-          "published_at": "2026-11-17T06:35+00:00",
-          "keyword_score": 0,
-          "positive_terms": [],
-          "negative_terms": []
-        },
-        {
           "category": "國際市場",
           "title": "Nasdaq opens 1.5% lower as Nvidia earnings and Anthropic IPO weigh on AI stocks - TradingView",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRnFOTGU1QTVrVy1Sdm9sd0szMmJwSTF6Z1VXR2x1LUQtOGFLUGR1bWQ5Zi1nXzcxMXh5c2ZRM1FLdkNzSk9VMVBSQXA4azN6QWdJc1c4anpTbEJNODlTWFczSGtNOHg1aFJkMGpxb0VNYTA0Y0lsQ3M1V2RHNEVwQ2ltYXpJcWo4NzNVSGpXMHVGZkJTSmJrdkVRZzFua05WeGtlNnBDYWNkOV9hLW5RV1dmcjVKYVllaXJtLTJmUGluamtvR2xxQXF1ajItQnNB?oc=5",
@@ -15032,23 +15022,33 @@
           "negative_terms": []
         },
         {
-          "category": "國際市場",
-          "title": "US October PPI Preview: Fed Rate Hike Expectations Rise, PPI May Be Key Variable; How Will US Stocks, Dollar, and Gold Move? - TradingKey",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPanh6SEpJWDdqcEl4YXNRVGZ4NnVwbTRvVlo3cm50aGRkcWtXQTgxaUJFd2loOVNGUThIMkhkdk1lek1IamVoQWhNZHJHUjRvSHZsV0VhSDdHdnFsRThFM3BuQkIyT082VGRnUzBZdHJGT3BVUEdtSll5N2E0b0tzcWt6ZWtaSnJUeXVPQ2pVbHVTNWQ1WXpsWDY2RmlwZi13ZTcxVEJVeWthUmlOQVJvT1NqVTRYS1lZajZjdjlIVV80aHBMYm5zNkd5UndvMlhmTnRUUmpaWQ?oc=5",
-          "source": "TradingKey",
-          "published_at": "2026-11-11T08:00+00:00",
+          "category": "台灣市場",
+          "title": "台股10月下跌5.7%衝擊投資評價 6大壽險共虧48億 - Rti 中央廣播電臺",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9veThTeE10cGhnTjJjeE9leGdGZUZwU0FaV09UdnhYTzBxR3UwMjEzYy1KUXBGVXBkakMtRXlkaVhVd1d2alEzMHEzSWZZa3h6eVBCQnRMY0M?oc=5",
+          "source": "Rti 中央廣播電臺",
+          "published_at": "2026-11-16T08:00+00:00",
           "keyword_score": -1,
           "positive_terms": [],
           "negative_terms": [
-            "rate hike"
+            "下跌"
           ]
         },
         {
           "category": "台灣市場",
-          "title": "國安基金護盤助攻 台股早盤強勢反彈站回4萬3 - 公視新聞",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1zd2ZlRXdTSGFWM1VlSUFCU2NWaVk1NGdwMEpGdFpEMUo0MW9QZzh4b0dxMW1FR3J5OXp0RDlEQU1wQmE3WlNaMnpvbEVJa1E?oc=5",
-          "source": "公視新聞",
-          "published_at": "2026-11-10T08:00+00:00",
+          "title": "台經院2027年景氣預測 2隱憂成經濟拖累 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vbGNZdENlcmZ0U25UNzh6UWNQb3Y5RkpocXJPeWdkUzFNZnZHQnU4ZjJ0cll2cDJ4X2NKdTRZU0dZbXVLZEQ5NzNiVQ?oc=5",
+          "source": "三立新聞",
+          "published_at": "2026-11-09T08:00+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
+        {
+          "category": "國際市場",
+          "title": "November: The Setup Improves - Citadel Securities",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkJRbFMyS1N4RUt0cVRxRFRhYlZKdkpRejVHdHBWNVJkcUJodFM4TW14MVRDN1hPXzVYTmYxOHZld0JNdS1PeFFEWUs5VE13MTVPM3BWbTZpaFBOYjFXVm14M09WQTM0a0pldVlQVER6S1BNalV1UzBYUnlWZ0hsTzlkdk9Xa1c5SWlVcW5GNjM0LXlGQlRxYVdvdVRzamU0amFDcWJobHFkdWs?oc=5",
+          "source": "Citadel Securities",
+          "published_at": "2026-11-04T08:00+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
@@ -15062,10 +15062,10 @@
       ]
     },
     "market_briefing": {
-      "generated_at_utc": "2026-11-30T02:59:55+00:00",
+      "generated_at_utc": "2026-11-30T03:31:05+00:00",
       "taiwan_data_date": "2026-11-27",
       "us_session_date": "2026-11-27",
-      "us_timezone_checked_at": "2026-11-29T21:59-05:00",
+      "us_timezone_checked_at": "2026-11-29T22:31-05:00",
       "us_market": [
         {
           "ticker": "^GSPC",
@@ -15302,14 +15302,6 @@
         },
         {
           "group": "國際新聞",
-          "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks - The Motley Fool",
-          "date": "2026-11-29 07:33 台北時間",
-          "tone": "偏空",
-          "detail": "The Motley Fool｜可能影響：美股風險偏好、利率預期與科技股估值；請點開全文核對。",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWF5VVVlSlhsRnhFR0ZEQ0lUOE52N29TVDdsdTdlMHowX1FsOHBYYUhsTy1MbGUwdkpWaXdWYjFzVmZOZnpGbmctMDhLamJuVGctdmFLaC1zb3A5UVJGRXpSaE0zd1hwXzdDN1BhdTkzQUpETmNxQkwtMEtoRWdjeTBUNTNkYW1ud0NTSU5lS0hKM2xFcmVVX0RaMkV6TDJkNTBvdE9mZGZyRkxyT1daQkJtbnR1RmtoZmlrby1XV3NhdzBCdkZpWk8wTVZZcmhvOXhEU0R4RW5IODZRZTR5RHhBNFJjZldpVlpDc3dQUzVpdW9lc29IUVFxUDdfamI4?oc=5"
-        },
-        {
-          "group": "國際新聞",
           "title": "What the Dec. 4 US jobs report could change for Bitcoin - Crypto News",
           "date": "2026-11-29 04:11 台北時間",
           "tone": "待判讀",
@@ -15326,19 +15318,6 @@
         }
       ],
       "us_news": [
-        {
-          "category": "國際市場",
-          "title": "The Stock Market Just Flashed a Warning for Only the 6th Time in 156 Years, and History Is Clear About What Comes Next for Stocks - The Motley Fool",
-          "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNLWF5VVVlSlhsRnhFR0ZEQ0lUOE52N29TVDdsdTdlMHowX1FsOHBYYUhsTy1MbGUwdkpWaXdWYjFzVmZOZnpGbmctMDhLamJuVGctdmFLaC1zb3A5UVJGRXpSaE0zd1hwXzdDN1BhdTkzQUpETmNxQkwtMEtoRWdjeTBUNTNkYW1ud0NTSU5lS0hKM2xFcmVVX0RaMkV6TDJkNTBvdE9mZGZyRkxyT1daQkJtbnR1RmtoZmlrby1XV3NhdzBCdkZpWk8wTVZZcmhvOXhEU0R4RW5IODZRZTR5RHhBNFJjZldpVlpDc3dQUzVpdW9lc29IUVFxUDdfamI4?oc=5",
-          "source": "The Motley Fool",
-          "published_at": "2026-11-28T23:33+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "war"
-          ],
-          "published_at_taipei": "2026-11-29 07:33 台北時間"
-        },
         {
           "category": "國際市場",
           "title": "What the Dec. 4 US jobs report could change for Bitcoin - Crypto News",

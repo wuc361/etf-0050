@@ -1,6 +1,6 @@
 {
   "project": "0050 AI Forecast",
-  "generated_at_utc": "2026-12-01T10:14:02+00:00",
+  "generated_at_utc": "2026-12-01T10:57:24+00:00",
   "data_as_of": "2026-12-01",
   "latest_close": 97.9,
   "price_validation": {
@@ -19,8 +19,8 @@
   "forecasts": {
     "1d": {
       "direction": "UP",
-      "up_probability": 0.791277,
-      "down_probability": 0.208723,
+      "up_probability": 0.798718,
+      "down_probability": 0.201282,
       "backtest": {
         "accuracy": 0.6904276985743381,
         "balanced_accuracy": 0.6883343512782479,
@@ -36,8 +36,8 @@
     },
     "2d": {
       "direction": "UP",
-      "up_probability": 0.728258,
-      "down_probability": 0.271742,
+      "up_probability": 0.729238,
+      "down_probability": 0.270762,
       "backtest": {
         "accuracy": 0.5663265306122449,
         "balanced_accuracy": 0.5575777938373503,
@@ -53,8 +53,8 @@
     },
     "3d": {
       "direction": "UP",
-      "up_probability": 0.610562,
-      "down_probability": 0.389438,
+      "up_probability": 0.610307,
+      "down_probability": 0.389693,
       "backtest": {
         "accuracy": 0.5521472392638037,
         "balanced_accuracy": 0.5329896510599007,
@@ -71,13 +71,13 @@
   },
   "opening_gap_forecast": {
     "direction": "UP",
-    "up_probability": 0.870405,
-    "down_probability": 0.129595,
+    "up_probability": 0.879081,
+    "down_probability": 0.120919,
     "backtest": {
       "accuracy": 0.780040733197556,
       "balanced_accuracy": 0.7786995739581946,
       "up_recall": 0.803088803088803,
-      "brier_score": 0.14915329114584752,
+      "brier_score": 0.14915329114548564,
       "majority_baseline_accuracy": 0.5274949083503055,
       "accuracy_lift_vs_baseline": 0.2525458248472504,
       "base_rate": 0.5274949083503055,
@@ -111,35 +111,33 @@
   },
   "taifex_night": {
     "status": "available",
-    "label": "夜盤資料尚未更新：目前最新官方資料為 2026-11-27；尚無晚於最近台股收盤日（2026-12-01）的夜盤，暫不提供隔日開盤訊號",
+    "label": "夜盤資料尚未更新：目前最新官方資料為 2026-11-30；尚無晚於最近台股收盤日（2026-12-01）的夜盤，暫不提供隔日開盤訊號",
     "latest": {
-      "date": "2026-11-27",
+      "date": "2026-11-30",
       "contract": "TX",
       "contract_month": "202612",
       "session": "after_hours",
-      "open": 39250.0,
-      "high": 39559.0,
-      "low": 39008.0,
-      "last": 39492.0,
-      "change_points": 0.0,
-      "change_pct": 0.0,
-      "volume": 25940.0,
+      "open": 39350.0,
+      "high": 39444.0,
+      "low": 38465.0,
+      "last": 39153.0,
+      "change_points": -197.0,
+      "change_pct": -0.5,
+      "volume": 45928.0,
       "settlement": null,
       "open_interest": null,
       "source": "TAIFEX DailyMarketReportFut"
     },
     "prediction_session": null,
-    "history_sessions": 20,
+    "history_sessions": 21,
     "model_features_enabled": false,
-    "model_feature_status": "夜盤歷史累積 20/120 個交易日；樣本不足，暫不加入模型機率",
+    "model_feature_status": "夜盤歷史累積 21/120 個交易日；樣本不足，暫不加入模型機率",
     "fetch": {
       "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
-      "fetched_rows": 0,
-      "stored_rows": 384,
-      "updated_at_taipei": "2026-12-01T18:14:11+08:00",
-      "errors": [
-        "HTTPError: HTTP Error 403: Forbidden"
-      ]
+      "fetched_rows": 2192,
+      "stored_rows": 400,
+      "updated_at_taipei": "2026-12-01T18:57:31+08:00",
+      "errors": []
     },
     "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
     "attribution_note": "TAIFEX 夜盤交易日歸屬隔日交易日；模型只使用台股開盤前已完成的夜盤資料。"
@@ -150,9 +148,9 @@
     "total_features": 93,
     "signal_consensus": 1.0,
     "model_probabilities": {
-      "Logistic Regression": 0.6428528160050206,
-      "Random Forest": 0.7912767031419705,
-      "Extra Trees": 0.8157221636559786
+      "Logistic Regression": 0.6514706790255838,
+      "Random Forest": 0.7987184148108692,
+      "Extra Trees": 0.8212026672849089
     },
     "historical_balanced_accuracy": 0.686045013939613,
     "historical_brier_score": 0.19612279581513056,
@@ -14597,8 +14595,8 @@
   ],
   "forecast": {
     "direction": "UP",
-    "up_probability": 0.791277,
-    "down_probability": 0.208723,
+    "up_probability": 0.798718,
+    "down_probability": 0.201282,
     "target_session": "下一個台灣交易日（未接官方交易日曆）"
   },
   "backtest": {
@@ -14659,12 +14657,12 @@
       },
       {
         "name": "美元兌新台幣",
-        "latest_return": -0.002307,
+        "latest_return": -0.00258,
         "tone": "偏空"
       },
       {
         "name": "VIX 波動率指數",
-        "latest_return": -0.029144,
+        "latest_return": -0.050091,
         "tone": "偏空"
       },
       {
@@ -14679,12 +14677,12 @@
       }
     ],
     "news": {
-      "generated_at_utc": "2026-12-01T10:15:21+00:00",
+      "generated_at_utc": "2026-12-01T10:58:25+00:00",
       "method": "Google News RSS 標題關鍵字初步分類；非語意模型、非投資建議",
       "international": {
-        "tone": "偏空",
-        "keyword_score": -1,
-        "article_count": 8,
+        "tone": "中性或訊號不足",
+        "keyword_score": 0,
+        "article_count": 9,
         "items": [
           {
             "category": "國際市場",
@@ -14744,14 +14742,16 @@
           },
           {
             "category": "國際市場",
-            "title": "【美股盤前1127】關稅擔憂過度？那斯達克一度重挫後收斂跌幅！｜豐雲學堂 2026 年 11 月 - 永豐金證券",
-            "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQS01XbjgtdHhOQkVpUV84Zk1XR2phZUg4dUtkRmZtYkpBVFhZaDNuOW14TGswcVZ1OXlpc0g2clotemFRaUo5WlJMdDlzSWJTei13SUc2aVN2TXdkMWNveTZ2ZkRxa1FuNVBCUEVVRDFmRjN2cU9JYWNDWVM4RnRWekExNU1NVEduSFp3QVNfaFdiR2pHQVhtdEVBbURsRU1BME55NE9ZOXlONXh2UHVfaUN6WV9PZHd3dXp1OXRjb3F5Qkk3Zm1WU2RXV3pZanlGTXNfTzNyRXl1dkcyTlRqYTItWlFyNy1RdmFqZ0VqN1FpV3ZNS3NnY29KQVJMUUVVbjhrV05EOUlud0VZeDM0dnkwRnhNVWtnVHJKRk40QjEzckdYbDNtOHc1X3JNLVBkbU9Rc2hlQnNWMVU4NUNuWThkU1U2WHpSeFZLTnZ6cGU3eVJrSlJValdlUTR2R2MyS29rSV9zSkZiSzhUMTNuWjFkX29VZFdYWWVNa0xFQnBJSGFYRU1qNVA5WnFBVEs5VnNPem1CeUFPQUtSTnZ3Ql9ZRQ?oc=5",
-            "source": "永豐金證券",
-            "published_at": "2026-11-27T08:12+00:00",
-            "keyword_score": -1,
-            "positive_terms": [],
+            "title": "US Stock Market Outlook: Deutsche Bank Sees 25% S&P 500 Rally in 2027 as AI Selloff Could Ease - Stocks Down Under",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOeWRXNnRVVTRwakVMWmlobi1PT3prVmFxY04zS1JZMGtMcF82YWVXMjN0RGZ6eWdPSHpDQmM5dE1qMW5BMnoxVkVoTFpVU0RndzZIeHg5alRUTXI5dzBYd1JGeXpZemdONk5MM1NPbDd3MDNQQmpPODUwaGlMSmtLSA?oc=5",
+            "source": "Stocks Down Under",
+            "published_at": "2026-11-26T05:34+00:00",
+            "keyword_score": 0,
+            "positive_terms": [
+              "rally"
+            ],
             "negative_terms": [
-              "關稅"
+              "selloff"
             ]
           }
         ]
@@ -14767,16 +14767,6 @@
             "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mYUpyWHBEdzdxYlhLVDUzSS00cGpWem8zUTNaczJRQ2hkb0x6ZHV0NGFKMGxJSE5kQkRyMnMzb1AxNUV2Z3JMUUVMa1ZWcU1tS28yVHJ6cnUwamRZc19B?oc=5",
             "source": "工商時報",
             "published_at": "2026-11-30T22:01+00:00",
-            "keyword_score": 0,
-            "positive_terms": [],
-            "negative_terms": []
-          },
-          {
-            "category": "台灣市場",
-            "title": "【1130台股盤後】外資回頭大買343億且融資狂減34.2%！漲價股止穩領攻月線，外本比鎖定【華經】、【事欣科】、【泰金寶-DR】 - 永豐金證券",
-            "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxQM2JyUm1PNjVLZzhZODVqWUgwczRPTkZpSWNhYWxXdG1GNDFsb2RycnBfQlRpZEt5U3pRWjItcVNoN2E5VWFMRkZ5ZzBBeXRTYXRKVVR6MG1Rc1ZNUVk3X09IN3IweDlmMTNqMndXQWFWWl82Q3VXemc1ZFdhbmFPOG5hVmJiUzZXeU5DTktrMTJ6U0oyZk8zbnUtdXNJMVhTSDlCZ0lGQWdUbnlqclpoV0F4OTBjbUhRRDFkRkVoZTB0R3pxTkhzS2oyZEpqbjZQYXYzMXFEZFNvSll4YVJZZGJVaF9MNlp4TWNGakxHZHlRZ2toV2RCSUlrMWN5dUNkQk5FUnNIQkg0SE15Qm1YUmRrYkFJVVMzQVhfWWttZld5U0F4S0NrX3A5dUlGbjZzWmxPRWJqV0QxLXBVR1dEN3IzMG9PR1I3MHlOdTd0ajVJUUF0NjBuOWRHaDlZLUU1UWhWMTh4OUg1WFpPeXRISGY4VVZKaXJZOHM4V1JBc3R3MHJjNWZrWmhMcXBsRUJHQnpMeTcxRmhIM09Xb2hpanl3S0NsNVdoTmU5VDRPNTl5NHJNMTJaUXo4NWw1aU9iWWFXSXd6Z3RqRmotYmxhNG15X1hpaEtkLXYwQk4wbklOM3JDTHItUTdsMUlSRHhDeENqcDk0dlNyNWQxOXk3LWVVUnZNX0JDYjk0TVg1T1pwZE5nc3RrSEpycEZKRUg5OVFlTzlSZ2lZd00wU0hxbWNnQ2JUQVF4X1lqdFNwT1duQTU2VW5hMmJVMmo5cXJFM2ZKd2VGc3UtRnlsWGhpbVBMb2R4dUZlbU1scFZB?oc=5",
-            "source": "永豐金證券",
-            "published_at": "2026-11-30T09:45+00:00",
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
@@ -14828,13 +14818,23 @@
             "negative_terms": [
               "升息"
             ]
+          },
+          {
+            "category": "台灣市場",
+            "title": "加權指數重挫 1,926 點，創歷史第 6 大紀錄！股災 3 大潛在原因、重災區與避風港一次看｜股市話題 - 永豐金證券",
+            "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQVERtdnRSd0NLY0RscnhJcnZCcFhNeVVoRW1TOTZKLWRDWVRZbFdMV2lxWmJfMGJzZnNoNHlJQ3ZXR1VqY2RodG5BQ2dZNDktc0ZoRXFlT2Z3ZU82TmFpOEZnNVVLTGN2X05xZjYtWTY3MW9CMzJjX2o0VEpwZE04WUlBdW5qUkFTQnhCNnd0SVY0WTdIU00xcmp4MUwzb21ITnN4OVNUbDBlTlNQSEVCUlV2T0htcmNHbGxkd2FuQjVaOGFBMFppUTl1YTk4bm5aNUszQnlwT0dIQnlOcy04NmZMbnVMSVhmZWRBWEZIaERxVGxPcGMzcXZtMDdDVUdsLTZ5MnBqODcySmZkcXBmSDhrQi1kUDlaVzRMMHlaOVIteWdwUVZId191dFhBYXZGbHIwejR6V1dJbmJFQnF1elJwNngxd1Q2MGV4WkpsYzFvVjc3b2xXaGVFOE1BQ2tacFNQRmVfY0tQRUVxTEhJZjQ5ZGZ3LVJBXzBWckZTT0syS2hDLUFNMHIwWWNsd3VWQXh1bi1qQ216MEJiaWtfZkE5bXRDMEU0NGEzWXA4X0VCNFNZZVlBMDhQLTZMNEd3WUs1dEJLRWdoRzdSZjZESE9yVnAwS0V1cFZsQnQ3YzZHLXVVb213cTFtdks4SGl4dHNZRmdaeDdVOTlVVnBaVzRyZlliX1pyM1VzTUNaajNnYTlFZEtpTFpOaHo1TkF4RV9RRmVvZzk1NGdmc2VGOEZrYl9BVDg?oc=5",
+            "source": "永豐金證券",
+            "published_at": "2026-11-25T09:33+00:00",
+            "keyword_score": 0,
+            "positive_terms": [],
+            "negative_terms": []
           }
         ]
       },
       "industry": {
         "tone": "中性或訊號不足",
         "keyword_score": 0,
-        "article_count": 3,
+        "article_count": 2,
         "items": [
           {
             "category": "產業消息",
@@ -14851,16 +14851,6 @@
             "title": "NVIDIA's Leadership Woes: Buy TSMC & ASML Despite Supply-Chain Risks? - Yahoo Finance",
             "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQRV9UTzlRTE9ka29VM2RXcUhrcV9VSzhmUTdNT1dVcm9hS00tZVdkRjRha2puRmphMm9LV05PMURkR3VsZ2h2WHdwRkNLSmV2bk42bnZpRkh0UDRMc0hqZ2hJMjJRaERrZVQ3X2U4QnZ6cm1VbWMzRmtVUG5aeDNMS1dsOU9zbGZESC1EaUdGb3ZhRy12cEpJdzNuRVRxUQ?oc=5",
             "source": "Yahoo Finance",
-            "published_at": "2026-11-18T08:00+00:00",
-            "keyword_score": 0,
-            "positive_terms": [],
-            "negative_terms": []
-          },
-          {
-            "category": "產業消息",
-            "title": "[News] NVIDIA’s 1st Earnings Without Huang: Comeback Ruled Out; Memory, Packaging Secured as TSMC Helps Ease Supply Gap - TrendForce",
-            "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMU1Rb1YxUE91UHZsS2gzVzFoTnVjekoza1lLeWJjXzZuckNKSk9MdS1WUmlidkZydnJPdWJnc3h2QldoQUJqbXE2Z3Q0SGhYVnNnNXVVTEQxT0taV1JZSzJ4cjRpdE0yUEw3MVRjQTRLaEJTSF9OdFkyRHd2aTFBeDl3NzNRRXROc0RFT1ZUWUdXU2FWSTROX0tvRkVDOHRjNU43aUNEb1pWd1JJa0hmTThHYlRVUUd6NUk4em12eTJObXF4TjFsamlKZkNGTk1LSEVOU3N2a2h2VzlQYzVaMkg1amx6T3pIeWtnNXZR?oc=5",
-            "source": "TrendForce",
             "published_at": "2026-11-18T08:00+00:00",
             "keyword_score": 0,
             "positive_terms": [],
@@ -14924,16 +14914,6 @@
           "negative_terms": []
         },
         {
-          "category": "台灣市場",
-          "title": "【1130台股盤後】外資回頭大買343億且融資狂減34.2%！漲價股止穩領攻月線，外本比鎖定【華經】、【事欣科】、【泰金寶-DR】 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxQM2JyUm1PNjVLZzhZODVqWUgwczRPTkZpSWNhYWxXdG1GNDFsb2RycnBfQlRpZEt5U3pRWjItcVNoN2E5VWFMRkZ5ZzBBeXRTYXRKVVR6MG1Rc1ZNUVk3X09IN3IweDlmMTNqMndXQWFWWl82Q3VXemc1ZFdhbmFPOG5hVmJiUzZXeU5DTktrMTJ6U0oyZk8zbnUtdXNJMVhTSDlCZ0lGQWdUbnlqclpoV0F4OTBjbUhRRDFkRkVoZTB0R3pxTkhzS2oyZEpqbjZQYXYzMXFEZFNvSll4YVJZZGJVaF9MNlp4TWNGakxHZHlRZ2toV2RCSUlrMWN5dUNkQk5FUnNIQkg0SE15Qm1YUmRrYkFJVVMzQVhfWWttZld5U0F4S0NrX3A5dUlGbjZzWmxPRWJqV0QxLXBVR1dEN3IzMG9PR1I3MHlOdTd0ajVJUUF0NjBuOWRHaDlZLUU1UWhWMTh4OUg1WFpPeXRISGY4VVZKaXJZOHM4V1JBc3R3MHJjNWZrWmhMcXBsRUJHQnpMeTcxRmhIM09Xb2hpanl3S0NsNVdoTmU5VDRPNTl5NHJNMTJaUXo4NWw1aU9iWWFXSXd6Z3RqRmotYmxhNG15X1hpaEtkLXYwQk4wbklOM3JDTHItUTdsMUlSRHhDeENqcDk0dlNyNWQxOXk3LWVVUnZNX0JDYjk0TVg1T1pwZE5nc3RrSEpycEZKRUg5OVFlTzlSZ2lZd00wU0hxbWNnQ2JUQVF4X1lqdFNwT1duQTU2VW5hMmJVMmo5cXJFM2ZKd2VGc3UtRnlsWGhpbVBMb2R4dUZlbU1scFZB?oc=5",
-          "source": "永豐金證券",
-          "published_at": "2026-11-30T09:45+00:00",
-          "keyword_score": 0,
-          "positive_terms": [],
-          "negative_terms": []
-        },
-        {
           "category": "國際市場",
           "title": "Fed Rate Hike December 2026: What It Means for Stocks, AI and Bitcoin Into 2027 - Investing.com",
           "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbDVOVUZ5OWFiS214a3g1RkZ5bzc3UlFLWkoycjU2WW5jRWZLemZwOGFVYzBSZHJPMlJSdEsxU0lBd0JUS0N4R1k4azhnVE9JSldrNWM0djBkZEFOdVlHMUFxdlNERWkyT09jWXRYelozRlpQOGFaSkI2SDRSUmJycndRbzhjUE85NFFDeGxEZENUeHlENnVFemJZdDRIUmh0TmltVUpuNVRDNFRUYTJzTGI2MW5SRk9GaktpT245MA?oc=5",
@@ -14965,18 +14945,6 @@
           "positive_terms": [],
           "negative_terms": [
             "升息"
-          ]
-        },
-        {
-          "category": "國際市場",
-          "title": "【美股盤前1127】關稅擔憂過度？那斯達克一度重挫後收斂跌幅！｜豐雲學堂 2026 年 11 月 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQS01XbjgtdHhOQkVpUV84Zk1XR2phZUg4dUtkRmZtYkpBVFhZaDNuOW14TGswcVZ1OXlpc0g2clotemFRaUo5WlJMdDlzSWJTei13SUc2aVN2TXdkMWNveTZ2ZkRxa1FuNVBCUEVVRDFmRjN2cU9JYWNDWVM4RnRWekExNU1NVEduSFp3QVNfaFdiR2pHQVhtdEVBbURsRU1BME55NE9ZOXlONXh2UHVfaUN6WV9PZHd3dXp1OXRjb3F5Qkk3Zm1WU2RXV3pZanlGTXNfTzNyRXl1dkcyTlRqYTItWlFyNy1RdmFqZ0VqN1FpV3ZNS3NnY29KQVJMUUVVbjhrV05EOUlud0VZeDM0dnkwRnhNVWtnVHJKRk40QjEzckdYbDNtOHc1X3JNLVBkbU9Rc2hlQnNWMVU4NUNuWThkU1U2WHpSeFZLTnZ6cGU3eVJrSlJValdlUTR2R2MyS29rSV9zSkZiSzhUMTNuWjFkX29VZFdYWWVNa0xFQnBJSGFYRU1qNVA5WnFBVEs5VnNPem1CeUFPQUtSTnZ3Ql9ZRQ?oc=5",
-          "source": "永豐金證券",
-          "published_at": "2026-11-27T08:12+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "關稅"
           ]
         },
         {
@@ -15062,11 +15030,31 @@
           "negative_terms": []
         },
         {
-          "category": "產業消息",
-          "title": "[News] NVIDIA’s 1st Earnings Without Huang: Comeback Ruled Out; Memory, Packaging Secured as TSMC Helps Ease Supply Gap - TrendForce",
-          "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOMU1Rb1YxUE91UHZsS2gzVzFoTnVjekoza1lLeWJjXzZuckNKSk9MdS1WUmlidkZydnJPdWJnc3h2QldoQUJqbXE2Z3Q0SGhYVnNnNXVVTEQxT0taV1JZSzJ4cjRpdE0yUEw3MVRjQTRLaEJTSF9OdFkyRHd2aTFBeDl3NzNRRXROc0RFT1ZUWUdXU2FWSTROX0tvRkVDOHRjNU43aUNEb1pWd1JJa0hmTThHYlRVUUd6NUk4em12eTJObXF4TjFsamlKZkNGTk1LSEVOU3N2a2h2VzlQYzVaMkg1amx6T3pIeWtnNXZR?oc=5",
-          "source": "TrendForce",
-          "published_at": "2026-11-18T08:00+00:00",
+          "category": "國際市場",
+          "title": "Nasdaq opens 1.5% lower as Nvidia earnings and Anthropic IPO weigh on AI stocks - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPRnFOTGU1QTVrVy1Sdm9sd0szMmJwSTF6Z1VXR2x1LUQtOGFLUGR1bWQ5Zi1nXzcxMXh5c2ZRM1FLdkNzSk9VMVBSQXA4azN6QWdJc1c4anpTbEJNODlTWFczSGtNOHg1aFJkMGpxb0VNYTA0Y0lsQ3M1V2RHNEVwQ2ltYXpJcWo4NzNVSGpXMHVGZkJTSmJrdkVRZzFua05WeGtlNnBDYWNkOV9hLW5RV1dmcjVKYVllaXJtLTJmUGluamtvR2xxQXF1ajItQnNB?oc=5",
+          "source": "TradingView",
+          "published_at": "2026-11-16T08:00+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
+        {
+          "category": "台灣市場",
+          "title": "台經院2027年景氣預測 2隱憂成經濟拖累 - 三立新聞",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1vbGNZdENlcmZ0U25UNzh6UWNQb3Y5RkpocXJPeWdkUzFNZnZHQnU4ZjJ0cll2cDJ4X2NKdTRZU0dZbXVLZEQ5NzNiVQ?oc=5",
+          "source": "三立新聞",
+          "published_at": "2026-11-09T08:00+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
+        {
+          "category": "國際市場",
+          "title": "November: The Setup Improves - Citadel Securities",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNMkJRbFMyS1N4RUt0cVRxRFRhYlZKdkpRejVHdHBWNVJkcUJodFM4TW14MVRDN1hPXzVYTmYxOHZld0JNdS1PeFFEWUs5VE13MTVPM3BWbTZpaFBOYjFXVm14M09WQTM0a0pldVlQVER6S1BNalV1UzBYUnlWZ0hsTzlkdk9Xa1c5SWlVcW5GNjM0LXlGQlRxYVdvdVRzamU0amFDcWJobHFkdWs?oc=5",
+          "source": "Citadel Securities",
+          "published_at": "2026-11-04T08:00+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
@@ -15080,10 +15068,10 @@
       ]
     },
     "market_briefing": {
-      "generated_at_utc": "2026-12-01T10:15:21+00:00",
+      "generated_at_utc": "2026-12-01T10:58:25+00:00",
       "taiwan_data_date": "2026-12-01",
       "us_session_date": "2026-11-30",
-      "us_timezone_checked_at": "2026-12-01T05:15-05:00",
+      "us_timezone_checked_at": "2026-12-01T05:58-05:00",
       "us_market": [
         {
           "ticker": "^GSPC",
@@ -15359,14 +15347,6 @@
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9mYUpyWHBEdzdxYlhLVDUzSS00cGpWem8zUTNaczJRQ2hkb0x6ZHV0NGFKMGxJSE5kQkRyMnMzb1AxNUV2Z3JMUUVMa1ZWcU1tS28yVHJ6cnUwamRZc19B?oc=5"
         },
         {
-          "group": "台灣新聞",
-          "title": "【1130台股盤後】外資回頭大買343億且融資狂減34.2%！漲價股止穩領攻月線，外本比鎖定【華經】、【事欣科】、【泰金寶-DR】 - 永豐金證券",
-          "date": "2026-11-30T09:45+00:00",
-          "tone": "待判讀",
-          "detail": "永豐金證券｜可能影響：台灣政策、匯率、資金面及本地市場風險偏好；請點開全文核對。",
-          "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxQM2JyUm1PNjVLZzhZODVqWUgwczRPTkZpSWNhYWxXdG1GNDFsb2RycnBfQlRpZEt5U3pRWjItcVNoN2E5VWFMRkZ5ZzBBeXRTYXRKVVR6MG1Rc1ZNUVk3X09IN3IweDlmMTNqMndXQWFWWl82Q3VXemc1ZFdhbmFPOG5hVmJiUzZXeU5DTktrMTJ6U0oyZk8zbnUtdXNJMVhTSDlCZ0lGQWdUbnlqclpoV0F4OTBjbUhRRDFkRkVoZTB0R3pxTkhzS2oyZEpqbjZQYXYzMXFEZFNvSll4YVJZZGJVaF9MNlp4TWNGakxHZHlRZ2toV2RCSUlrMWN5dUNkQk5FUnNIQkg0SE15Qm1YUmRrYkFJVVMzQVhfWWttZld5U0F4S0NrX3A5dUlGbjZzWmxPRWJqV0QxLXBVR1dEN3IzMG9PR1I3MHlOdTd0ajVJUUF0NjBuOWRHaDlZLUU1UWhWMTh4OUg1WFpPeXRISGY4VVZKaXJZOHM4V1JBc3R3MHJjNWZrWmhMcXBsRUJHQnpMeTcxRmhIM09Xb2hpanl3S0NsNVdoTmU5VDRPNTl5NHJNMTJaUXo4NWw1aU9iWWFXSXd6Z3RqRmotYmxhNG15X1hpaEtkLXYwQk4wbklOM3JDTHItUTdsMUlSRHhDeENqcDk0dlNyNWQxOXk3LWVVUnZNX0JDYjk0TVg1T1pwZE5nc3RrSEpycEZKRUg5OVFlTzlSZ2lZd00wU0hxbWNnQ2JUQVF4X1lqdFNwT1duQTU2VW5hMmJVMmo5cXJFM2ZKd2VGc3UtRnlsWGhpbVBMb2R4dUZlbU1scFZB?oc=5"
-        },
-        {
           "group": "產業新聞",
           "title": "TSMC Deep Dive: AI Bubble Fears and the Misread Pick-and-Shovel Seller - TradingKey",
           "date": "2026-11-30T09:46+00:00",
@@ -15438,17 +15418,6 @@
           "positive_terms": [],
           "negative_terms": [],
           "published_at_taipei": "2026-12-01 06:01 台北時間"
-        },
-        {
-          "category": "台灣市場",
-          "title": "【1130台股盤後】外資回頭大買343億且融資狂減34.2%！漲價股止穩領攻月線，外本比鎖定【華經】、【事欣科】、【泰金寶-DR】 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMi7gRBVV95cUxQM2JyUm1PNjVLZzhZODVqWUgwczRPTkZpSWNhYWxXdG1GNDFsb2RycnBfQlRpZEt5U3pRWjItcVNoN2E5VWFMRkZ5ZzBBeXRTYXRKVVR6MG1Rc1ZNUVk3X09IN3IweDlmMTNqMndXQWFWWl82Q3VXemc1ZFdhbmFPOG5hVmJiUzZXeU5DTktrMTJ6U0oyZk8zbnUtdXNJMVhTSDlCZ0lGQWdUbnlqclpoV0F4OTBjbUhRRDFkRkVoZTB0R3pxTkhzS2oyZEpqbjZQYXYzMXFEZFNvSll4YVJZZGJVaF9MNlp4TWNGakxHZHlRZ2toV2RCSUlrMWN5dUNkQk5FUnNIQkg0SE15Qm1YUmRrYkFJVVMzQVhfWWttZld5U0F4S0NrX3A5dUlGbjZzWmxPRWJqV0QxLXBVR1dEN3IzMG9PR1I3MHlOdTd0ajVJUUF0NjBuOWRHaDlZLUU1UWhWMTh4OUg1WFpPeXRISGY4VVZKaXJZOHM4V1JBc3R3MHJjNWZrWmhMcXBsRUJHQnpMeTcxRmhIM09Xb2hpanl3S0NsNVdoTmU5VDRPNTl5NHJNMTJaUXo4NWw1aU9iWWFXSXd6Z3RqRmotYmxhNG15X1hpaEtkLXYwQk4wbklOM3JDTHItUTdsMUlSRHhDeENqcDk0dlNyNWQxOXk3LWVVUnZNX0JDYjk0TVg1T1pwZE5nc3RrSEpycEZKRUg5OVFlTzlSZ2lZd00wU0hxbWNnQ2JUQVF4X1lqdFNwT1duQTU2VW5hMmJVMmo5cXJFM2ZKd2VGc3UtRnlsWGhpbVBMb2R4dUZlbU1scFZB?oc=5",
-          "source": "永豐金證券",
-          "published_at": "2026-11-30T09:45+00:00",
-          "keyword_score": 0,
-          "positive_terms": [],
-          "negative_terms": [],
-          "published_at_taipei": "2026-11-30 17:45 台北時間"
         }
       ],
       "industry_news": [

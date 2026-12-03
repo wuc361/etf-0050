@@ -1,6 +1,6 @@
 {
   "project": "0050 AI Forecast",
-  "generated_at_utc": "2026-12-03T07:33:17+00:00",
+  "generated_at_utc": "2026-12-03T21:13:09+00:00",
   "data_as_of": "2026-12-03",
   "latest_close": 99.2,
   "price_validation": {
@@ -18,70 +18,70 @@
   },
   "forecasts": {
     "1d": {
-      "direction": "DOWN",
-      "up_probability": 0.235714,
-      "down_probability": 0.764286,
+      "direction": "UP",
+      "up_probability": 0.688922,
+      "down_probability": 0.311078,
       "backtest": {
-        "accuracy": 0.6860346585117227,
-        "balanced_accuracy": 0.6830099512845068,
+        "accuracy": 0.685336048879837,
+        "balanced_accuracy": 0.6823617152995043,
         "up_recall": 0.7553816046966731,
-        "brier_score": 0.19675269727863048,
-        "majority_baseline_accuracy": 0.5208970438328236,
-        "accuracy_lift_vs_baseline": 0.1651376146788991,
-        "base_rate": 0.5208970438328236,
-        "n_test": 981
+        "brier_score": 0.19712330542929676,
+        "majority_baseline_accuracy": 0.5203665987780041,
+        "accuracy_lift_vs_baseline": 0.16496945010183295,
+        "base_rate": 0.5203665987780041,
+        "n_test": 982
       },
       "model_name": "Random Forest",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 1 個台灣交易日收盤方向（不是開盤跳空預測）"
     },
     "2d": {
       "direction": "UP",
-      "up_probability": 0.546021,
-      "down_probability": 0.453979,
+      "up_probability": 0.687427,
+      "down_probability": 0.312573,
       "backtest": {
-        "accuracy": 0.5740551583248212,
-        "balanced_accuracy": 0.5672642132538486,
-        "up_recall": 0.6240875912408759,
-        "brier_score": 0.246436341474263,
-        "majority_baseline_accuracy": 0.5597548518896833,
-        "accuracy_lift_vs_baseline": 0.01430030643513791,
-        "base_rate": 0.5597548518896833,
-        "n_test": 979
+        "accuracy": 0.5744897959183674,
+        "balanced_accuracy": 0.5676065742818623,
+        "up_recall": 0.6247723132969034,
+        "brier_score": 0.24626364425046066,
+        "majority_baseline_accuracy": 0.560204081632653,
+        "accuracy_lift_vs_baseline": 0.014285714285714346,
+        "base_rate": 0.560204081632653,
+        "n_test": 980
       },
       "model_name": "Logistic Regression",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 2 個台灣交易日收盤方向（不是開盤跳空預測）"
     },
     "3d": {
       "direction": "UP",
-      "up_probability": 0.558201,
-      "down_probability": 0.441799,
+      "up_probability": 0.619306,
+      "down_probability": 0.380694,
       "backtest": {
-        "accuracy": 0.5455475946775844,
-        "balanced_accuracy": 0.5267193388146626,
-        "up_recall": 0.6553571428571429,
-        "brier_score": 0.2567932015345456,
-        "majority_baseline_accuracy": 0.5731832139201638,
-        "accuracy_lift_vs_baseline": -0.0276356192425794,
-        "base_rate": 0.5731832139201638,
-        "n_test": 977
+        "accuracy": 0.5460122699386503,
+        "balanced_accuracy": 0.5270265071365368,
+        "up_recall": 0.6559714795008913,
+        "brier_score": 0.25670356438363595,
+        "majority_baseline_accuracy": 0.5736196319018405,
+        "accuracy_lift_vs_baseline": -0.027607361963190247,
+        "base_rate": 0.5736196319018405,
+        "n_test": 978
       },
       "model_name": "Logistic Regression",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 3 個台灣交易日收盤方向（不是開盤跳空預測）"
     }
   },
   "opening_gap_forecast": {
-    "direction": "DOWN",
-    "up_probability": 0.187593,
-    "down_probability": 0.812407,
+    "direction": "UP",
+    "up_probability": 0.738454,
+    "down_probability": 0.261546,
     "backtest": {
-      "accuracy": 0.7838939857288482,
-      "balanced_accuracy": 0.7822671413326219,
-      "up_recall": 0.8123791102514507,
-      "brier_score": 0.14763796845626515,
-      "majority_baseline_accuracy": 0.527013251783894,
-      "accuracy_lift_vs_baseline": 0.25688073394495414,
-      "base_rate": 0.527013251783894,
-      "n_test": 981
+      "accuracy": 0.7841140529531568,
+      "balanced_accuracy": 0.782448242577553,
+      "up_recall": 0.8127413127413128,
+      "brier_score": 0.1475119667259952,
+      "majority_baseline_accuracy": 0.5274949083503055,
+      "accuracy_lift_vs_baseline": 0.2566191446028513,
+      "base_rate": 0.5274949083503055,
+      "n_test": 982
     },
     "model_name": "Random Forest",
     "target_definition": "下一台灣交易日開盤價相對最近一個台灣交易日收盤價的漲跌方向"
@@ -92,17 +92,17 @@
     "trigger_count": 0,
     "observations": {
       "^SOX": {
-        "return": -0.025942090949684027,
+        "return": 0.03900508458087626,
         "threshold": -0.03,
         "triggered": false
       },
       "^IXIC": {
-        "return": -0.004477451139291655,
+        "return": 0.0034027191216865482,
         "threshold": -0.02,
         "triggered": false
       },
       "TSM": {
-        "return": -0.020379630533388093,
+        "return": 0.013842057919583928,
         "threshold": -0.03,
         "triggered": false
       }
@@ -136,25 +136,25 @@
       "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
       "fetched_rows": 2234,
       "stored_rows": 435,
-      "updated_at_taipei": "2026-12-03T15:33:24+08:00",
+      "updated_at_taipei": "2026-12-04T05:13:16+08:00",
       "errors": []
     },
     "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
     "attribution_note": "TAIFEX 夜盤交易日歸屬隔日交易日；模型只使用台股開盤前已完成的夜盤資料。"
   },
   "confidence": {
-    "data_quality_score": 0.957,
-    "available_features": 89,
+    "data_quality_score": 1.0,
+    "available_features": 93,
     "total_features": 93,
     "signal_consensus": 1.0,
     "model_probabilities": {
-      "Logistic Regression": 0.3154257998140435,
-      "Random Forest": 0.23571422456969432,
-      "Extra Trees": 0.3477443033803021
+      "Logistic Regression": 0.7108985416415278,
+      "Random Forest": 0.6889222139090154,
+      "Extra Trees": 0.7743245696032189
     },
-    "historical_balanced_accuracy": 0.6862014406462089,
-    "historical_brier_score": 0.1960583674235374,
-    "historical_test_count": 981,
+    "historical_balanced_accuracy": 0.6855464286753005,
+    "historical_brier_score": 0.19642968263108262,
+    "historical_test_count": 982,
     "label": "可信度需搭配資料品質、模型一致性及樣本外回測解讀；非獲利保證"
   },
   "model_comparison": {
@@ -167,49 +167,31 @@
     "models": [
       {
         "name": "Logistic Regression",
-        "accuracy": 0.6289500509683996,
-        "balanced_accuracy": 0.6285568555606444,
-        "brier_score": 0.22603752724407494,
-        "n_test": 981,
-        "majority_baseline_accuracy": 0.5208970438328236
+        "accuracy": 0.6283095723014257,
+        "balanced_accuracy": 0.6278995849277674,
+        "brier_score": 0.22614591416962093,
+        "n_test": 982,
+        "majority_baseline_accuracy": 0.5203665987780041
       },
       {
         "name": "Random Forest",
-        "accuracy": 0.6890927624872579,
-        "balanced_accuracy": 0.6862014406462089,
-        "brier_score": 0.1960583674235374,
-        "n_test": 981,
-        "majority_baseline_accuracy": 0.5208970438328236
+        "accuracy": 0.6883910386965377,
+        "balanced_accuracy": 0.6855464286753005,
+        "brier_score": 0.19642968263108262,
+        "n_test": 982,
+        "majority_baseline_accuracy": 0.5203665987780041
       },
       {
         "name": "Extra Trees",
-        "accuracy": 0.6860346585117227,
-        "balanced_accuracy": 0.6831806636965483,
-        "brier_score": 0.1971359503545816,
-        "n_test": 981,
-        "majority_baseline_accuracy": 0.5208970438328236
+        "accuracy": 0.685336048879837,
+        "balanced_accuracy": 0.6825279103876085,
+        "brier_score": 0.19761160833995448,
+        "n_test": 982,
+        "majority_baseline_accuracy": 0.5203665987780041
       }
     ]
   },
   "history": [
-    {
-      "date": "2023-08-18",
-      "open": 31.049999237060547,
-      "high": 31.200000762939453,
-      "low": 30.924999237060547,
-      "close": 30.962499618530273,
-      "volume": 30402880.0,
-      "ma5": 31.08499984741211,
-      "ma20": 31.765625,
-      "ma60": 32.04270839691162,
-      "rsi14": 25.110055167064047,
-      "macd": -0.2993130614230637,
-      "macd_signal": -0.18883919576548452,
-      "macd_hist": -0.11047386565757916,
-      "bb_upper": 32.70657493607334,
-      "bb_mid": 31.765625,
-      "bb_lower": 30.824675063926662
-    },
     {
       "date": "2023-08-21",
       "open": 31.049999237060547,
@@ -14575,115 +14557,163 @@
       "bb_lower": 85.35063682661175
     },
     {
+      "date": "2026-12-02",
+      "open": 100.0,
+      "high": 100.19999694824219,
+      "low": 96.75,
+      "close": 97.30000305175781,
+      "volume": 126735213.0,
+      "ma5": 95.47000122070312,
+      "ma20": 95.14999923706054,
+      "ma60": 104.71500002543131,
+      "rsi14": 45.99341945702145,
+      "macd": -2.4061701759073344,
+      "macd_signal": -3.396453984829442,
+      "macd_hist": 0.9902838089221078,
+      "bb_upper": 104.89339066081907,
+      "bb_mid": 95.14999923706054,
+      "bb_lower": 85.40660781330202
+    },
+    {
       "date": "2026-12-03",
       "open": 97.1,
       "high": 99.4,
       "low": 97.0,
       "close": 99.2,
       "volume": 94145212.0,
-      "ma5": 95.85000061035156,
-      "ma20": 95.24499908447265,
-      "ma60": 104.74666664123535,
-      "rsi14": 48.10811090796847,
-      "macd": -2.2546034677854436,
-      "macd_signal": -3.366140643205064,
-      "macd_hist": 1.1115371754196204,
-      "bb_upper": 105.11291043421359,
-      "bb_mid": 95.24499908447265,
-      "bb_lower": 85.37708773473172
+      "ma5": 96.74000152587891,
+      "ma20": 95.2524991607666,
+      "ma60": 104.57,
+      "rsi14": 46.40522732413391,
+      "macd": -1.8944483308143987,
+      "macd_signal": -3.096052854026434,
+      "macd_hist": 1.2016045232120351,
+      "bb_upper": 105.12673288625052,
+      "bb_mid": 95.2524991607666,
+      "bb_lower": 85.37826543528269
     }
   ],
   "forecast": {
-    "direction": "DOWN",
-    "up_probability": 0.235714,
-    "down_probability": 0.764286,
+    "direction": "UP",
+    "up_probability": 0.688922,
+    "down_probability": 0.311078,
     "target_session": "下一個台灣交易日（未接官方交易日曆）"
   },
   "backtest": {
     "method": "purged expanding-window walk-forward",
-    "accuracy": 0.6860346585117227,
+    "accuracy": 0.685336048879837,
     "up_recall": 0.7553816046966731,
     "coverage": 1.0,
-    "base_rate": 0.5208970438328236,
-    "n_test": 981
+    "base_rate": 0.5203665987780041,
+    "n_test": 982
   },
   "explanation": {
-    "model_interpretation": "量化模型偏向下跌。",
+    "model_interpretation": "量化模型偏向上漲。",
     "market_factors": [
       {
         "name": "費城半導體指數",
-        "latest_return": -0.025942,
-        "tone": "偏空"
-      },
-      {
-        "name": "NASDAQ",
-        "latest_return": -0.004477,
-        "tone": "偏空"
-      },
-      {
-        "name": "S&P 500",
-        "latest_return": -0.000397,
-        "tone": "偏空"
-      },
-      {
-        "name": "道瓊指數",
-        "latest_return": 0.006322,
+        "latest_return": 0.039005,
         "tone": "偏多"
       },
       {
-        "name": "台積電 ADR",
-        "latest_return": -0.02038,
+        "name": "NASDAQ",
+        "latest_return": 0.003403,
+        "tone": "偏多"
+      },
+      {
+        "name": "S&P 500",
+        "latest_return": 0.000638,
+        "tone": "偏多"
+      },
+      {
+        "name": "道瓊指數",
+        "latest_return": -0.00196,
         "tone": "偏空"
       },
       {
+        "name": "台積電 ADR",
+        "latest_return": 0.013842,
+        "tone": "偏多"
+      },
+      {
         "name": "NVIDIA",
-        "latest_return": -0.031595,
+        "latest_return": -0.00758,
         "tone": "偏空"
       },
       {
         "name": "台積電",
-        "latest_return": 0.002165,
+        "latest_return": 0.013158,
         "tone": "偏多"
       },
       {
         "name": "台灣加權指數",
-        "latest_return": 0.019177,
-        "tone": "偏多"
-      },
-      {
-        "name": "台灣 ETF",
-        "latest_return": -0.030193,
+        "latest_return": -0.006934,
         "tone": "偏空"
       },
       {
+        "name": "台灣 ETF",
+        "latest_return": 0.027735,
+        "tone": "偏多"
+      },
+      {
         "name": "美元兌新台幣",
-        "latest_return": 0.00152,
+        "latest_return": 0.000304,
         "tone": "偏多"
       },
       {
         "name": "VIX 波動率指數",
-        "latest_return": -0.045691,
-        "tone": "偏空"
-      },
-      {
-        "name": "美國10年期公債殖利率",
-        "latest_return": 0.004353,
+        "latest_return": 0.003809,
         "tone": "偏多"
       },
       {
+        "name": "美國10年期公債殖利率",
+        "latest_return": -0.0,
+        "tone": "偏空"
+      },
+      {
         "name": "美國5年期公債殖利率",
-        "latest_return": 0.006548,
+        "latest_return": 0.000813,
         "tone": "偏多"
       }
     ],
     "news": {
-      "generated_at_utc": "2026-12-03T07:34:28+00:00",
+      "generated_at_utc": "2026-12-03T21:14:15+00:00",
       "method": "Google News RSS 標題關鍵字初步分類；非語意模型、非投資建議",
       "international": {
         "tone": "偏空",
         "keyword_score": -2,
-        "article_count": 8,
+        "article_count": 10,
         "items": [
+          {
+            "category": "國際市場",
+            "title": "Nasdaq stock market today: IXIC slips as semiconductor AI stocks diverge - Beinsure",
+            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2hMdjBNTU8tZmZpeVF4TWhlZWl1TndTTHhXOTJ1Mi0xSldHRHVLdzVpWGxWMG0xTGdtWW9NREp5YTgxY3BfcmI0NTNwVEN1bEhJOTBJZXVPNXd6N3I4TGd6TXFZZXA2WVhUbG1oYjJWTzlCaFpTWlBTek9RWEI2QXJHbVZDZHJPMl9CdEJWVDFrQzJFTVhOSjJmdkNhMzg?oc=5",
+            "source": "Beinsure",
+            "published_at": "2026-12-03T17:00+00:00",
+            "keyword_score": 0,
+            "positive_terms": [],
+            "negative_terms": []
+          },
+          {
+            "category": "國際市場",
+            "title": "US Jobs Report Friday: Release Time, Unemployment Forecast and What It Means for the Fed - Aktualita.co",
+            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1RSURHTjhwaFcxcHJNem9vdkZvVHlvcEZGamFNUk1SSERuNHNwWTIzdlJpUVUydDFtc1FfMTlRMHktUE1YeXVUc1o3T0pNMU1iWnpKSzczOGVNOEFDSWs0Zks0Uno2X2hGem1OYnNHX3dqS1FudjVFM2pmOWduSjVTZw?oc=5",
+            "source": "Aktualita.co",
+            "published_at": "2026-12-03T11:38+00:00",
+            "keyword_score": 0,
+            "positive_terms": [],
+            "negative_terms": []
+          },
+          {
+            "category": "國際市場",
+            "title": "郭恭克專欄》AI半導體反彈難掩高利率陰影，美、台股12月進入基本面與估值的雙重考驗 - 信傳媒",
+            "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CbG55NDZSQWNCMHJSX1JYZy1iMnotVzgyTU42OEYtNU5GZ2Y3am11dHBBeXlDLW1UTkVfS01NTXdaNTA2TFpHekJrZUFmZWdNMmMyelF2OGpEdw?oc=5",
+            "source": "信傳媒",
+            "published_at": "2026-12-02T23:25+00:00",
+            "keyword_score": 0,
+            "positive_terms": [],
+            "negative_terms": []
+          },
           {
             "category": "國際市場",
             "title": "Stock Market Today: S&P 500 & Nasdaq Rally as Nvidia Gains Over 3% - Coinpaper",
@@ -14698,37 +14728,15 @@
           },
           {
             "category": "國際市場",
-            "title": "Core PCE at 3.3%: Is the December Fed Rate Hike Already Priced In? - KuCoin",
-            "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUmVsbm1UUFZIN3JLT0c0U3ljcjlFclM5cGpiRzE3akZQSXBqVDdteHJFMjVUZl9mdmlKYThWZWxqM3pPQ0JGTk5TRHpBbnQzNGwxN01MbkxIZVJvenVJdG9VUmhDQkF1TUN0b1VhLTRwd3ltdXlTZ1l6bDJ0dl9JNW9WYWlTUzVFM3gwVTBFSU9TTmhUeUE?oc=5",
-            "source": "KuCoin",
-            "published_at": "2026-11-30T10:16+00:00",
+            "title": "【美股盤前1127】關稅擔憂過度？那斯達克一度重挫後收斂跌幅！｜豐雲學堂 2026 年 11 月 - 永豐金證券",
+            "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQS01XbjgtdHhOQkVpUV84Zk1XR2phZUg4dUtkRmZtYkpBVFhZaDNuOW14TGswcVZ1OXlpc0g2clotemFRaUo5WlJMdDlzSWJTei13SUc2aVN2TXdkMWNveTZ2ZkRxa1FuNVBCUEVVRDFmRjN2cU9JYWNDWVM4RnRWekExNU1NVEduSFp3QVNfaFdiR2pHQVhtdEVBbURsRU1BME55NE9ZOXlONXh2UHVfaUN6WV9PZHd3dXp1OXRjb3F5Qkk3Zm1WU2RXV3pZanlGTXNfTzNyRXl1dkcyTlRqYTItWlFyNy1RdmFqZ0VqN1FpV3ZNS3NnY29KQVJMUUVVbjhrV05EOUlud0VZeDM0dnkwRnhNVWtnVHJKRk40QjEzckdYbDNtOHc1X3JNLVBkbU9Rc2hlQnNWMVU4NUNuWThkU1U2WHpSeFZLTnZ6cGU3eVJrSlJValdlUTR2R2MyS29rSV9zSkZiSzhUMTNuWjFkX29VZFdYWWVNa0xFQnBJSGFYRU1qNVA5WnFBVEs5VnNPem1CeUFPQUtSTnZ3Ql9ZRQ?oc=5",
+            "source": "永豐金證券",
+            "published_at": "2026-11-27T08:12+00:00",
             "keyword_score": -1,
             "positive_terms": [],
             "negative_terms": [
-              "rate hike"
+              "關稅"
             ]
-          },
-          {
-            "category": "國際市場",
-            "title": "Fed Rate Hike December 2026: What It Means for Stocks, AI and Bitcoin Into 2027 - Investing.com",
-            "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbDVOVUZ5OWFiS214a3g1RkZ5bzc3UlFLWkoycjU2WW5jRWZLemZwOGFVYzBSZHJPMlJSdEsxU0lBd0JUS0N4R1k4azhnVE9JSldrNWM0djBkZEFOdVlHMUFxdlNERWkyT09jWXRYelozRlpQOGFaSkI2SDRSUmJycndRbzhjUE85NFFDeGxEZENUeHlENnVFemJZdDRIUmh0TmltVUpuNVRDNFRUYTJzTGI2MW5SRk9GaktpT245MA?oc=5",
-            "source": "Investing.com",
-            "published_at": "2026-11-30T07:58+00:00",
-            "keyword_score": -1,
-            "positive_terms": [],
-            "negative_terms": [
-              "rate hike"
-            ]
-          },
-          {
-            "category": "國際市場",
-            "title": "What the Dec. 4 US jobs report could change for Bitcoin - Crypto News",
-            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNVVIRlRSdjVGWlRzOGNTaUN5YnhOZHhIMVV3bUJ2cG5NZXB6aXhIQVZEMlFZV04tNEl6QThtaWZiSE9xTEtCNEg3RVZTSmtaUEViNVBTVFRDeHFJSWM2Mmk3ZE5QTkR2MmpxTmJmTTNPZlV1SVNSaV9YeGFoRnF2ZQ?oc=5",
-            "source": "Crypto News",
-            "published_at": "2026-11-28T20:11+00:00",
-            "keyword_score": 0,
-            "positive_terms": [],
-            "negative_terms": []
           },
           {
             "category": "國際市場",
@@ -14741,18 +14749,6 @@
             "negative_terms": [
               "tariff"
             ]
-          },
-          {
-            "category": "國際市場",
-            "title": "AI doubts and rate pressures shake US stock market rally - Chosunbiz",
-            "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWWRBbXlkYjVPc2dHRHhPR1lxUk9mb0xMbm1lTkdqY3dtaG5YYnNxcThhV2loTzh5aEJrbUdIRzdnTzZCektHUFRvOXdRSThaNGdueHRJODNvcmNIVWtrMXZuNGF4QXY2dTM3TWFrWUpUNUU4dVIxZzhSRFhjVUg4WV9GcGZFV0Jq0gGcAUFVX3lxTE8xcnRkY0ZQZVhOLWhQRG5KaWh5a21QSjktVXAtTC1WT1BxU2hJWnEwdGY3R2J3eWp4cGw4QTZFdll3dXdmNGtYcFFVa2trNjA0RG55TjY2UG1DUF9wZmFKbnVCdTc1VkNhOVBHQ196REMzTWZMNHJKb0lOS0xqMWJtTi1Hc1RMdDFPQVJlRVpxLXZaVjlZTHVsN2R0WQ?oc=5",
-            "source": "Chosunbiz",
-            "published_at": "2026-11-23T01:24+00:00",
-            "keyword_score": 1,
-            "positive_terms": [
-              "rally"
-            ],
-            "negative_terms": []
           }
         ]
       },
@@ -14773,15 +14769,13 @@
           },
           {
             "category": "台灣市場",
-            "title": "合庫金首席經濟學家徐千婷：台灣央行12月升息半碼機率達7成 - 自由財經",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5COXhEVDBEeTQyM29KSUgyWG1nVVlwX29QVjZzRW5ONEJZVjBmVUpYQllvR2gzY2VPMVNKTjNGMG1mZVJULXUyZlpMcGZCU3ktNU9NQXRQcWxrSFZJN21z0gFkQVVfeXFMUFB3YzBvSktRZGh4MFctTEd1cW9tcEJ3VXI1SGVuamRZeEJMem1BLTEwUi13dmhLQWltb3BQaXdzUGZ4Q2F6R0IyN251dXRzVDJSNDhtSEc4aWRDR1YwRlM4dXJnRw?oc=5",
-            "source": "自由財經",
-            "published_at": "2026-11-30T08:51+00:00",
-            "keyword_score": -1,
+            "title": "外資歸隊台股強彈- 台灣股市- 新聞 - 華人今日網",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MOEJyQWNiTGR5bzRWUXFHUWxnaFplMlVsRnd4RWFKNF9nSWVjWEZ0TWQ5bjFhMHVvSTJGRVlKTFROcFBjelM4MGlxNUZTODhRWnNwNGZhT2VydUo0UkszN0RZTVVUdw?oc=5",
+            "source": "華人今日網",
+            "published_at": "2026-11-29T08:00+00:00",
+            "keyword_score": 0,
             "positive_terms": [],
-            "negative_terms": [
-              "升息"
-            ]
+            "negative_terms": []
           },
           {
             "category": "台灣市場",
@@ -14797,9 +14791,9 @@
           },
           {
             "category": "台灣市場",
-            "title": "〈華南金法說〉央行不排除年底前升息！蕭玉美看AI與出口支撐動能 台幣震盪偏升 - 鉅亨網",
-            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCS1JkYUYxMks5VXdKRWpIUzRTS21JZmVkUUE1bF92dzU1bFFLMTRTWTZ0emFrOVZLd2VSa3ZETnFpTUt0Vk9XTVJVYzhUX0k?oc=5",
-            "source": "鉅亨網",
+            "title": "〈華南金法說〉央行不排除年底前升息！蕭玉美看AI與出口支撐動能 台幣震盪偏升 - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1la1dyRTB5dTA4eFZiZ3hfVG1hTGRMbEoxWUNscm1STkttTzVnbV9TZ3JRbW1iNmZfY0tFaUEwTVVWbFY3RFR6UDlPSkExd2tGNG5aTF9TZk5obTFrZ3pwU0hBNGlVbkh0RDZIS0w4bDVvcDY0OGc3eGdzRkluZw?oc=5",
+            "source": "TradingView",
             "published_at": "2026-11-26T12:21+00:00",
             "keyword_score": -1,
             "positive_terms": [],
@@ -14809,10 +14803,10 @@
           },
           {
             "category": "台灣市場",
-            "title": "台美利差牽動12月利率決策 張建一估央行若升息可能僅半碼 | 中央廣播電臺 - LINE TODAY",
-            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tTHlUUUE5QzFlekVpUHpHbC1lZ25Ea1pQLXlBMXdWQzdGYUxiTnF5RTd6RmZhWHNxVENiM1Z2NEhYcWFmUDZsWUh4YllKVmdpS0dlUURB?oc=5",
-            "source": "LINE TODAY",
-            "published_at": "2026-11-25T10:44+00:00",
+            "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由時報",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DdUVDc2hCQk9yR1h1YnMzS2IzbGRKV0JDS3lwY3pLZWx5VDRtQl9LYnBub1hZSmEyanE1eWNrVVM3UEt6MnZSU0NsOTdQWk8xUFAzOE9DanQ?oc=5",
+            "source": "自由時報",
+            "published_at": "2026-11-26T08:43+00:00",
             "keyword_score": -1,
             "positive_terms": [],
             "negative_terms": [
@@ -14821,20 +14815,22 @@
           },
           {
             "category": "台灣市場",
-            "title": "加權指數重挫 1,926 點，創歷史第 6 大紀錄！股災 3 大潛在原因、重災區與避風港一次看｜股市話題 - 永豐金證券",
-            "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQVERtdnRSd0NLY0RscnhJcnZCcFhNeVVoRW1TOTZKLWRDWVRZbFdMV2lxWmJfMGJzZnNoNHlJQ3ZXR1VqY2RodG5BQ2dZNDktc0ZoRXFlT2Z3ZU82TmFpOEZnNVVLTGN2X05xZjYtWTY3MW9CMzJjX2o0VEpwZE04WUlBdW5qUkFTQnhCNnd0SVY0WTdIU00xcmp4MUwzb21ITnN4OVNUbDBlTlNQSEVCUlV2T0htcmNHbGxkd2FuQjVaOGFBMFppUTl1YTk4bm5aNUszQnlwT0dIQnlOcy04NmZMbnVMSVhmZWRBWEZIaERxVGxPcGMzcXZtMDdDVUdsLTZ5MnBqODcySmZkcXBmSDhrQi1kUDlaVzRMMHlaOVIteWdwUVZId191dFhBYXZGbHIwejR6V1dJbmJFQnF1elJwNngxd1Q2MGV4WkpsYzFvVjc3b2xXaGVFOE1BQ2tacFNQRmVfY0tQRUVxTEhJZjQ5ZGZ3LVJBXzBWckZTT0syS2hDLUFNMHIwWWNsd3VWQXh1bi1qQ216MEJiaWtfZkE5bXRDMEU0NGEzWXA4X0VCNFNZZVlBMDhQLTZMNEd3WUs1dEJLRWdoRzdSZjZESE9yVnAwS0V1cFZsQnQ3YzZHLXVVb213cTFtdks4SGl4dHNZRmdaeDdVOTlVVnBaVzRyZlliX1pyM1VzTUNaajNnYTlFZEtpTFpOaHo1TkF4RV9RRmVvZzk1NGdmc2VGOEZrYl9BVDg?oc=5",
-            "source": "永豐金證券",
-            "published_at": "2026-11-25T09:33+00:00",
-            "keyword_score": 0,
+            "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由財經",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQ2JOVkJXUzVPV29DOVRlcWk2Q0VsOVNNQmdTS1FZRWdIS2dVYlJSdmw0NmhLNlE2bjA5QWlLWTJJLVNlU3ZTQ0lkRXYtbzJLblNnSi11X2xJek1Sa3FN0gFkQVVfeXFMT0NMWlB1TExYMWpiOWk0U3k4cWVPQTRiNE5IaDNuMEtKLTNGNmZQQmJESnpzUmU1cE1qRXRaSWVwTjdZR2Q0UERqa0JRUllkVmZsQUE5NW5nZEh1LWU2Z0RSRllJOA?oc=5",
+            "source": "自由財經",
+            "published_at": "2026-11-26T08:43+00:00",
+            "keyword_score": -1,
             "positive_terms": [],
-            "negative_terms": []
+            "negative_terms": [
+              "升息"
+            ]
           }
         ]
       },
       "industry": {
         "tone": "中性或訊號不足",
         "keyword_score": 0,
-        "article_count": 4,
+        "article_count": 2,
         "items": [
           {
             "category": "產業消息",
@@ -14855,30 +14851,40 @@
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
-          },
-          {
-            "category": "產業消息",
-            "title": "TSMC Deep Dive: AI Bubble Fears and the Misread Pick-and-Shovel Seller - TradingKey",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWhtdnZvNlYzTzhwOThJQ2JlbTNKTU84M2xwT0pUU2xKOVlpN2puMEJQeDFNaWh0emJEOFdSaDZieTVNamoyZUVVVWlPQmEzY3FKcnpoMTBnNmVDR3BOU0JiU21TUFlHVks3ZHlNRElqY1ZnM2FKbWMySk1GX0l4dGlWVXhHcTMzU00tZ1NtZnUyWGgxWF8wdWRYUlBZcURReWp6a0dBR0NxNWM?oc=5",
-            "source": "TradingKey",
-            "published_at": "2026-11-30T09:46+00:00",
-            "keyword_score": 0,
-            "positive_terms": [],
-            "negative_terms": []
-          },
-          {
-            "category": "產業消息",
-            "title": "【22:31 即時新聞】Taiwan Semiconductor Manufacturing (TSM) 飆漲逾20%／受惠AI晶片族群強彈與高層增持加持 - CMoney投資網誌",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWdRYU9EeWVxYVluX3BNUWtPVGROXzR1eFNmdnlvVjNpNFlJanRSUk1uYkZSNzlTeHFqZ1ktTnNOeVJnX20taDFzek1mZXhLMFppaFR5OTJUYXNGTUZPZU5fZ2VXeFFEOFNSNDQxZGh4Q0pobEsxUi01UGNTR3dCQjZRQy1zdkxyX0ZlSUVn?oc=5",
-            "source": "CMoney投資網誌",
-            "published_at": "2026-11-23T14:42+00:00",
-            "keyword_score": 0,
-            "positive_terms": [],
-            "negative_terms": []
           }
         ]
       },
       "items": [
+        {
+          "category": "國際市場",
+          "title": "Nasdaq stock market today: IXIC slips as semiconductor AI stocks diverge - Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2hMdjBNTU8tZmZpeVF4TWhlZWl1TndTTHhXOTJ1Mi0xSldHRHVLdzVpWGxWMG0xTGdtWW9NREp5YTgxY3BfcmI0NTNwVEN1bEhJOTBJZXVPNXd6N3I4TGd6TXFZZXA2WVhUbG1oYjJWTzlCaFpTWlBTek9RWEI2QXJHbVZDZHJPMl9CdEJWVDFrQzJFTVhOSjJmdkNhMzg?oc=5",
+          "source": "Beinsure",
+          "published_at": "2026-12-03T17:00+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
+        {
+          "category": "國際市場",
+          "title": "US Jobs Report Friday: Release Time, Unemployment Forecast and What It Means for the Fed - Aktualita.co",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1RSURHTjhwaFcxcHJNem9vdkZvVHlvcEZGamFNUk1SSERuNHNwWTIzdlJpUVUydDFtc1FfMTlRMHktUE1YeXVUc1o3T0pNMU1iWnpKSzczOGVNOEFDSWs0Zks0Uno2X2hGem1OYnNHX3dqS1FudjVFM2pmOWduSjVTZw?oc=5",
+          "source": "Aktualita.co",
+          "published_at": "2026-12-03T11:38+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
+        {
+          "category": "國際市場",
+          "title": "郭恭克專欄》AI半導體反彈難掩高利率陰影，美、台股12月進入基本面與估值的雙重考驗 - 信傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CbG55NDZSQWNCMHJSX1JYZy1iMnotVzgyTU42OEYtNU5GZ2Y3am11dHBBeXlDLW1UTkVfS01NTXdaNTA2TFpHekJrZUFmZWdNMmMyelF2OGpEdw?oc=5",
+          "source": "信傳媒",
+          "published_at": "2026-12-02T23:25+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
         {
           "category": "產業消息",
           "title": "半導體進場良機！外媒推「3檔」值得買 台積電、美光入列 - TVBS新聞",
@@ -14922,57 +14928,11 @@
           "negative_terms": []
         },
         {
-          "category": "國際市場",
-          "title": "Core PCE at 3.3%: Is the December Fed Rate Hike Already Priced In? - KuCoin",
-          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNUmVsbm1UUFZIN3JLT0c0U3ljcjlFclM5cGpiRzE3akZQSXBqVDdteHJFMjVUZl9mdmlKYThWZWxqM3pPQ0JGTk5TRHpBbnQzNGwxN01MbkxIZVJvenVJdG9VUmhDQkF1TUN0b1VhLTRwd3ltdXlTZ1l6bDJ0dl9JNW9WYWlTUzVFM3gwVTBFSU9TTmhUeUE?oc=5",
-          "source": "KuCoin",
-          "published_at": "2026-11-30T10:16+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "rate hike"
-          ]
-        },
-        {
-          "category": "產業消息",
-          "title": "TSMC Deep Dive: AI Bubble Fears and the Misread Pick-and-Shovel Seller - TradingKey",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWhtdnZvNlYzTzhwOThJQ2JlbTNKTU84M2xwT0pUU2xKOVlpN2puMEJQeDFNaWh0emJEOFdSaDZieTVNamoyZUVVVWlPQmEzY3FKcnpoMTBnNmVDR3BOU0JiU21TUFlHVks3ZHlNRElqY1ZnM2FKbWMySk1GX0l4dGlWVXhHcTMzU00tZ1NtZnUyWGgxWF8wdWRYUlBZcURReWp6a0dBR0NxNWM?oc=5",
-          "source": "TradingKey",
-          "published_at": "2026-11-30T09:46+00:00",
-          "keyword_score": 0,
-          "positive_terms": [],
-          "negative_terms": []
-        },
-        {
           "category": "台灣市場",
-          "title": "合庫金首席經濟學家徐千婷：台灣央行12月升息半碼機率達7成 - 自由財經",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5COXhEVDBEeTQyM29KSUgyWG1nVVlwX29QVjZzRW5ONEJZVjBmVUpYQllvR2gzY2VPMVNKTjNGMG1mZVJULXUyZlpMcGZCU3ktNU9NQXRQcWxrSFZJN21z0gFkQVVfeXFMUFB3YzBvSktRZGh4MFctTEd1cW9tcEJ3VXI1SGVuamRZeEJMem1BLTEwUi13dmhLQWltb3BQaXdzUGZ4Q2F6R0IyN251dXRzVDJSNDhtSEc4aWRDR1YwRlM4dXJnRw?oc=5",
-          "source": "自由財經",
-          "published_at": "2026-11-30T08:51+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "升息"
-          ]
-        },
-        {
-          "category": "國際市場",
-          "title": "Fed Rate Hike December 2026: What It Means for Stocks, AI and Bitcoin Into 2027 - Investing.com",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbDVOVUZ5OWFiS214a3g1RkZ5bzc3UlFLWkoycjU2WW5jRWZLemZwOGFVYzBSZHJPMlJSdEsxU0lBd0JUS0N4R1k4azhnVE9JSldrNWM0djBkZEFOdVlHMUFxdlNERWkyT09jWXRYelozRlpQOGFaSkI2SDRSUmJycndRbzhjUE85NFFDeGxEZENUeHlENnVFemJZdDRIUmh0TmltVUpuNVRDNFRUYTJzTGI2MW5SRk9GaktpT245MA?oc=5",
-          "source": "Investing.com",
-          "published_at": "2026-11-30T07:58+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "rate hike"
-          ]
-        },
-        {
-          "category": "國際市場",
-          "title": "What the Dec. 4 US jobs report could change for Bitcoin - Crypto News",
-          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNVVIRlRSdjVGWlRzOGNTaUN5YnhOZHhIMVV3bUJ2cG5NZXB6aXhIQVZEMlFZV04tNEl6QThtaWZiSE9xTEtCNEg3RVZTSmtaUEViNVBTVFRDeHFJSWM2Mmk3ZE5QTkR2MmpxTmJmTTNPZlV1SVNSaV9YeGFoRnF2ZQ?oc=5",
-          "source": "Crypto News",
-          "published_at": "2026-11-28T20:11+00:00",
+          "title": "外資歸隊台股強彈- 台灣股市- 新聞 - 華人今日網",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MOEJyQWNiTGR5bzRWUXFHUWxnaFplMlVsRnd4RWFKNF9nSWVjWEZ0TWQ5bjFhMHVvSTJGRVlKTFROcFBjelM4MGlxNUZTODhRWnNwNGZhT2VydUo0UkszN0RZTVVUdw?oc=5",
+          "source": "華人今日網",
+          "published_at": "2026-11-29T08:00+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
@@ -14990,11 +14950,47 @@
           ]
         },
         {
+          "category": "國際市場",
+          "title": "【美股盤前1127】關稅擔憂過度？那斯達克一度重挫後收斂跌幅！｜豐雲學堂 2026 年 11 月 - 永豐金證券",
+          "url": "https://news.google.com/rss/articles/CBMiowNBVV95cUxQS01XbjgtdHhOQkVpUV84Zk1XR2phZUg4dUtkRmZtYkpBVFhZaDNuOW14TGswcVZ1OXlpc0g2clotemFRaUo5WlJMdDlzSWJTei13SUc2aVN2TXdkMWNveTZ2ZkRxa1FuNVBCUEVVRDFmRjN2cU9JYWNDWVM4RnRWekExNU1NVEduSFp3QVNfaFdiR2pHQVhtdEVBbURsRU1BME55NE9ZOXlONXh2UHVfaUN6WV9PZHd3dXp1OXRjb3F5Qkk3Zm1WU2RXV3pZanlGTXNfTzNyRXl1dkcyTlRqYTItWlFyNy1RdmFqZ0VqN1FpV3ZNS3NnY29KQVJMUUVVbjhrV05EOUlud0VZeDM0dnkwRnhNVWtnVHJKRk40QjEzckdYbDNtOHc1X3JNLVBkbU9Rc2hlQnNWMVU4NUNuWThkU1U2WHpSeFZLTnZ6cGU3eVJrSlJValdlUTR2R2MyS29rSV9zSkZiSzhUMTNuWjFkX29VZFdYWWVNa0xFQnBJSGFYRU1qNVA5WnFBVEs5VnNPem1CeUFPQUtSTnZ3Ql9ZRQ?oc=5",
+          "source": "永豐金證券",
+          "published_at": "2026-11-27T08:12+00:00",
+          "keyword_score": -1,
+          "positive_terms": [],
+          "negative_terms": [
+            "關稅"
+          ]
+        },
+        {
           "category": "台灣市場",
-          "title": "〈華南金法說〉央行不排除年底前升息！蕭玉美看AI與出口支撐動能 台幣震盪偏升 - 鉅亨網",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBCS1JkYUYxMks5VXdKRWpIUzRTS21JZmVkUUE1bF92dzU1bFFLMTRTWTZ0emFrOVZLd2VSa3ZETnFpTUt0Vk9XTVJVYzhUX0k?oc=5",
-          "source": "鉅亨網",
+          "title": "〈華南金法說〉央行不排除年底前升息！蕭玉美看AI與出口支撐動能 台幣震盪偏升 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1la1dyRTB5dTA4eFZiZ3hfVG1hTGRMbEoxWUNscm1STkttTzVnbV9TZ3JRbW1iNmZfY0tFaUEwTVVWbFY3RFR6UDlPSkExd2tGNG5aTF9TZk5obTFrZ3pwU0hBNGlVbkh0RDZIS0w4bDVvcDY0OGc3eGdzRkluZw?oc=5",
+          "source": "TradingView",
           "published_at": "2026-11-26T12:21+00:00",
+          "keyword_score": -1,
+          "positive_terms": [],
+          "negative_terms": [
+            "升息"
+          ]
+        },
+        {
+          "category": "台灣市場",
+          "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DdUVDc2hCQk9yR1h1YnMzS2IzbGRKV0JDS3lwY3pLZWx5VDRtQl9LYnBub1hZSmEyanE1eWNrVVM3UEt6MnZSU0NsOTdQWk8xUFAzOE9DanQ?oc=5",
+          "source": "自由時報",
+          "published_at": "2026-11-26T08:43+00:00",
+          "keyword_score": -1,
+          "positive_terms": [],
+          "negative_terms": [
+            "升息"
+          ]
+        },
+        {
+          "category": "台灣市場",
+          "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由財經",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQ2JOVkJXUzVPV29DOVRlcWk2Q0VsOVNNQmdTS1FZRWdIS2dVYlJSdmw0NmhLNlE2bjA5QWlLWTJJLVNlU3ZTQ0lkRXYtbzJLblNnSi11X2xJek1Sa3FN0gFkQVVfeXFMT0NMWlB1TExYMWpiOWk0U3k4cWVPQTRiNE5IaDNuMEtKLTNGNmZQQmJESnpzUmU1cE1qRXRaSWVwTjdZR2Q0UERqa0JRUllkVmZsQUE5NW5nZEh1LWU2Z0RSRllJOA?oc=5",
+          "source": "自由財經",
+          "published_at": "2026-11-26T08:43+00:00",
           "keyword_score": -1,
           "positive_terms": [],
           "negative_terms": [
@@ -15014,47 +15010,13 @@
           ]
         },
         {
-          "category": "台灣市場",
-          "title": "台美利差牽動12月利率決策 張建一估央行若升息可能僅半碼 | 中央廣播電臺 - LINE TODAY",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5tTHlUUUE5QzFlekVpUHpHbC1lZ25Ea1pQLXlBMXdWQzdGYUxiTnF5RTd6RmZhWHNxVENiM1Z2NEhYcWFmUDZsWUh4YllKVmdpS0dlUURB?oc=5",
-          "source": "LINE TODAY",
-          "published_at": "2026-11-25T10:44+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "升息"
-          ]
-        },
-        {
-          "category": "台灣市場",
-          "title": "加權指數重挫 1,926 點，創歷史第 6 大紀錄！股災 3 大潛在原因、重災區與避風港一次看｜股市話題 - 永豐金證券",
-          "url": "https://news.google.com/rss/articles/CBMitwRBVV95cUxQVERtdnRSd0NLY0RscnhJcnZCcFhNeVVoRW1TOTZKLWRDWVRZbFdMV2lxWmJfMGJzZnNoNHlJQ3ZXR1VqY2RodG5BQ2dZNDktc0ZoRXFlT2Z3ZU82TmFpOEZnNVVLTGN2X05xZjYtWTY3MW9CMzJjX2o0VEpwZE04WUlBdW5qUkFTQnhCNnd0SVY0WTdIU00xcmp4MUwzb21ITnN4OVNUbDBlTlNQSEVCUlV2T0htcmNHbGxkd2FuQjVaOGFBMFppUTl1YTk4bm5aNUszQnlwT0dIQnlOcy04NmZMbnVMSVhmZWRBWEZIaERxVGxPcGMzcXZtMDdDVUdsLTZ5MnBqODcySmZkcXBmSDhrQi1kUDlaVzRMMHlaOVIteWdwUVZId191dFhBYXZGbHIwejR6V1dJbmJFQnF1elJwNngxd1Q2MGV4WkpsYzFvVjc3b2xXaGVFOE1BQ2tacFNQRmVfY0tQRUVxTEhJZjQ5ZGZ3LVJBXzBWckZTT0syS2hDLUFNMHIwWWNsd3VWQXh1bi1qQ216MEJiaWtfZkE5bXRDMEU0NGEzWXA4X0VCNFNZZVlBMDhQLTZMNEd3WUs1dEJLRWdoRzdSZjZESE9yVnAwS0V1cFZsQnQ3YzZHLXVVb213cTFtdks4SGl4dHNZRmdaeDdVOTlVVnBaVzRyZlliX1pyM1VzTUNaajNnYTlFZEtpTFpOaHo1TkF4RV9RRmVvZzk1NGdmc2VGOEZrYl9BVDg?oc=5",
-          "source": "永豐金證券",
-          "published_at": "2026-11-25T09:33+00:00",
-          "keyword_score": 0,
-          "positive_terms": [],
-          "negative_terms": []
-        },
-        {
-          "category": "產業消息",
-          "title": "【22:31 即時新聞】Taiwan Semiconductor Manufacturing (TSM) 飆漲逾20%／受惠AI晶片族群強彈與高層增持加持 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWdRYU9EeWVxYVluX3BNUWtPVGROXzR1eFNmdnlvVjNpNFlJanRSUk1uYkZSNzlTeHFqZ1ktTnNOeVJnX20taDFzek1mZXhLMFppaFR5OTJUYXNGTUZPZU5fZ2VXeFFEOFNSNDQxZGh4Q0pobEsxUi01UGNTR3dCQjZRQy1zdkxyX0ZlSUVn?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-11-23T14:42+00:00",
-          "keyword_score": 0,
-          "positive_terms": [],
-          "negative_terms": []
-        },
-        {
           "category": "國際市場",
-          "title": "AI doubts and rate pressures shake US stock market rally - Chosunbiz",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNWWRBbXlkYjVPc2dHRHhPR1lxUk9mb0xMbm1lTkdqY3dtaG5YYnNxcThhV2loTzh5aEJrbUdIRzdnTzZCektHUFRvOXdRSThaNGdueHRJODNvcmNIVWtrMXZuNGF4QXY2dTM3TWFrWUpUNUU4dVIxZzhSRFhjVUg4WV9GcGZFV0Jq0gGcAUFVX3lxTE8xcnRkY0ZQZVhOLWhQRG5KaWh5a21QSjktVXAtTC1WT1BxU2hJWnEwdGY3R2J3eWp4cGw4QTZFdll3dXdmNGtYcFFVa2trNjA0RG55TjY2UG1DUF9wZmFKbnVCdTc1VkNhOVBHQ196REMzTWZMNHJKb0lOS0xqMWJtTi1Hc1RMdDFPQVJlRVpxLXZaVjlZTHVsN2R0WQ?oc=5",
-          "source": "Chosunbiz",
-          "published_at": "2026-11-23T01:24+00:00",
-          "keyword_score": 1,
-          "positive_terms": [
-            "rally"
-          ],
+          "title": "US stock market today: Nasdaq and S&P 500 fall as Nvidia and AI stocks slide, Dow gains - Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWXhISFVWZllNX2ItSVRiWFVqSDFNQzloY29ZNGJjR04wa2lyRWx5Q1Nibjk1SGEzOHNMN0FrU2RiLV9JNW8yQjdHa25EZWRYLXliQzc2RDh5YWRUUHlWX1FRcHpNZmJySFJXM0t1d0lRd1RsSGNpSWF5NTJjNjV4UHR3?oc=5",
+          "source": "Beinsure",
+          "published_at": "2026-11-24T08:00+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
           "negative_terms": []
         },
         {
@@ -15069,15 +15031,25 @@
         },
         {
           "category": "國際市場",
-          "title": "US Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 sink on AI selloff after Anthropic IPO - Beinsure",
-          "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQbmJmUDJ0WXpXTnRmTzBXTHRuYW1OeWFSa2NTUmlzdWxfcE16LTlSckc2SURrSUtTMC1aV28tU2U3WEpCM2w3VmhUSXVDSkFEdEwyTnJUWW9pNnZKVHFMR2QzbC1Ib0FPX3hzbzl2cUdhb00xT0dwbTBYQUlJZUloR09TRXlQZl9pMzVkTGpwLW9ES2l4RXJ5UjBjbmhidw?oc=5",
+          "title": "Nasdaq stock market today: 2026 gains erased as Wall Street warns of further losses - Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVpoZTBJdzBfamJDSm95LWhGRDhzMjJ5dmNBbTFNR2UtTTJYYjBNek94R0tUT1VBVnFlb2V0dlREbjdwUjkxTkd5b3hNRUFMTkFkVElQUVZDSVlyVkoxQmVENy1ySm9aY2tabXF5OTNkenpRVXUtWEluYkRIMW5ULUY4UDRTVi1k?oc=5",
           "source": "Beinsure",
           "published_at": "2026-11-20T08:00+00:00",
           "keyword_score": -1,
           "positive_terms": [],
           "negative_terms": [
-            "selloff"
+            "war"
           ]
+        },
+        {
+          "category": "國際市場",
+          "title": "CBOE Volatility Index (VIX) forecast: US stock market fear signals a possible bottom - Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2VsN2tRUFVVV2tNRktWbThwcGtMUExwNGpWbXZLN3dnLXpmT0JWNHVRUlNaV05wLTBBSC1rYWJxSDVla1pIcEp3cnFMR2lmMzNZZEdza3Rrd292SHYzR1R6d1NkSWhYOXdKV01nTjZnVmtqaUhQMFhBWTg3VU5xTkxqTUdhQnFoWUN4ZGZ2dDI1d2hVRjBhT084VDZsc2RMbVRVZVpqaXFOMjha?oc=5",
+          "source": "Beinsure",
+          "published_at": "2026-11-20T08:00+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
         }
       ],
       "source_errors": [],
@@ -15088,10 +15060,10 @@
       ]
     },
     "market_briefing": {
-      "generated_at_utc": "2026-12-03T07:34:28+00:00",
+      "generated_at_utc": "2026-12-03T21:14:15+00:00",
       "taiwan_data_date": "2026-12-03",
       "us_session_date": "2026-12-02",
-      "us_timezone_checked_at": "2026-12-03T02:34-05:00",
+      "us_timezone_checked_at": "2026-12-03T16:14-05:00",
       "us_market": [
         {
           "ticker": "^GSPC",
@@ -15249,11 +15221,23 @@
         "dealer_net_100m": 72.301,
         "total_net_100m": 526.472,
         "source": "TWSE BFI82U",
-        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=html&dayDate=20261203&type=day"
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=html&dayDate=20261203&type=day",
+        "0050_foreign_net_shares": 14721555,
+        "0050_trust_net_shares": 3480000,
+        "0050_dealer_net_shares": 10950339,
+        "0050_total_net_shares": 29151894,
+        "0050_flow_source": "TWSE T86",
+        "0050_flow_source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=html&date=20261203&selectType=ALLBUT0999"
       },
-      "etf_0050_institutional": null,
+      "etf_0050_institutional": {
+        "date": "2026-12-03",
+        "foreign_net_shares": 14721555,
+        "trust_net_shares": 3480000,
+        "dealer_net_shares": 10950339,
+        "total_net_shares": 29151894,
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=html&date=20261203&selectType=ALLBUT0999"
+      },
       "institutional_errors": [
-        "2026-12-03: T86找不到0050資料",
         "2026-10-23: T86找不到0050資料",
         "2026-10-23: BFI82U無資料或非交易日"
       ],
@@ -15287,6 +15271,27 @@
           "detail": "外資、投信及自營商合計；自營商自行買賣與避險部位合併計算。"
         },
         {
+          "group": "0050個別ETF籌碼",
+          "title": "0050外資買超 14,721,555 股",
+          "date": "2026-12-03",
+          "tone": "偏多",
+          "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
+        },
+        {
+          "group": "0050個別ETF籌碼",
+          "title": "0050投信買超 3,480,000 股",
+          "date": "2026-12-03",
+          "tone": "偏多",
+          "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
+        },
+        {
+          "group": "0050個別ETF籌碼",
+          "title": "0050自營商買超 10,950,339 股",
+          "date": "2026-12-03",
+          "tone": "偏多",
+          "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
+        },
+        {
           "group": "美股前夜",
           "title": "美股市場出現較大跌幅：費半、台積電 ADR、NVIDIA、美光、ASML",
           "date": "2026-12-02",
@@ -15295,11 +15300,27 @@
         },
         {
           "group": "國際新聞",
-          "title": "Stock Market Today: S&P 500 & Nasdaq Rally as Nvidia Gains Over 3% - Coinpaper",
-          "date": "2026-12-02 01:43 台北時間",
-          "tone": "偏多",
-          "detail": "Coinpaper｜可能影響：美股風險偏好、利率預期與科技股估值；請點開全文核對。",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0hZanZ6Y2F6QWZJQTlval8tZXZkWjVyTUJaZUIza1owS1ZHWndFWmljYVdubjkxWGtETGVPRXBRSkZTYm95RDRmVVJBT2ZxNVdST01uZUVfYk92ZlY1dTJXT1ZXZ2JPY0NxVDlsVm9vMHZMZU4xckhtbURBSnpWTVJNTzBmeTFDd3FpaE5HYVhwNE1nMnQtak1OazJoWEU?oc=5"
+          "title": "Nasdaq stock market today: IXIC slips as semiconductor AI stocks diverge - Beinsure",
+          "date": "2026-12-04 01:00 台北時間",
+          "tone": "待判讀",
+          "detail": "Beinsure｜可能影響：美股風險偏好、利率預期與科技股估值；請點開全文核對。",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2hMdjBNTU8tZmZpeVF4TWhlZWl1TndTTHhXOTJ1Mi0xSldHRHVLdzVpWGxWMG0xTGdtWW9NREp5YTgxY3BfcmI0NTNwVEN1bEhJOTBJZXVPNXd6N3I4TGd6TXFZZXA2WVhUbG1oYjJWTzlCaFpTWlBTek9RWEI2QXJHbVZDZHJPMl9CdEJWVDFrQzJFTVhOSjJmdkNhMzg?oc=5"
+        },
+        {
+          "group": "國際新聞",
+          "title": "US Jobs Report Friday: Release Time, Unemployment Forecast and What It Means for the Fed - Aktualita.co",
+          "date": "2026-12-03 19:38 台北時間",
+          "tone": "待判讀",
+          "detail": "Aktualita.co｜可能影響：美股風險偏好、利率預期與科技股估值；請點開全文核對。",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1RSURHTjhwaFcxcHJNem9vdkZvVHlvcEZGamFNUk1SSERuNHNwWTIzdlJpUVUydDFtc1FfMTlRMHktUE1YeXVUc1o3T0pNMU1iWnpKSzczOGVNOEFDSWs0Zks0Uno2X2hGem1OYnNHX3dqS1FudjVFM2pmOWduSjVTZw?oc=5"
+        },
+        {
+          "group": "國際新聞",
+          "title": "郭恭克專欄》AI半導體反彈難掩高利率陰影，美、台股12月進入基本面與估值的雙重考驗 - 信傳媒",
+          "date": "2026-12-03 07:25 台北時間",
+          "tone": "待判讀",
+          "detail": "信傳媒｜可能影響：美股風險偏好、利率預期與科技股估值；請點開全文核對。",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CbG55NDZSQWNCMHJSX1JYZy1iMnotVzgyTU42OEYtNU5GZ2Y3am11dHBBeXlDLW1UTkVfS01NTXdaNTA2TFpHekJrZUFmZWdNMmMyelF2OGpEdw?oc=5"
         },
         {
           "group": "產業新聞",
@@ -15321,16 +15342,36 @@
       "us_news": [
         {
           "category": "國際市場",
-          "title": "Stock Market Today: S&P 500 & Nasdaq Rally as Nvidia Gains Over 3% - Coinpaper",
-          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0hZanZ6Y2F6QWZJQTlval8tZXZkWjVyTUJaZUIza1owS1ZHWndFWmljYVdubjkxWGtETGVPRXBRSkZTYm95RDRmVVJBT2ZxNVdST01uZUVfYk92ZlY1dTJXT1ZXZ2JPY0NxVDlsVm9vMHZMZU4xckhtbURBSnpWTVJNTzBmeTFDd3FpaE5HYVhwNE1nMnQtak1OazJoWEU?oc=5",
-          "source": "Coinpaper",
-          "published_at": "2026-12-01T17:43+00:00",
-          "keyword_score": 1,
-          "positive_terms": [
-            "rally"
-          ],
+          "title": "Nasdaq stock market today: IXIC slips as semiconductor AI stocks diverge - Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2hMdjBNTU8tZmZpeVF4TWhlZWl1TndTTHhXOTJ1Mi0xSldHRHVLdzVpWGxWMG0xTGdtWW9NREp5YTgxY3BfcmI0NTNwVEN1bEhJOTBJZXVPNXd6N3I4TGd6TXFZZXA2WVhUbG1oYjJWTzlCaFpTWlBTek9RWEI2QXJHbVZDZHJPMl9CdEJWVDFrQzJFTVhOSjJmdkNhMzg?oc=5",
+          "source": "Beinsure",
+          "published_at": "2026-12-03T17:00+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
           "negative_terms": [],
-          "published_at_taipei": "2026-12-02 01:43 台北時間"
+          "published_at_taipei": "2026-12-04 01:00 台北時間"
+        },
+        {
+          "category": "國際市場",
+          "title": "US Jobs Report Friday: Release Time, Unemployment Forecast and What It Means for the Fed - Aktualita.co",
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1RSURHTjhwaFcxcHJNem9vdkZvVHlvcEZGamFNUk1SSERuNHNwWTIzdlJpUVUydDFtc1FfMTlRMHktUE1YeXVUc1o3T0pNMU1iWnpKSzczOGVNOEFDSWs0Zks0Uno2X2hGem1OYnNHX3dqS1FudjVFM2pmOWduSjVTZw?oc=5",
+          "source": "Aktualita.co",
+          "published_at": "2026-12-03T11:38+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": [],
+          "published_at_taipei": "2026-12-03 19:38 台北時間"
+        },
+        {
+          "category": "國際市場",
+          "title": "郭恭克專欄》AI半導體反彈難掩高利率陰影，美、台股12月進入基本面與估值的雙重考驗 - 信傳媒",
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9CbG55NDZSQWNCMHJSX1JYZy1iMnotVzgyTU42OEYtNU5GZ2Y3am11dHBBeXlDLW1UTkVfS01NTXdaNTA2TFpHekJrZUFmZWdNMmMyelF2OGpEdw?oc=5",
+          "source": "信傳媒",
+          "published_at": "2026-12-02T23:25+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": [],
+          "published_at_taipei": "2026-12-03 07:25 台北時間"
         }
       ],
       "domestic_news": [],
@@ -15405,7 +15446,7 @@
       0.99
     ],
     "feature_count": 93,
-    "training_rows": 1231
+    "training_rows": 1232
   },
   "data_source": "Yahoo Finance (unofficial; verify independently)",
   "reference_links": [

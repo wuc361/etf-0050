@@ -1,6 +1,6 @@
 {
   "project": "0050 AI Forecast",
-  "generated_at_utc": "2026-12-04T10:49:54+00:00",
+  "generated_at_utc": "2026-12-04T11:05:04+00:00",
   "data_as_of": "2026-12-04",
   "latest_close": 96.4,
   "price_validation": {
@@ -25,7 +25,7 @@
         "accuracy": 0.6812627291242362,
         "balanced_accuracy": 0.6785352276503822,
         "up_recall": 0.7490196078431373,
-        "brier_score": 0.19763227719821297,
+        "brier_score": 0.19763227719821294,
         "majority_baseline_accuracy": 0.5193482688391039,
         "accuracy_lift_vs_baseline": 0.16191446028513234,
         "base_rate": 0.5193482688391039,
@@ -36,8 +36,8 @@
     },
     "2d": {
       "direction": "UP",
-      "up_probability": 0.797746,
-      "down_probability": 0.202254,
+      "up_probability": 0.797826,
+      "down_probability": 0.202174,
       "backtest": {
         "accuracy": 0.5693877551020409,
         "balanced_accuracy": 0.5622887942687212,
@@ -53,8 +53,8 @@
     },
     "3d": {
       "direction": "UP",
-      "up_probability": 0.640839,
-      "down_probability": 0.359161,
+      "up_probability": 0.640963,
+      "down_probability": 0.359037,
       "backtest": {
         "accuracy": 0.5368098159509203,
         "balanced_accuracy": 0.5199284422729196,
@@ -77,7 +77,7 @@
       "accuracy": 0.7729124236252546,
       "balanced_accuracy": 0.7717181467181466,
       "up_recall": 0.7934362934362934,
-      "brier_score": 0.1513088354694948,
+      "brier_score": 0.15130883546976348,
       "majority_baseline_accuracy": 0.5274949083503055,
       "accuracy_lift_vs_baseline": 0.24541751527494904,
       "base_rate": 0.5274949083503055,
@@ -136,7 +136,7 @@
       "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
       "fetched_rows": 2264,
       "stored_rows": 452,
-      "updated_at_taipei": "2026-12-04T18:50:00+08:00",
+      "updated_at_taipei": "2026-12-04T19:05:11+08:00",
       "errors": []
     },
     "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
@@ -148,8 +148,8 @@
     "total_features": 93,
     "signal_consensus": 1.0,
     "model_probabilities": {
-      "Logistic Regression": 0.9024555468959324,
-      "Random Forest": 0.6630682229847608,
+      "Logistic Regression": 0.9025843625940542,
+      "Random Forest": 0.6649760153553486,
       "Extra Trees": 0.7216023083418002
     },
     "historical_balanced_accuracy": 0.6786141575274178,
@@ -177,7 +177,7 @@
         "name": "Random Forest",
         "accuracy": 0.6731160896130346,
         "balanced_accuracy": 0.6701395812562313,
-        "brier_score": 0.19781894438797076,
+        "brier_score": 0.1978189443879708,
         "n_test": 982,
         "majority_baseline_accuracy": 0.5193482688391039
       },
@@ -14657,12 +14657,12 @@
       },
       {
         "name": "美元兌新台幣",
-        "latest_return": 0.00186,
+        "latest_return": 0.001769,
         "tone": "偏多"
       },
       {
         "name": "VIX 波動率指數",
-        "latest_return": 0.108884,
+        "latest_return": 0.109426,
         "tone": "偏多"
       },
       {
@@ -14677,13 +14677,23 @@
       }
     ],
     "news": {
-      "generated_at_utc": "2026-12-04T10:51:10+00:00",
+      "generated_at_utc": "2026-12-04T11:05:57+00:00",
       "method": "Google News RSS 標題關鍵字初步分類；非語意模型、非投資建議",
       "international": {
         "tone": "偏空",
         "keyword_score": -1,
-        "article_count": 9,
+        "article_count": 10,
         "items": [
+          {
+            "category": "國際市場",
+            "title": "Cboe Volatility Index (VIX) price today and Wall Street’s 2027 forecast - Beinsure",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3Jqckt2Z0xuN08zdExXRVp4VHR0NU8zX0hySVpSdnd4UFg4aFVFMmpVSzlnamRYMXBHcjNNa1hKOWczSXg4V2FvV3VxOVZEbi1NQzdJM2JCMy1PaGhHZDlya0tRSzl1LVB6VUhlQ1RrV0UwdVBUNjBibHdOS0gxdXg5RHM1VkhjWHpESFN3?oc=5",
+            "source": "Beinsure",
+            "published_at": "2026-12-03T21:38+00:00",
+            "keyword_score": 0,
+            "positive_terms": [],
+            "negative_terms": []
+          },
           {
             "category": "國際市場",
             "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts - Beinsure",
@@ -14706,6 +14716,16 @@
           },
           {
             "category": "國際市場",
+            "title": "DXY Near 105: Dollar Index at Highest Since March 2025 - Admirals",
+            "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ0xzMW9aWE9rYkF1WlV3V0taSXlmdHRmdnR2QVA1YkxUZWNaSjh1U1oyUTdlSThaVnlOSHZjYm5sdV81TUgxT1VKVDBBd0thdF9fUzg3MmlBZTJOTENhRzN5SFp0aWNOUUwzdUZUcHhBRlNYVUpVQS1NbHIxWVZ0N0JkWGVwbTVDWGhqblRNNmhJcFIxVmNHLW5NVHE?oc=5",
+            "source": "Admirals",
+            "published_at": "2026-12-03T11:41+00:00",
+            "keyword_score": 0,
+            "positive_terms": [],
+            "negative_terms": []
+          },
+          {
+            "category": "國際市場",
             "title": "US Jobs Report Friday: Release Time, Unemployment Forecast and What It Means for the Fed - Aktualita.co",
             "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1RSURHTjhwaFcxcHJNem9vdkZvVHlvcEZGamFNUk1SSERuNHNwWTIzdlJpUVUydDFtc1FfMTlRMHktUE1YeXVUc1o3T0pNMU1iWnpKSzczOGVNOEFDSWs0Zks0Uno2X2hGem1OYnNHX3dqS1FudjVFM2pmOWduSjVTZw?oc=5",
             "source": "Aktualita.co",
@@ -14716,34 +14736,10 @@
           },
           {
             "category": "國際市場",
-            "title": "Stock Market Today: S&P 500 & Nasdaq Rally as Nvidia Gains Over 3% - Coinpaper",
-            "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0hZanZ6Y2F6QWZJQTlval8tZXZkWjVyTUJaZUIza1owS1ZHWndFWmljYVdubjkxWGtETGVPRXBRSkZTYm95RDRmVVJBT2ZxNVdST01uZUVfYk92ZlY1dTJXT1ZXZ2JPY0NxVDlsVm9vMHZMZU4xckhtbURBSnpWTVJNTzBmeTFDd3FpaE5HYVhwNE1nMnQtak1OazJoWEU?oc=5",
-            "source": "Coinpaper",
-            "published_at": "2026-12-01T17:43+00:00",
-            "keyword_score": 1,
-            "positive_terms": [
-              "rally"
-            ],
-            "negative_terms": []
-          },
-          {
-            "category": "國際市場",
-            "title": "Dow Jones (DJIA) erases 1,100-point loss as Nvidia slides and tariffs weigh on Nasdaq and S&P 500 - Beinsure",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUZtR2dabmhGSHhheEpmSk5Ea044V09pUzl2cVo2YkhZVUJHdGl3Wlp5dXFWOXRNd2FYT19kZVlYTUxNalE1RFYwaTRfMkJNSXp1bUxBWEZ3NnljU0J5SFRQYXprVkFDbC11Y1d2TnRzcW10VjZPSTZVMjRWYVBDSmhUWQ?oc=5",
-            "source": "Beinsure",
-            "published_at": "2026-11-25T20:43+00:00",
-            "keyword_score": -1,
-            "positive_terms": [],
-            "negative_terms": [
-              "tariff"
-            ]
-          },
-          {
-            "category": "國際市場",
-            "title": "US stock market today: Nasdaq and S&P 500 fall as Nvidia and AI stocks slide, Dow gains - Beinsure",
-            "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWXhISFVWZllNX2ItSVRiWFVqSDFNQzloY29ZNGJjR04wa2lyRWx5Q1Nibjk1SGEzOHNMN0FrU2RiLV9JNW8yQjdHa25EZWRYLXliQzc2RDh5YWRUUHlWX1FRcHpNZmJySFJXM0t1d0lRd1RsSGNpSWF5NTJjNjV4UHR3?oc=5",
-            "source": "Beinsure",
-            "published_at": "2026-11-24T08:00+00:00",
+            "title": "[New York Stock Market] Only the Dow Rises Amid Semiconductor Profit-Taking; NVIDIA Falls 3% - 파이낸셜뉴스",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhZURBWGZyM0JGb2s3NVhmZFJFaHg0VVhoRk11TnNrUnRFU3d4dWdGOVlfZUNpOVcwdkQ5U0RFLW05U3kteTRiV3dJdVJJNjlncDcxemhNU1A?oc=5",
+            "source": "파이낸셜뉴스",
+            "published_at": "2026-12-02T21:34+00:00",
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
@@ -14752,9 +14748,33 @@
       },
       "domestic": {
         "tone": "偏空",
-        "keyword_score": -3,
+        "keyword_score": -1,
         "article_count": 5,
         "items": [
+          {
+            "category": "台灣市場",
+            "title": "2027年經濟成長率估近6％ 中經院連賢明：資料中心投資成關鍵- 其他 - 旺得富理財網",
+            "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iMEdRWHVrc3pHOExmQVlFV3VoNWE2OEJYZVpwVHExVVZxczhlOG5PVzV1NmxNVlpkb1JwMm9oaXZERXFLcGs4RWhRTHcyZ29UM3luT1N2eHhtV2g4MGVKbFdqUUNsLUVmWGc?oc=5",
+            "source": "旺得富理財網",
+            "published_at": "2026-12-04T05:36+00:00",
+            "keyword_score": 1,
+            "positive_terms": [
+              "成長"
+            ],
+            "negative_terms": []
+          },
+          {
+            "category": "台灣市場",
+            "title": "〈富邦投資展望〉羅瑋：川普不是跛鴨是「憤怒鳥」 估美明年利率不變、台今明年各升息半碼 - 鉅亨網",
+            "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhMU1HR21iOVZfS3Bid2tNaG5jSUx0VlFLVlByRk5POTBSaTZ0VmxjSWFnMkZ4QTVqTTlKSUc2U29waVhiZkpFNGoxTVpHWFk?oc=5",
+            "source": "鉅亨網",
+            "published_at": "2026-12-02T03:29+00:00",
+            "keyword_score": -1,
+            "positive_terms": [],
+            "negative_terms": [
+              "升息"
+            ]
+          },
           {
             "category": "台灣市場",
             "title": "2026政經大事》美元走強、外資撤出、台幣貶台灣央行貨幣政策面臨不確定性- 金融 - 工商時報",
@@ -14767,6 +14787,18 @@
           },
           {
             "category": "台灣市場",
+            "title": "合庫金首席經濟學家徐千婷：台灣央行12月升息半碼機率達7成 - 自由財經",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5COXhEVDBEeTQyM29KSUgyWG1nVVlwX29QVjZzRW5ONEJZVjBmVUpYQllvR2gzY2VPMVNKTjNGMG1mZVJULXUyZlpMcGZCU3ktNU9NQXRQcWxrSFZJN21z0gFkQVVfeXFMUFB3YzBvSktRZGh4MFctTEd1cW9tcEJ3VXI1SGVuamRZeEJMem1BLTEwUi13dmhLQWltb3BQaXdzUGZ4Q2F6R0IyN251dXRzVDJSNDhtSEc4aWRDR1YwRlM4dXJnRw?oc=5",
+            "source": "自由財經",
+            "published_at": "2026-11-30T08:51+00:00",
+            "keyword_score": -1,
+            "positive_terms": [],
+            "negative_terms": [
+              "升息"
+            ]
+          },
+          {
+            "category": "台灣市場",
             "title": "外資歸隊台股強彈- 台灣股市- 新聞 - 華人今日網",
             "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1MOEJyQWNiTGR5bzRWUXFHUWxnaFplMlVsRnd4RWFKNF9nSWVjWEZ0TWQ5bjFhMHVvSTJGRVlKTFROcFBjelM4MGlxNUZTODhRWnNwNGZhT2VydUo0UkszN0RZTVVUdw?oc=5",
             "source": "華人今日網",
@@ -14774,49 +14806,13 @@
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
-          },
-          {
-            "category": "台灣市場",
-            "title": "〈華南金法說〉央行不排除年底前升息！蕭玉美看AI與出口支撐動能 台幣震盪偏升 - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1la1dyRTB5dTA4eFZiZ3hfVG1hTGRMbEoxWUNscm1STkttTzVnbV9TZ3JRbW1iNmZfY0tFaUEwTVVWbFY3RFR6UDlPSkExd2tGNG5aTF9TZk5obTFrZ3pwU0hBNGlVbkh0RDZIS0w4bDVvcDY0OGc3eGdzRkluZw?oc=5",
-            "source": "TradingView",
-            "published_at": "2026-11-26T12:21+00:00",
-            "keyword_score": -1,
-            "positive_terms": [],
-            "negative_terms": [
-              "升息"
-            ]
-          },
-          {
-            "category": "台灣市場",
-            "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由時報",
-            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DdUVDc2hCQk9yR1h1YnMzS2IzbGRKV0JDS3lwY3pLZWx5VDRtQl9LYnBub1hZSmEyanE1eWNrVVM3UEt6MnZSU0NsOTdQWk8xUFAzOE9DanQ?oc=5",
-            "source": "自由時報",
-            "published_at": "2026-11-26T08:43+00:00",
-            "keyword_score": -1,
-            "positive_terms": [],
-            "negative_terms": [
-              "升息"
-            ]
-          },
-          {
-            "category": "台灣市場",
-            "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由財經",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQ2JOVkJXUzVPV29DOVRlcWk2Q0VsOVNNQmdTS1FZRWdIS2dVYlJSdmw0NmhLNlE2bjA5QWlLWTJJLVNlU3ZTQ0lkRXYtbzJLblNnSi11X2xJek1Sa3FN0gFkQVVfeXFMT0NMWlB1TExYMWpiOWk0U3k4cWVPQTRiNE5IaDNuMEtKLTNGNmZQQmJESnpzUmU1cE1qRXRaSWVwTjdZR2Q0UERqa0JRUllkVmZsQUE5NW5nZEh1LWU2Z0RSRllJOA?oc=5",
-            "source": "自由財經",
-            "published_at": "2026-11-26T08:43+00:00",
-            "keyword_score": -1,
-            "positive_terms": [],
-            "negative_terms": [
-              "升息"
-            ]
           }
         ]
       },
       "industry": {
         "tone": "中性或訊號不足",
         "keyword_score": 0,
-        "article_count": 4,
+        "article_count": 3,
         "items": [
           {
             "category": "產業消息",
@@ -14840,20 +14836,10 @@
           },
           {
             "category": "產業消息",
-            "title": "TSMC Deep Dive: AI Bubble Fears and the Misread Pick-and-Shovel Seller - TradingKey",
-            "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWhtdnZvNlYzTzhwOThJQ2JlbTNKTU84M2xwT0pUU2xKOVlpN2puMEJQeDFNaWh0emJEOFdSaDZieTVNamoyZUVVVWlPQmEzY3FKcnpoMTBnNmVDR3BOU0JiU21TUFlHVks3ZHlNRElqY1ZnM2FKbWMySk1GX0l4dGlWVXhHcTMzU00tZ1NtZnUyWGgxWF8wdWRYUlBZcURReWp6a0dBR0NxNWM?oc=5",
-            "source": "TradingKey",
-            "published_at": "2026-11-30T09:46+00:00",
-            "keyword_score": 0,
-            "positive_terms": [],
-            "negative_terms": []
-          },
-          {
-            "category": "產業消息",
-            "title": "【22:31 即時新聞】Taiwan Semiconductor Manufacturing (TSM) 飆漲逾20%／受惠AI晶片族群強彈與高層增持加持 - CMoney投資網誌",
-            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWdRYU9EeWVxYVluX3BNUWtPVGROXzR1eFNmdnlvVjNpNFlJanRSUk1uYkZSNzlTeHFqZ1ktTnNOeVJnX20taDFzek1mZXhLMFppaFR5OTJUYXNGTUZPZU5fZ2VXeFFEOFNSNDQxZGh4Q0pobEsxUi01UGNTR3dCQjZRQy1zdkxyX0ZlSUVn?oc=5",
-            "source": "CMoney投資網誌",
-            "published_at": "2026-11-23T14:42+00:00",
+            "title": "美國AI晶片管制3台廠不同調！台積電代工加嚴　另2家列白名單 - ETtoday財經雲",
+            "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EVjNhOTR1MjRKdmwtVEQ1UldhX1BqdkViazk2SEFVZy0yclVvWHlHOU5VNk4tTzNFNXFwdlhvZF9jT0tzdE4wZHVOa0ZCSDBtQ0HSAVBBVV95cUxPQmxLYWxlVXUwQzFNdDVKZUw1SkgycC1fRUVGblo3LWtYWl82RzhZYkJ5SHhraDM5TmNQNkFEck8yMmhUZmhYYzIyc0l2ZzljQw?oc=5",
+            "source": "ETtoday財經雲",
+            "published_at": "2026-11-19T08:00+00:00",
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
@@ -14861,6 +14847,28 @@
         ]
       },
       "items": [
+        {
+          "category": "台灣市場",
+          "title": "2027年經濟成長率估近6％ 中經院連賢明：資料中心投資成關鍵- 其他 - 旺得富理財網",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iMEdRWHVrc3pHOExmQVlFV3VoNWE2OEJYZVpwVHExVVZxczhlOG5PVzV1NmxNVlpkb1JwMm9oaXZERXFLcGs4RWhRTHcyZ29UM3luT1N2eHhtV2g4MGVKbFdqUUNsLUVmWGc?oc=5",
+          "source": "旺得富理財網",
+          "published_at": "2026-12-04T05:36+00:00",
+          "keyword_score": 1,
+          "positive_terms": [
+            "成長"
+          ],
+          "negative_terms": []
+        },
+        {
+          "category": "國際市場",
+          "title": "Cboe Volatility Index (VIX) price today and Wall Street’s 2027 forecast - Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3Jqckt2Z0xuN08zdExXRVp4VHR0NU8zX0hySVpSdnd4UFg4aFVFMmpVSzlnamRYMXBHcjNNa1hKOWczSXg4V2FvV3VxOVZEbi1NQzdJM2JCMy1PaGhHZDlya0tRSzl1LVB6VUhlQ1RrV0UwdVBUNjBibHdOS0gxdXg5RHM1VkhjWHpESFN3?oc=5",
+          "source": "Beinsure",
+          "published_at": "2026-12-03T21:38+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
         {
           "category": "國際市場",
           "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts - Beinsure",
@@ -14883,10 +14891,30 @@
         },
         {
           "category": "國際市場",
+          "title": "DXY Near 105: Dollar Index at Highest Since March 2025 - Admirals",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ0xzMW9aWE9rYkF1WlV3V0taSXlmdHRmdnR2QVA1YkxUZWNaSjh1U1oyUTdlSThaVnlOSHZjYm5sdV81TUgxT1VKVDBBd0thdF9fUzg3MmlBZTJOTENhRzN5SFp0aWNOUUwzdUZUcHhBRlNYVUpVQS1NbHIxWVZ0N0JkWGVwbTVDWGhqblRNNmhJcFIxVmNHLW5NVHE?oc=5",
+          "source": "Admirals",
+          "published_at": "2026-12-03T11:41+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
+        {
+          "category": "國際市場",
           "title": "US Jobs Report Friday: Release Time, Unemployment Forecast and What It Means for the Fed - Aktualita.co",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1RSURHTjhwaFcxcHJNem9vdkZvVHlvcEZGamFNUk1SSERuNHNwWTIzdlJpUVUydDFtc1FfMTlRMHktUE1YeXVUc1o3T0pNMU1iWnpKSzczOGVNOEFDSWs0Zks0Uno2X2hGem1OYnNHX3dqS1FudjVFM2pmOWduSjVTZw?oc=5",
           "source": "Aktualita.co",
           "published_at": "2026-12-03T11:38+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
+        {
+          "category": "國際市場",
+          "title": "[New York Stock Market] Only the Dow Rises Amid Semiconductor Profit-Taking; NVIDIA Falls 3% - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhZURBWGZyM0JGb2s3NVhmZFJFaHg0VVhoRk11TnNrUnRFU3d4dWdGOVlfZUNpOVcwdkQ5U0RFLW05U3kteTRiV3dJdVJJNjlncDcxemhNU1A?oc=5",
+          "source": "파이낸셜뉴스",
+          "published_at": "2026-12-02T21:34+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
@@ -14912,6 +14940,18 @@
           "negative_terms": []
         },
         {
+          "category": "台灣市場",
+          "title": "〈富邦投資展望〉羅瑋：川普不是跛鴨是「憤怒鳥」 估美明年利率不變、台今明年各升息半碼 - 鉅亨網",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBhMU1HR21iOVZfS3Bid2tNaG5jSUx0VlFLVlByRk5POTBSaTZ0VmxjSWFnMkZ4QTVqTTlKSUc2U29waVhiZkpFNGoxTVpHWFk?oc=5",
+          "source": "鉅亨網",
+          "published_at": "2026-12-02T03:29+00:00",
+          "keyword_score": -1,
+          "positive_terms": [],
+          "negative_terms": [
+            "升息"
+          ]
+        },
+        {
           "category": "國際市場",
           "title": "Stock Market Today: S&P 500 & Nasdaq Rally as Nvidia Gains Over 3% - Coinpaper",
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOS0hZanZ6Y2F6QWZJQTlval8tZXZkWjVyTUJaZUIza1owS1ZHWndFWmljYVdubjkxWGtETGVPRXBRSkZTYm95RDRmVVJBT2ZxNVdST01uZUVfYk92ZlY1dTJXT1ZXZ2JPY0NxVDlsVm9vMHZMZU4xckhtbURBSnpWTVJNTzBmeTFDd3FpaE5HYVhwNE1nMnQtak1OazJoWEU?oc=5",
@@ -14934,14 +14974,28 @@
           "negative_terms": []
         },
         {
-          "category": "產業消息",
-          "title": "TSMC Deep Dive: AI Bubble Fears and the Misread Pick-and-Shovel Seller - TradingKey",
-          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOcWhtdnZvNlYzTzhwOThJQ2JlbTNKTU84M2xwT0pUU2xKOVlpN2puMEJQeDFNaWh0emJEOFdSaDZieTVNamoyZUVVVWlPQmEzY3FKcnpoMTBnNmVDR3BOU0JiU21TUFlHVks3ZHlNRElqY1ZnM2FKbWMySk1GX0l4dGlWVXhHcTMzU00tZ1NtZnUyWGgxWF8wdWRYUlBZcURReWp6a0dBR0NxNWM?oc=5",
-          "source": "TradingKey",
-          "published_at": "2026-11-30T09:46+00:00",
-          "keyword_score": 0,
+          "category": "台灣市場",
+          "title": "合庫金首席經濟學家徐千婷：台灣央行12月升息半碼機率達7成 - 自由財經",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5COXhEVDBEeTQyM29KSUgyWG1nVVlwX29QVjZzRW5ONEJZVjBmVUpYQllvR2gzY2VPMVNKTjNGMG1mZVJULXUyZlpMcGZCU3ktNU9NQXRQcWxrSFZJN21z0gFkQVVfeXFMUFB3YzBvSktRZGh4MFctTEd1cW9tcEJ3VXI1SGVuamRZeEJMem1BLTEwUi13dmhLQWltb3BQaXdzUGZ4Q2F6R0IyN251dXRzVDJSNDhtSEc4aWRDR1YwRlM4dXJnRw?oc=5",
+          "source": "自由財經",
+          "published_at": "2026-11-30T08:51+00:00",
+          "keyword_score": -1,
           "positive_terms": [],
-          "negative_terms": []
+          "negative_terms": [
+            "升息"
+          ]
+        },
+        {
+          "category": "國際市場",
+          "title": "Fed Rate Hike December 2026: What It Means for Stocks, AI and Bitcoin Into 2027 - Investing.com",
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbDVOVUZ5OWFiS214a3g1RkZ5bzc3UlFLWkoycjU2WW5jRWZLemZwOGFVYzBSZHJPMlJSdEsxU0lBd0JUS0N4R1k4azhnVE9JSldrNWM0djBkZEFOdVlHMUFxdlNERWkyT09jWXRYelozRlpQOGFaSkI2SDRSUmJycndRbzhjUE85NFFDeGxEZENUeHlENnVFemJZdDRIUmh0TmltVUpuNVRDNFRUYTJzTGI2MW5SRk9GaktpT245MA?oc=5",
+          "source": "Investing.com",
+          "published_at": "2026-11-30T07:58+00:00",
+          "keyword_score": -1,
+          "positive_terms": [],
+          "negative_terms": [
+            "rate hike"
+          ]
         },
         {
           "category": "台灣市場",
@@ -14954,101 +15008,33 @@
           "negative_terms": []
         },
         {
-          "category": "台灣市場",
-          "title": "〈華南金法說〉央行不排除年底前升息！蕭玉美看AI與出口支撐動能 台幣震盪偏升 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1la1dyRTB5dTA4eFZiZ3hfVG1hTGRMbEoxWUNscm1STkttTzVnbV9TZ3JRbW1iNmZfY0tFaUEwTVVWbFY3RFR6UDlPSkExd2tGNG5aTF9TZk5obTFrZ3pwU0hBNGlVbkh0RDZIS0w4bDVvcDY0OGc3eGdzRkluZw?oc=5",
-          "source": "TradingView",
-          "published_at": "2026-11-26T12:21+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "升息"
-          ]
-        },
-        {
-          "category": "台灣市場",
-          "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由時報",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DdUVDc2hCQk9yR1h1YnMzS2IzbGRKV0JDS3lwY3pLZWx5VDRtQl9LYnBub1hZSmEyanE1eWNrVVM3UEt6MnZSU0NsOTdQWk8xUFAzOE9DanQ?oc=5",
-          "source": "自由時報",
-          "published_at": "2026-11-26T08:43+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "升息"
-          ]
-        },
-        {
-          "category": "台灣市場",
-          "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由財經",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQ2JOVkJXUzVPV29DOVRlcWk2Q0VsOVNNQmdTS1FZRWdIS2dVYlJSdmw0NmhLNlE2bjA5QWlLWTJJLVNlU3ZTQ0lkRXYtbzJLblNnSi11X2xJek1Sa3FN0gFkQVVfeXFMT0NMWlB1TExYMWpiOWk0U3k4cWVPQTRiNE5IaDNuMEtKLTNGNmZQQmJESnpzUmU1cE1qRXRaSWVwTjdZR2Q0UERqa0JRUllkVmZsQUE5NW5nZEh1LWU2Z0RSRllJOA?oc=5",
-          "source": "自由財經",
-          "published_at": "2026-11-26T08:43+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "升息"
-          ]
-        },
-        {
           "category": "國際市場",
-          "title": "Dow Jones (DJIA) erases 1,100-point loss as Nvidia slides and tariffs weigh on Nasdaq and S&P 500 - Beinsure",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcUZtR2dabmhGSHhheEpmSk5Ea044V09pUzl2cVo2YkhZVUJHdGl3Wlp5dXFWOXRNd2FYT19kZVlYTUxNalE1RFYwaTRfMkJNSXp1bUxBWEZ3NnljU0J5SFRQYXprVkFDbC11Y1d2TnRzcW10VjZPSTZVMjRWYVBDSmhUWQ?oc=5",
-          "source": "Beinsure",
-          "published_at": "2026-11-25T20:43+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "tariff"
-          ]
-        },
-        {
-          "category": "國際市場",
-          "title": "US stock market today: Nasdaq and S&P 500 fall as Nvidia and AI stocks slide, Dow gains - Beinsure",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPWXhISFVWZllNX2ItSVRiWFVqSDFNQzloY29ZNGJjR04wa2lyRWx5Q1Nibjk1SGEzOHNMN0FrU2RiLV9JNW8yQjdHa25EZWRYLXliQzc2RDh5YWRUUHlWX1FRcHpNZmJySFJXM0t1d0lRd1RsSGNpSWF5NTJjNjV4UHR3?oc=5",
-          "source": "Beinsure",
-          "published_at": "2026-11-24T08:00+00:00",
+          "title": "What the Dec. 4 US jobs report could change for Bitcoin - Crypto News",
+          "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPNVVIRlRSdjVGWlRzOGNTaUN5YnhOZHhIMVV3bUJ2cG5NZXB6aXhIQVZEMlFZV04tNEl6QThtaWZiSE9xTEtCNEg3RVZTSmtaUEViNVBTVFRDeHFJSWM2Mmk3ZE5QTkR2MmpxTmJmTTNPZlV1SVNSaV9YeGFoRnF2ZQ?oc=5",
+          "source": "Crypto News",
+          "published_at": "2026-11-28T20:11+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
+        },
+        {
+          "category": "國際市場",
+          "title": "Fed's preferred gauge of inflation climbs ahead of possible rate hike - ABC News - Breaking News, Latest News and Videos",
+          "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQbFd6dlZlV25JVlBjcjRXWWdYUTdqd2ZBeG1WbGI3Z1dGRjhwN0pCWEJteUN2YVBvSHFXbHl2M3VPcS05WU9TTWlQaVpZS3BVTTV1Sk1kVTNDSXQyOWlMLUJOT1ViUnhGUnM0Qkhxc3BGUlFMeUU2aHVBYy1SQTJPNVZDZUJwWkdhLUVUdWZNREdxaHI2R1BROTZlbTliVHZCVFdUWGMzaU02UdIBrwFBVV95cUxPWE1jU1l6LVdTcGhmTWp6aUROSnFNX0tsQVF2Q0FRam85VGs4SS1CNlg3VUpSRF95Y0Z1cnRzdGtGOWM0YWJLUTNhRElWVTNaQzdjVHA3TzYyN25yOTlyMV9qZzhzLTRZNHlDMFF4emdVQU9UbGZnWnktMC1tNTFQUURsN1NxRW05TUhyNW1odXcwbWI0T2xnYXlkdXkyaXNpS0VXMGlVZDVHcGNpamkw?oc=5",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "published_at": "2026-11-25T14:23+00:00",
+          "keyword_score": -1,
+          "positive_terms": [],
+          "negative_terms": [
+            "rate hike"
+          ]
         },
         {
           "category": "產業消息",
-          "title": "【22:31 即時新聞】Taiwan Semiconductor Manufacturing (TSM) 飆漲逾20%／受惠AI晶片族群強彈與高層增持加持 - CMoney投資網誌",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQWdRYU9EeWVxYVluX3BNUWtPVGROXzR1eFNmdnlvVjNpNFlJanRSUk1uYkZSNzlTeHFqZ1ktTnNOeVJnX20taDFzek1mZXhLMFppaFR5OTJUYXNGTUZPZU5fZ2VXeFFEOFNSNDQxZGh4Q0pobEsxUi01UGNTR3dCQjZRQy1zdkxyX0ZlSUVn?oc=5",
-          "source": "CMoney投資網誌",
-          "published_at": "2026-11-23T14:42+00:00",
-          "keyword_score": 0,
-          "positive_terms": [],
-          "negative_terms": []
-        },
-        {
-          "category": "國際市場",
-          "title": "S&P 500 forecast for 2027: Wall Street expects a rebound after an 11.6% drop fueled by AI fears - Beinsure",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVUd5RzZ5ZVE5cnYtV3BVUEV5MkEtZExtelRVUUU2MFZBbHBSbmFieVlIM1NQRGh1N0dKWnJKSU9sUHI5VmxtbDVrQWhlZUlJY3ZoYTBzQ091TTk2U01yYnNWb05QaFpxaEdsLUV0bkVwa2F1OUNOQzdJN194ZE1CcUcybUFHbTFBNUJfVA?oc=5",
-          "source": "Beinsure",
-          "published_at": "2026-11-21T08:00+00:00",
-          "keyword_score": 0,
-          "positive_terms": [],
-          "negative_terms": []
-        },
-        {
-          "category": "國際市場",
-          "title": "Nasdaq stock market today: 2026 gains erased as Wall Street warns of further losses - Beinsure",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOeVpoZTBJdzBfamJDSm95LWhGRDhzMjJ5dmNBbTFNR2UtTTJYYjBNek94R0tUT1VBVnFlb2V0dlREbjdwUjkxTkd5b3hNRUFMTkFkVElQUVZDSVlyVkoxQmVENy1ySm9aY2tabXF5OTNkenpRVXUtWEluYkRIMW5ULUY4UDRTVi1k?oc=5",
-          "source": "Beinsure",
-          "published_at": "2026-11-20T08:00+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "war"
-          ]
-        },
-        {
-          "category": "國際市場",
-          "title": "CBOE Volatility Index (VIX) forecast: US stock market fear signals a possible bottom - Beinsure",
-          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2VsN2tRUFVVV2tNRktWbThwcGtMUExwNGpWbXZLN3dnLXpmT0JWNHVRUlNaV05wLTBBSC1rYWJxSDVla1pIcEp3cnFMR2lmMzNZZEdza3Rrd292SHYzR1R6d1NkSWhYOXdKV01nTjZnVmtqaUhQMFhBWTg3VU5xTkxqTUdhQnFoWUN4ZGZ2dDI1d2hVRjBhT084VDZsc2RMbVRVZVpqaXFOMjha?oc=5",
-          "source": "Beinsure",
-          "published_at": "2026-11-20T08:00+00:00",
+          "title": "美國AI晶片管制3台廠不同調！台積電代工加嚴　另2家列白名單 - ETtoday財經雲",
+          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9EVjNhOTR1MjRKdmwtVEQ1UldhX1BqdkViazk2SEFVZy0yclVvWHlHOU5VNk4tTzNFNXFwdlhvZF9jT0tzdE4wZHVOa0ZCSDBtQ0HSAVBBVV95cUxPQmxLYWxlVXUwQzFNdDVKZUw1SkgycC1fRUVGblo3LWtYWl82RzhZYkJ5SHhraDM5TmNQNkFEck8yMmhUZmhYYzIyc0l2ZzljQw?oc=5",
+          "source": "ETtoday財經雲",
+          "published_at": "2026-11-19T08:00+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
@@ -15062,10 +15048,10 @@
       ]
     },
     "market_briefing": {
-      "generated_at_utc": "2026-12-04T10:51:10+00:00",
+      "generated_at_utc": "2026-12-04T11:05:57+00:00",
       "taiwan_data_date": "2026-12-04",
       "us_session_date": "2026-12-03",
-      "us_timezone_checked_at": "2026-12-04T05:51-05:00",
+      "us_timezone_checked_at": "2026-12-04T06:05-05:00",
       "us_market": [
         {
           "ticker": "^GSPC",
@@ -15302,6 +15288,14 @@
         },
         {
           "group": "國際新聞",
+          "title": "Cboe Volatility Index (VIX) price today and Wall Street’s 2027 forecast - Beinsure",
+          "date": "2026-12-04 05:38 台北時間",
+          "tone": "待判讀",
+          "detail": "Beinsure｜可能影響：美股風險偏好、利率預期與科技股估值；請點開全文核對。",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3Jqckt2Z0xuN08zdExXRVp4VHR0NU8zX0hySVpSdnd4UFg4aFVFMmpVSzlnamRYMXBHcjNNa1hKOWczSXg4V2FvV3VxOVZEbi1NQzdJM2JCMy1PaGhHZDlya0tRSzl1LVB6VUhlQ1RrV0UwdVBUNjBibHdOS0gxdXg5RHM1VkhjWHpESFN3?oc=5"
+        },
+        {
+          "group": "國際新聞",
           "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts - Beinsure",
           "date": "2026-12-04 01:50 台北時間",
           "tone": "待判讀",
@@ -15318,14 +15312,41 @@
         },
         {
           "group": "國際新聞",
+          "title": "DXY Near 105: Dollar Index at Highest Since March 2025 - Admirals",
+          "date": "2026-12-03 19:41 台北時間",
+          "tone": "待判讀",
+          "detail": "Admirals｜可能影響：美股風險偏好、利率預期與科技股估值；請點開全文核對。",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ0xzMW9aWE9rYkF1WlV3V0taSXlmdHRmdnR2QVA1YkxUZWNaSjh1U1oyUTdlSThaVnlOSHZjYm5sdV81TUgxT1VKVDBBd0thdF9fUzg3MmlBZTJOTENhRzN5SFp0aWNOUUwzdUZUcHhBRlNYVUpVQS1NbHIxWVZ0N0JkWGVwbTVDWGhqblRNNmhJcFIxVmNHLW5NVHE?oc=5"
+        },
+        {
+          "group": "國際新聞",
           "title": "US Jobs Report Friday: Release Time, Unemployment Forecast and What It Means for the Fed - Aktualita.co",
           "date": "2026-12-03 19:38 台北時間",
           "tone": "待判讀",
           "detail": "Aktualita.co｜可能影響：美股風險偏好、利率預期與科技股估值；請點開全文核對。",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1RSURHTjhwaFcxcHJNem9vdkZvVHlvcEZGamFNUk1SSERuNHNwWTIzdlJpUVUydDFtc1FfMTlRMHktUE1YeXVUc1o3T0pNMU1iWnpKSzczOGVNOEFDSWs0Zks0Uno2X2hGem1OYnNHX3dqS1FudjVFM2pmOWduSjVTZw?oc=5"
+        },
+        {
+          "group": "台灣新聞",
+          "title": "2027年經濟成長率估近6％ 中經院連賢明：資料中心投資成關鍵- 其他 - 旺得富理財網",
+          "date": "2026-12-04T05:36+00:00",
+          "tone": "偏多",
+          "detail": "旺得富理財網｜可能影響：台灣政策、匯率、資金面及本地市場風險偏好；請點開全文核對。",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iMEdRWHVrc3pHOExmQVlFV3VoNWE2OEJYZVpwVHExVVZxczhlOG5PVzV1NmxNVlpkb1JwMm9oaXZERXFLcGs4RWhRTHcyZ29UM3luT1N2eHhtV2g4MGVKbFdqUUNsLUVmWGc?oc=5"
         }
       ],
       "us_news": [
+        {
+          "category": "國際市場",
+          "title": "Cboe Volatility Index (VIX) price today and Wall Street’s 2027 forecast - Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQR3Jqckt2Z0xuN08zdExXRVp4VHR0NU8zX0hySVpSdnd4UFg4aFVFMmpVSzlnamRYMXBHcjNNa1hKOWczSXg4V2FvV3VxOVZEbi1NQzdJM2JCMy1PaGhHZDlya0tRSzl1LVB6VUhlQ1RrV0UwdVBUNjBibHdOS0gxdXg5RHM1VkhjWHpESFN3?oc=5",
+          "source": "Beinsure",
+          "published_at": "2026-12-03T21:38+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": [],
+          "published_at_taipei": "2026-12-04 05:38 台北時間"
+        },
         {
           "category": "國際市場",
           "title": "US stock market today: Dow Jones, S&P 500, Nasdaq fall – Wall Street forecasts - Beinsure",
@@ -15350,6 +15371,17 @@
         },
         {
           "category": "國際市場",
+          "title": "DXY Near 105: Dollar Index at Highest Since March 2025 - Admirals",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ0xzMW9aWE9rYkF1WlV3V0taSXlmdHRmdnR2QVA1YkxUZWNaSjh1U1oyUTdlSThaVnlOSHZjYm5sdV81TUgxT1VKVDBBd0thdF9fUzg3MmlBZTJOTENhRzN5SFp0aWNOUUwzdUZUcHhBRlNYVUpVQS1NbHIxWVZ0N0JkWGVwbTVDWGhqblRNNmhJcFIxVmNHLW5NVHE?oc=5",
+          "source": "Admirals",
+          "published_at": "2026-12-03T11:41+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": [],
+          "published_at_taipei": "2026-12-03 19:41 台北時間"
+        },
+        {
+          "category": "國際市場",
           "title": "US Jobs Report Friday: Release Time, Unemployment Forecast and What It Means for the Fed - Aktualita.co",
           "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1RSURHTjhwaFcxcHJNem9vdkZvVHlvcEZGamFNUk1SSERuNHNwWTIzdlJpUVUydDFtc1FfMTlRMHktUE1YeXVUc1o3T0pNMU1iWnpKSzczOGVNOEFDSWs0Zks0Uno2X2hGem1OYnNHX3dqS1FudjVFM2pmOWduSjVTZw?oc=5",
           "source": "Aktualita.co",
@@ -15358,9 +15390,34 @@
           "positive_terms": [],
           "negative_terms": [],
           "published_at_taipei": "2026-12-03 19:38 台北時間"
+        },
+        {
+          "category": "國際市場",
+          "title": "[New York Stock Market] Only the Dow Rises Amid Semiconductor Profit-Taking; NVIDIA Falls 3% - 파이낸셜뉴스",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBhZURBWGZyM0JGb2s3NVhmZFJFaHg0VVhoRk11TnNrUnRFU3d4dWdGOVlfZUNpOVcwdkQ5U0RFLW05U3kteTRiV3dJdVJJNjlncDcxemhNU1A?oc=5",
+          "source": "파이낸셜뉴스",
+          "published_at": "2026-12-02T21:34+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": [],
+          "published_at_taipei": "2026-12-03 05:34 台北時間"
         }
       ],
-      "domestic_news": [],
+      "domestic_news": [
+        {
+          "category": "台灣市場",
+          "title": "2027年經濟成長率估近6％ 中經院連賢明：資料中心投資成關鍵- 其他 - 旺得富理財網",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iMEdRWHVrc3pHOExmQVlFV3VoNWE2OEJYZVpwVHExVVZxczhlOG5PVzV1NmxNVlpkb1JwMm9oaXZERXFLcGs4RWhRTHcyZ29UM3luT1N2eHhtV2g4MGVKbFdqUUNsLUVmWGc?oc=5",
+          "source": "旺得富理財網",
+          "published_at": "2026-12-04T05:36+00:00",
+          "keyword_score": 1,
+          "positive_terms": [
+            "成長"
+          ],
+          "negative_terms": [],
+          "published_at_taipei": "2026-12-04 13:36 台北時間"
+        }
+      ],
       "industry_news": [],
       "narrative": "美股科技與半導體觀察組合偏強，可能對台灣電子權值及0050開盤情緒形成支撐；仍需搭配台灣法人籌碼與匯率確認。 前一台灣交易日三大法人合計賣超 411.5 億元。",
       "interpretation_note": "事件清單是可查證資料與規則式提示，不是因果判定；新聞標題關鍵字只供人工閱讀，不直接改寫模型機率。",

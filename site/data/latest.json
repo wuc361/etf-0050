@@ -1,6 +1,6 @@
 {
   "project": "0050 AI Forecast",
-  "generated_at_utc": "2026-12-09T06:48:24+00:00",
+  "generated_at_utc": "2026-12-09T11:50:26+00:00",
   "data_as_of": "2026-12-09",
   "latest_close": 90.45,
   "price_validation": {
@@ -18,52 +18,52 @@
   },
   "forecasts": {
     "1d": {
-      "direction": "UP",
-      "up_probability": 0.527167,
-      "down_probability": 0.472833,
+      "direction": "DOWN",
+      "up_probability": 0.49845,
+      "down_probability": 0.50155,
       "backtest": {
-        "accuracy": 0.6809378185524975,
-        "balanced_accuracy": 0.6785283248156349,
+        "accuracy": 0.6812627291242362,
+        "balanced_accuracy": 0.6789386690587726,
         "up_recall": 0.7460629921259843,
-        "brier_score": 0.19703019117675255,
-        "majority_baseline_accuracy": 0.5178389398572885,
-        "accuracy_lift_vs_baseline": 0.163098878695209,
-        "base_rate": 0.5178389398572885,
-        "n_test": 981
+        "brier_score": 0.19682850123750956,
+        "majority_baseline_accuracy": 0.5173116089613035,
+        "accuracy_lift_vs_baseline": 0.16395112016293278,
+        "base_rate": 0.5173116089613035,
+        "n_test": 982
       },
       "model_name": "Extra Trees",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 1 個台灣交易日收盤方向（不是開盤跳空預測）"
     },
     "2d": {
       "direction": "UP",
-      "up_probability": 0.76508,
-      "down_probability": 0.23492,
+      "up_probability": 0.725487,
+      "down_probability": 0.274513,
       "backtest": {
-        "accuracy": 0.5699693564862104,
-        "balanced_accuracy": 0.5576701610581402,
+        "accuracy": 0.5693877551020409,
+        "balanced_accuracy": 0.5571438226547716,
         "up_recall": 0.6605839416058394,
-        "brier_score": 0.2451096740266342,
-        "majority_baseline_accuracy": 0.5597548518896833,
-        "accuracy_lift_vs_baseline": 0.010214504596527063,
-        "base_rate": 0.5597548518896833,
-        "n_test": 979
+        "brier_score": 0.24541904048518587,
+        "majority_baseline_accuracy": 0.5591836734693878,
+        "accuracy_lift_vs_baseline": 0.010204081632653073,
+        "base_rate": 0.5591836734693878,
+        "n_test": 980
       },
       "model_name": "Logistic Regression",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 2 個台灣交易日收盤方向（不是開盤跳空預測）"
     },
     "3d": {
       "direction": "UP",
-      "up_probability": 0.642571,
-      "down_probability": 0.357429,
+      "up_probability": 0.619279,
+      "down_probability": 0.380721,
       "backtest": {
-        "accuracy": 0.5414534288638689,
-        "balanced_accuracy": 0.5166137412159444,
+        "accuracy": 0.5408997955010225,
+        "balanced_accuracy": 0.5162026462187421,
         "up_recall": 0.6887298747763864,
-        "brier_score": 0.25274953809760686,
-        "majority_baseline_accuracy": 0.5721596724667349,
-        "accuracy_lift_vs_baseline": -0.030706243602866,
-        "base_rate": 0.5721596724667349,
-        "n_test": 977
+        "brier_score": 0.25288877749444083,
+        "majority_baseline_accuracy": 0.5715746421267893,
+        "accuracy_lift_vs_baseline": -0.030674846625766805,
+        "base_rate": 0.5715746421267893,
+        "n_test": 978
       },
       "model_name": "Logistic Regression",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 3 個台灣交易日收盤方向（不是開盤跳空預測）"
@@ -71,17 +71,17 @@
   },
   "opening_gap_forecast": {
     "direction": "UP",
-    "up_probability": 0.758955,
-    "down_probability": 0.241045,
+    "up_probability": 0.688423,
+    "down_probability": 0.311577,
     "backtest": {
-      "accuracy": 0.763506625891947,
-      "balanced_accuracy": 0.7624406101525381,
+      "accuracy": 0.7637474541751528,
+      "balanced_accuracy": 0.7627175034101873,
       "up_recall": 0.7829457364341085,
-      "brier_score": 0.15251525923976658,
-      "majority_baseline_accuracy": 0.5259938837920489,
-      "accuracy_lift_vs_baseline": 0.23751274209989803,
-      "base_rate": 0.5259938837920489,
-      "n_test": 981
+      "brier_score": 0.15234968974046847,
+      "majority_baseline_accuracy": 0.5254582484725051,
+      "accuracy_lift_vs_baseline": 0.23828920570264767,
+      "base_rate": 0.5254582484725051,
+      "n_test": 982
     },
     "model_name": "Extra Trees",
     "target_definition": "下一台灣交易日開盤價相對最近一個台灣交易日收盤價的漲跌方向"
@@ -136,25 +136,25 @@
       "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
       "fetched_rows": 2268,
       "stored_rows": 500,
-      "updated_at_taipei": "2026-12-09T14:48:38+08:00",
+      "updated_at_taipei": "2026-12-09T19:50:34+08:00",
       "errors": []
     },
     "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
     "attribution_note": "TAIFEX 夜盤交易日歸屬隔日交易日；模型只使用台股開盤前已完成的夜盤資料。"
   },
   "confidence": {
-    "data_quality_score": 0.828,
-    "available_features": 77,
+    "data_quality_score": 1.0,
+    "available_features": 93,
     "total_features": 93,
-    "signal_consensus": 1.0,
+    "signal_consensus": 0.6667,
     "model_probabilities": {
-      "Logistic Regression": 0.7989538211324729,
-      "Random Forest": 0.5987226967939485,
-      "Extra Trees": 0.5271669454001524
+      "Logistic Regression": 0.6576592085978604,
+      "Random Forest": 0.5291368478692866,
+      "Extra Trees": 0.49844982989461634
     },
-    "historical_balanced_accuracy": 0.6754299079422683,
-    "historical_brier_score": 0.19727396143015832,
-    "historical_test_count": 981,
+    "historical_balanced_accuracy": 0.6758447124489186,
+    "historical_brier_score": 0.1970720232227584,
+    "historical_test_count": 982,
     "label": "可信度需搭配資料品質、模型一致性及樣本外回測解讀；非獲利保證"
   },
   "model_comparison": {
@@ -167,49 +167,31 @@
     "models": [
       {
         "name": "Logistic Regression",
-        "accuracy": 0.617737003058104,
-        "balanced_accuracy": 0.616339415025553,
-        "brier_score": 0.22525112006167988,
-        "n_test": 981,
-        "majority_baseline_accuracy": 0.5178389398572885
+        "accuracy": 0.6171079429735234,
+        "balanced_accuracy": 0.6157305890561148,
+        "brier_score": 0.2253545856401277,
+        "n_test": 982,
+        "majority_baseline_accuracy": 0.5173116089613035
       },
       {
         "name": "Random Forest",
-        "accuracy": 0.6758409785932722,
-        "balanced_accuracy": 0.6733157430374057,
-        "brier_score": 0.19627305141620016,
-        "n_test": 981,
-        "majority_baseline_accuracy": 0.5178389398572885
+        "accuracy": 0.6771894093686355,
+        "balanced_accuracy": 0.6747898601282435,
+        "brier_score": 0.19602845341130073,
+        "n_test": 982,
+        "majority_baseline_accuracy": 0.5173116089613035
       },
       {
         "name": "Extra Trees",
-        "accuracy": 0.6778797145769623,
-        "balanced_accuracy": 0.6754299079422683,
-        "brier_score": 0.19727396143015832,
-        "n_test": 981,
-        "majority_baseline_accuracy": 0.5178389398572885
+        "accuracy": 0.6782077393075356,
+        "balanced_accuracy": 0.6758447124489186,
+        "brier_score": 0.1970720232227584,
+        "n_test": 982,
+        "majority_baseline_accuracy": 0.5173116089613035
       }
     ]
   },
   "history": [
-    {
-      "date": "2023-08-24",
-      "open": 31.600000381469727,
-      "high": 31.774999618530273,
-      "low": 31.5625,
-      "close": 31.75,
-      "volume": 26694756.0,
-      "ma5": 31.13499984741211,
-      "ma20": 31.60374994277954,
-      "ma60": 32.04895839691162,
-      "rsi14": 49.01185603881167,
-      "macd": -0.25362389181237077,
-      "macd_signal": -0.2552932001639406,
-      "macd_hist": 0.0016693083515698093,
-      "bb_upper": 32.65738088467089,
-      "bb_mid": 31.60374994277954,
-      "bb_lower": 30.550119000888188
-    },
     {
       "date": "2023-08-25",
       "open": 31.375,
@@ -14575,37 +14557,55 @@
       "bb_lower": 85.26506398306735
     },
     {
+      "date": "2026-12-08",
+      "open": 90.4000015258789,
+      "high": 92.05000305175781,
+      "low": 90.0,
+      "close": 91.30000305175781,
+      "volume": 116946913.0,
+      "ma5": 95.17000122070313,
+      "ma20": 94.73749961853028,
+      "ma60": 103.73916664123536,
+      "rsi14": 46.902658153472785,
+      "macd": -2.064640648849249,
+      "macd_signal": -2.518924507494004,
+      "macd_hist": 0.45428385864475507,
+      "bb_upper": 104.53066922962915,
+      "bb_mid": 94.73749961853028,
+      "bb_lower": 84.9443300074314
+    },
+    {
       "date": "2026-12-09",
       "open": 90.15,
       "high": 91.35,
       "low": 89.95,
       "close": 90.45,
       "volume": 92301331.0,
-      "ma5": 95.00000061035156,
-      "ma20": 94.69499946594239,
-      "ma60": 103.72499992370605,
-      "rsi14": 46.03691608221831,
-      "macd": -2.1324471601005683,
-      "macd_signal": -2.5324858097442675,
-      "macd_hist": 0.4000386496436992,
-      "bb_upper": 104.55810944279675,
-      "bb_mid": 94.69499946594239,
-      "bb_lower": 84.83188948908803
+      "ma5": 93.80000061035156,
+      "ma20": 94.09999977111816,
+      "ma60": 103.42749994913737,
+      "rsi14": 50.29656369699206,
+      "macd": -2.2387969102005343,
+      "macd_signal": -2.4628989880353105,
+      "macd_hist": 0.2241020778347762,
+      "bb_upper": 103.20979765685722,
+      "bb_mid": 94.09999977111816,
+      "bb_lower": 84.99020188537911
     }
   ],
   "forecast": {
-    "direction": "UP",
-    "up_probability": 0.527167,
-    "down_probability": 0.472833,
+    "direction": "DOWN",
+    "up_probability": 0.49845,
+    "down_probability": 0.50155,
     "target_session": "下一個台灣交易日（未接官方交易日曆）"
   },
   "backtest": {
     "method": "purged expanding-window walk-forward",
-    "accuracy": 0.6809378185524975,
+    "accuracy": 0.6812627291242362,
     "up_recall": 0.7460629921259843,
     "coverage": 1.0,
-    "base_rate": 0.5178389398572885,
-    "n_test": 981
+    "base_rate": 0.5173116089613035,
+    "n_test": 982
   },
   "explanation": {
     "model_interpretation": "量化模型訊號接近中性。",
@@ -14657,13 +14657,13 @@
       },
       {
         "name": "美元兌新台幣",
-        "latest_return": 0.001765,
+        "latest_return": 0.001705,
         "tone": "偏多"
       },
       {
         "name": "VIX 波動率指數",
-        "latest_return": -0.061479,
-        "tone": "偏空"
+        "latest_return": 0.038021,
+        "tone": "偏多"
       },
       {
         "name": "美國10年期公債殖利率",
@@ -14677,13 +14677,23 @@
       }
     ],
     "news": {
-      "generated_at_utc": "2026-12-09T06:49:24+00:00",
+      "generated_at_utc": "2026-12-09T11:51:21+00:00",
       "method": "Google News RSS 標題關鍵字初步分類；非語意模型、非投資建議",
       "international": {
         "tone": "中性或訊號不足",
         "keyword_score": 0,
         "article_count": 9,
         "items": [
+          {
+            "category": "國際市場",
+            "title": "Fed Rate Decision, Trump Urges Cuts Ahead of Expected Hike - Gotrade",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOHo0dEVCUVZnaWN3WnBCaE9rTzlFVmJwd2FZTkRCTzE1T2RuZ3d0MG5lN1dEQXg5S1ZKSFA1WDVjTlMtZzk3SG9OOVpuM0VZaTN3Vk0xR1FpOWszRjM0MTlIYjh4MllPVVBSektCZ0lRbkhTVnF2cVRrdUxaOHlnOURFT1NIUkZkNGJmWlBtSzZ1V1FFNG4tYQ?oc=5",
+            "source": "Gotrade",
+            "published_at": "2026-12-09T06:55+00:00",
+            "keyword_score": 0,
+            "positive_terms": [],
+            "negative_terms": []
+          },
           {
             "category": "國際市場",
             "title": "聯準會公布利率決策前夕 美股多收高 - 信吉衛視+",
@@ -14708,9 +14718,9 @@
           },
           {
             "category": "國際市場",
-            "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg",
+            "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg.com",
             "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
-            "source": "Bloomberg",
+            "source": "Bloomberg.com",
             "published_at": "2026-12-07T12:00+00:00",
             "keyword_score": 0,
             "positive_terms": [],
@@ -14722,16 +14732,6 @@
             "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2hMdjBNTU8tZmZpeVF4TWhlZWl1TndTTHhXOTJ1Mi0xSldHRHVLdzVpWGxWMG0xTGdtWW9NREp5YTgxY3BfcmI0NTNwVEN1bEhJOTBJZXVPNXd6N3I4TGd6TXFZZXA2WVhUbG1oYjJWTzlCaFpTWlBTek9RWEI2QXJHbVZDZHJPMl9CdEJWVDFrQzJFTVhOSjJmdkNhMzg?oc=5",
             "source": "Beinsure",
             "published_at": "2026-12-03T17:00+00:00",
-            "keyword_score": 0,
-            "positive_terms": [],
-            "negative_terms": []
-          },
-          {
-            "category": "國際市場",
-            "title": "US Jobs Report Friday: Release Time, Unemployment Forecast and What It Means for the Fed - Aktualita.co",
-            "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1RSURHTjhwaFcxcHJNem9vdkZvVHlvcEZGamFNUk1SSERuNHNwWTIzdlJpUVUydDFtc1FfMTlRMHktUE1YeXVUc1o3T0pNMU1iWnpKSzczOGVNOEFDSWs0Zks0Uno2X2hGem1OYnNHX3dqS1FudjVFM2pmOWduSjVTZw?oc=5",
-            "source": "Aktualita.co",
-            "published_at": "2026-12-03T11:38+00:00",
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
@@ -14863,6 +14863,16 @@
       "items": [
         {
           "category": "國際市場",
+          "title": "Fed Rate Decision, Trump Urges Cuts Ahead of Expected Hike - Gotrade",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOHo0dEVCUVZnaWN3WnBCaE9rTzlFVmJwd2FZTkRCTzE1T2RuZ3d0MG5lN1dEQXg5S1ZKSFA1WDVjTlMtZzk3SG9OOVpuM0VZaTN3Vk0xR1FpOWszRjM0MTlIYjh4MllPVVBSektCZ0lRbkhTVnF2cVRrdUxaOHlnOURFT1NIUkZkNGJmWlBtSzZ1V1FFNG4tYQ?oc=5",
+          "source": "Gotrade",
+          "published_at": "2026-12-09T06:55+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
+        {
+          "category": "國際市場",
           "title": "聯準會公布利率決策前夕 美股多收高 - 信吉衛視+",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMTlA3UUhWV0JsLTByYmJJZlB5Y21xTlMycE5xZEJ2YVlkOXd1ckxzQVZ0WVFZQW93RFE2c3MzbW9BUVFTa0tpZFJuSGlLWUxo?oc=5",
           "source": "信吉衛視+",
@@ -14885,9 +14895,9 @@
         },
         {
           "category": "國際市場",
-          "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg",
+          "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "published_at": "2026-12-07T12:00+00:00",
           "keyword_score": 0,
           "positive_terms": [],
@@ -14919,16 +14929,6 @@
           "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPT2hMdjBNTU8tZmZpeVF4TWhlZWl1TndTTHhXOTJ1Mi0xSldHRHVLdzVpWGxWMG0xTGdtWW9NREp5YTgxY3BfcmI0NTNwVEN1bEhJOTBJZXVPNXd6N3I4TGd6TXFZZXA2WVhUbG1oYjJWTzlCaFpTWlBTek9RWEI2QXJHbVZDZHJPMl9CdEJWVDFrQzJFTVhOSjJmdkNhMzg?oc=5",
           "source": "Beinsure",
           "published_at": "2026-12-03T17:00+00:00",
-          "keyword_score": 0,
-          "positive_terms": [],
-          "negative_terms": []
-        },
-        {
-          "category": "國際市場",
-          "title": "US Jobs Report Friday: Release Time, Unemployment Forecast and What It Means for the Fed - Aktualita.co",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORy1RSURHTjhwaFcxcHJNem9vdkZvVHlvcEZGamFNUk1SSERuNHNwWTIzdlJpUVUydDFtc1FfMTlRMHktUE1YeXVUc1o3T0pNMU1iWnpKSzczOGVNOEFDSWs0Zks0Uno2X2hGem1OYnNHX3dqS1FudjVFM2pmOWduSjVTZw?oc=5",
-          "source": "Aktualita.co",
-          "published_at": "2026-12-03T11:38+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
@@ -15013,19 +15013,19 @@
         },
         {
           "category": "國際市場",
-          "title": "Will gold prices fall or rise? Watch these eight dates - The Financial Express",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPT21pLWhpR0tjQkhQLWE5NDc4SGNjMjVUdS12eDFpNTZEWEs5UWp3UGxaWVVDVTRSNG5VUi1rWnV5Ymd6MW5NQWNPUXlIWFdOUVF5bzVpWW9XRHJCRFIzR1JkMFhLUEFBMHN3SFREZkRrN1JJX2pSOWRRSkNJVll4SzRPaHZhTjI3LU5ZNVd5akctc09lVnhocThBYw?oc=5",
-          "source": "The Financial Express",
-          "published_at": "2026-11-22T08:00+00:00",
+          "title": "S&P 500 forecast for 2027: Wall Street expects a rebound after an 11.6% drop fueled by AI fears - Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVUd5RzZ5ZVE5cnYtV3BVUEV5MkEtZExtelRVUUU2MFZBbHBSbmFieVlIM1NQRGh1N0dKWnJKSU9sUHI5VmxtbDVrQWhlZUlJY3ZoYTBzQ091TTk2U01yYnNWb05QaFpxaEdsLUV0bkVwa2F1OUNOQzdJN194ZE1CcUcybUFHbTFBNUJfVA?oc=5",
+          "source": "Beinsure",
+          "published_at": "2026-11-21T08:00+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
         },
         {
           "category": "國際市場",
-          "title": "S&P 500 forecast for 2027: Wall Street expects a rebound after an 11.6% drop fueled by AI fears - Beinsure",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVUd5RzZ5ZVE5cnYtV3BVUEV5MkEtZExtelRVUUU2MFZBbHBSbmFieVlIM1NQRGh1N0dKWnJKSU9sUHI5VmxtbDVrQWhlZUlJY3ZoYTBzQ091TTk2U01yYnNWb05QaFpxaEdsLUV0bkVwa2F1OUNOQzdJN194ZE1CcUcybUFHbTFBNUJfVA?oc=5",
-          "source": "Beinsure",
+          "title": "Stock Market Crash: Nasdaq, S&P 500 Suffer Worst Weekly Losses in Years - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZjJ6ZHh3Z08xNlJiSGNqQk5acy11bkFsM3NqQVJ4Q2lON2FVejFJMXhJM093MWYzN1J3M0VLd2NMUHotOVhvbThvWXhFSmFMWUlocUo5RXgwLXc0UkpMdlNFUG9idWs1Q1QyNE9Lc3NTZFpwcmVVTzY1QmRaYUhNMUlyaWdqNExaeDlPSjhmMVB5VnRFU2JkYW5faEZLMDhZTlhPTWx2OS16UGFfSno3OTRoY3dLd1dtVEhvNl9GUUVzZllKOE1Ocw?oc=5",
+          "source": "TradingView",
           "published_at": "2026-11-21T08:00+00:00",
           "keyword_score": 0,
           "positive_terms": [],
@@ -15060,10 +15060,10 @@
       ]
     },
     "market_briefing": {
-      "generated_at_utc": "2026-12-09T06:49:24+00:00",
+      "generated_at_utc": "2026-12-09T11:51:21+00:00",
       "taiwan_data_date": "2026-12-09",
       "us_session_date": "2026-12-08",
-      "us_timezone_checked_at": "2026-12-09T01:49-05:00",
+      "us_timezone_checked_at": "2026-12-09T06:51-05:00",
       "us_market": [
         {
           "ticker": "^GSPC",
@@ -15210,21 +15210,86 @@
           "tone": "殖利率上升"
         }
       ],
-      "institutional": null,
-      "etf_0050_institutional": null,
+      "institutional": {
+        "date": "2026-12-09",
+        "foreign_net_ntd": -35730599876,
+        "trust_net_ntd": 2149239554,
+        "dealer_net_ntd": -1755551315,
+        "total_net_ntd": -35336911637,
+        "foreign_net_100m": -357.306,
+        "trust_net_100m": 21.492,
+        "dealer_net_100m": -17.556,
+        "total_net_100m": -353.369,
+        "source": "TWSE BFI82U",
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=html&dayDate=20261209&type=day",
+        "0050_foreign_net_shares": -22495669,
+        "0050_trust_net_shares": 340000,
+        "0050_dealer_net_shares": -22660789,
+        "0050_total_net_shares": -44816458,
+        "0050_flow_source": "TWSE T86",
+        "0050_flow_source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=html&date=20261209&selectType=ALLBUT0999"
+      },
+      "etf_0050_institutional": {
+        "date": "2026-12-09",
+        "foreign_net_shares": -22495669,
+        "trust_net_shares": 340000,
+        "dealer_net_shares": -22660789,
+        "total_net_shares": -44816458,
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=html&date=20261209&selectType=ALLBUT0999"
+      },
       "institutional_errors": [
-        "2026-12-09: T86找不到0050資料",
-        "2026-12-09: BFI82U無資料或非交易日",
         "2026-10-23: T86找不到0050資料",
         "2026-10-23: BFI82U無資料或非交易日"
       ],
       "events": [
         {
           "group": "台灣法人籌碼",
-          "title": "尚未取得前一台灣交易日法人資料",
+          "title": "外資賣超 357.3 億元",
           "date": "2026-12-09",
-          "tone": "資料不足",
-          "detail": "TWSE BFI82U 未回傳有效資料；不以其他日期資料代替。"
+          "tone": "偏空",
+          "detail": "TWSE 三大法人買賣金額統計表；為全市場金額，不等於0050單一ETF的資金流。"
+        },
+        {
+          "group": "台灣法人籌碼",
+          "title": "投信買超 21.5 億元",
+          "date": "2026-12-09",
+          "tone": "偏多",
+          "detail": "TWSE 三大法人買賣金額統計表；為全市場金額，不等於0050單一ETF的資金流。"
+        },
+        {
+          "group": "台灣法人籌碼",
+          "title": "自營商賣超 17.6 億元",
+          "date": "2026-12-09",
+          "tone": "偏空",
+          "detail": "TWSE 三大法人買賣金額統計表；為全市場金額，不等於0050單一ETF的資金流。"
+        },
+        {
+          "group": "台灣法人籌碼",
+          "title": "三大法人合計賣超 353.4 億元",
+          "date": "2026-12-09",
+          "tone": "偏空",
+          "detail": "外資、投信及自營商合計；自營商自行買賣與避險部位合併計算。"
+        },
+        {
+          "group": "0050個別ETF籌碼",
+          "title": "0050外資賣超 22,495,669 股",
+          "date": "2026-12-09",
+          "tone": "偏空",
+          "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
+        },
+        {
+          "group": "0050個別ETF籌碼",
+          "title": "0050投信買超 340,000 股",
+          "date": "2026-12-09",
+          "tone": "偏多",
+          "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
+        },
+        {
+          "group": "0050個別ETF籌碼",
+          "title": "0050自營商賣超 22,660,789 股",
+          "date": "2026-12-09",
+          "tone": "偏空",
+          "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
         },
         {
           "group": "美股前夜",
@@ -15232,6 +15297,14 @@
           "date": "2026-12-08",
           "tone": "偏空",
           "detail": "單日跌幅達或超過1.5%的觀察標的；此為量化門檻，不代表事件因果。"
+        },
+        {
+          "group": "國際新聞",
+          "title": "Fed Rate Decision, Trump Urges Cuts Ahead of Expected Hike - Gotrade",
+          "date": "2026-12-09 14:55 台北時間",
+          "tone": "待判讀",
+          "detail": "Gotrade｜可能影響：美股風險偏好、利率預期與科技股估值；請點開全文核對。",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOHo0dEVCUVZnaWN3WnBCaE9rTzlFVmJwd2FZTkRCTzE1T2RuZ3d0MG5lN1dEQXg5S1ZKSFA1WDVjTlMtZzk3SG9OOVpuM0VZaTN3Vk0xR1FpOWszRjM0MTlIYjh4MllPVVBSektCZ0lRbkhTVnF2cVRrdUxaOHlnOURFT1NIUkZkNGJmWlBtSzZ1V1FFNG4tYQ?oc=5"
         },
         {
           "group": "國際新聞",
@@ -15251,14 +15324,25 @@
         },
         {
           "group": "國際新聞",
-          "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg",
+          "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg.com",
           "date": "2026-12-07 20:00 台北時間",
           "tone": "待判讀",
-          "detail": "Bloomberg｜可能影響：美股風險偏好、利率預期與科技股估值；請點開全文核對。",
+          "detail": "Bloomberg.com｜可能影響：美股風險偏好、利率預期與科技股估值；請點開全文核對。",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5"
         }
       ],
       "us_news": [
+        {
+          "category": "國際市場",
+          "title": "Fed Rate Decision, Trump Urges Cuts Ahead of Expected Hike - Gotrade",
+          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOHo0dEVCUVZnaWN3WnBCaE9rTzlFVmJwd2FZTkRCTzE1T2RuZ3d0MG5lN1dEQXg5S1ZKSFA1WDVjTlMtZzk3SG9OOVpuM0VZaTN3Vk0xR1FpOWszRjM0MTlIYjh4MllPVVBSektCZ0lRbkhTVnF2cVRrdUxaOHlnOURFT1NIUkZkNGJmWlBtSzZ1V1FFNG4tYQ?oc=5",
+          "source": "Gotrade",
+          "published_at": "2026-12-09T06:55+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": [],
+          "published_at_taipei": "2026-12-09 14:55 台北時間"
+        },
         {
           "category": "國際市場",
           "title": "聯準會公布利率決策前夕 美股多收高 - 信吉衛視+",
@@ -15285,9 +15369,9 @@
         },
         {
           "category": "國際市場",
-          "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg",
+          "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg.com",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
-          "source": "Bloomberg",
+          "source": "Bloomberg.com",
           "published_at": "2026-12-07T12:00+00:00",
           "keyword_score": 0,
           "positive_terms": [],
@@ -15297,7 +15381,7 @@
       ],
       "domestic_news": [],
       "industry_news": [],
-      "narrative": "美股科技與半導體觀察組合變動有限，暫未形成明確單向訊號。",
+      "narrative": "美股科技與半導體觀察組合變動有限，暫未形成明確單向訊號。 前一台灣交易日三大法人合計賣超 353.4 億元。",
       "interpretation_note": "事件清單是可查證資料與規則式提示，不是因果判定；新聞標題關鍵字只供人工閱讀，不直接改寫模型機率。",
       "sources": [
         {
@@ -15344,7 +15428,7 @@
       0.99
     ],
     "feature_count": 93,
-    "training_rows": 1231
+    "training_rows": 1232
   },
   "data_source": "Yahoo Finance (unofficial; verify independently)",
   "reference_links": [

@@ -1,6 +1,6 @@
 {
   "project": "0050 AI Forecast",
-  "generated_at_utc": "2026-12-10T09:58:51+00:00",
+  "generated_at_utc": "2026-12-10T10:27:50+00:00",
   "data_as_of": "2026-12-10",
   "latest_close": 91.1,
   "price_validation": {
@@ -19,51 +19,51 @@
   "forecasts": {
     "1d": {
       "direction": "UP",
-      "up_probability": 0.543316,
-      "down_probability": 0.456684,
+      "up_probability": 0.563359,
+      "down_probability": 0.436641,
       "backtest": {
-        "accuracy": 0.6890927624872579,
-        "balanced_accuracy": 0.6872763063707945,
-        "up_recall": 0.7381889763779528,
-        "brier_score": 0.19469610255280756,
-        "majority_baseline_accuracy": 0.5178389398572885,
-        "accuracy_lift_vs_baseline": 0.17125382262996947,
-        "base_rate": 0.5178389398572885,
-        "n_test": 981
+        "accuracy": 0.6894093686354379,
+        "balanced_accuracy": 0.6875334881228791,
+        "up_recall": 0.7387033398821218,
+        "brier_score": 0.1943772714217344,
+        "majority_baseline_accuracy": 0.5183299389002036,
+        "accuracy_lift_vs_baseline": 0.17107942973523427,
+        "base_rate": 0.5183299389002036,
+        "n_test": 982
       },
       "model_name": "Random Forest",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 1 個台灣交易日收盤方向（不是開盤跳空預測）"
     },
     "2d": {
       "direction": "UP",
-      "up_probability": 0.757938,
-      "down_probability": 0.242062,
+      "up_probability": 0.704394,
+      "down_probability": 0.295606,
       "backtest": {
-        "accuracy": 0.5689479060265578,
-        "balanced_accuracy": 0.5617001828153565,
+        "accuracy": 0.5683673469387756,
+        "balanced_accuracy": 0.5611228156098138,
         "up_recall": 0.623400365630713,
-        "brier_score": 0.2463093548648343,
-        "majority_baseline_accuracy": 0.5587334014300307,
-        "accuracy_lift_vs_baseline": 0.010214504596527063,
-        "base_rate": 0.5587334014300307,
-        "n_test": 979
+        "brier_score": 0.24662806051576575,
+        "majority_baseline_accuracy": 0.5581632653061225,
+        "accuracy_lift_vs_baseline": 0.010204081632653073,
+        "base_rate": 0.5581632653061225,
+        "n_test": 980
       },
       "model_name": "Logistic Regression",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 2 個台灣交易日收盤方向（不是開盤跳空預測）"
     },
     "3d": {
       "direction": "UP",
-      "up_probability": 0.615717,
-      "down_probability": 0.384283,
+      "up_probability": 0.597513,
+      "down_probability": 0.402487,
       "backtest": {
-        "accuracy": 0.5404298874104401,
-        "balanced_accuracy": 0.5191935911583305,
+        "accuracy": 0.5398773006134969,
+        "balanced_accuracy": 0.5187532002048132,
         "up_recall": 0.6684587813620072,
-        "brier_score": 0.2560517397561917,
-        "majority_baseline_accuracy": 0.5711361310133061,
-        "accuracy_lift_vs_baseline": -0.030706243602866,
-        "base_rate": 0.5711361310133061,
-        "n_test": 977
+        "brier_score": 0.2561943324405809,
+        "majority_baseline_accuracy": 0.5705521472392638,
+        "accuracy_lift_vs_baseline": -0.030674846625766916,
+        "base_rate": 0.5705521472392638,
+        "n_test": 978
       },
       "model_name": "Logistic Regression",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 3 個台灣交易日收盤方向（不是開盤跳空預測）"
@@ -71,17 +71,17 @@
   },
   "opening_gap_forecast": {
     "direction": "UP",
-    "up_probability": 0.787016,
-    "down_probability": 0.212984,
+    "up_probability": 0.782814,
+    "down_probability": 0.217186,
     "backtest": {
-      "accuracy": 0.7767584097859327,
-      "balanced_accuracy": 0.7751437859464867,
+      "accuracy": 0.7759674134419552,
+      "balanced_accuracy": 0.7743454103869315,
       "up_recall": 0.8062015503875969,
-      "brier_score": 0.14812470911168096,
-      "majority_baseline_accuracy": 0.5259938837920489,
-      "accuracy_lift_vs_baseline": 0.25076452599388377,
-      "base_rate": 0.5259938837920489,
-      "n_test": 981
+      "brier_score": 0.14841337973775956,
+      "majority_baseline_accuracy": 0.5254582484725051,
+      "accuracy_lift_vs_baseline": 0.2505091649694501,
+      "base_rate": 0.5254582484725051,
+      "n_test": 982
     },
     "model_name": "Random Forest",
     "target_definition": "下一台灣交易日開盤價相對最近一個台灣交易日收盤價的漲跌方向"
@@ -136,7 +136,7 @@
       "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
       "fetched_rows": 2267,
       "stored_rows": 515,
-      "updated_at_taipei": "2026-12-10T17:59:01+08:00",
+      "updated_at_taipei": "2026-12-10T18:28:03+08:00",
       "errors": []
     },
     "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
@@ -148,13 +148,13 @@
     "total_features": 93,
     "signal_consensus": 1.0,
     "model_probabilities": {
-      "Logistic Regression": 0.6623930648506628,
-      "Random Forest": 0.543316221375428,
-      "Extra Trees": 0.6305717190928424
+      "Logistic Regression": 0.5070029506944327,
+      "Random Forest": 0.5633590958979781,
+      "Extra Trees": 0.633766934874956
     },
-    "historical_balanced_accuracy": 0.682975146077142,
-    "historical_brier_score": 0.19495561304073017,
-    "historical_test_count": 981,
+    "historical_balanced_accuracy": 0.6832303941318425,
+    "historical_brier_score": 0.1946365176423577,
+    "historical_test_count": 982,
     "label": "可信度需搭配資料品質、模型一致性及樣本外回測解讀；非獲利保證"
   },
   "model_comparison": {
@@ -167,49 +167,31 @@
     "models": [
       {
         "name": "Logistic Regression",
-        "accuracy": 0.6106014271151886,
-        "balanced_accuracy": 0.6088670073746068,
-        "brier_score": 0.22519292825428402,
-        "n_test": 981,
-        "majority_baseline_accuracy": 0.5178389398572885
+        "accuracy": 0.6109979633401222,
+        "balanced_accuracy": 0.6092034707194391,
+        "brier_score": 0.2248334111998095,
+        "n_test": 982,
+        "majority_baseline_accuracy": 0.5183299389002036
       },
       {
         "name": "Random Forest",
-        "accuracy": 0.6850152905198776,
-        "balanced_accuracy": 0.682975146077142,
-        "brier_score": 0.19495561304073017,
-        "n_test": 981,
-        "majority_baseline_accuracy": 0.5178389398572885
+        "accuracy": 0.685336048879837,
+        "balanced_accuracy": 0.6832303941318425,
+        "brier_score": 0.1946365176423577,
+        "n_test": 982,
+        "majority_baseline_accuracy": 0.5183299389002036
       },
       {
         "name": "Extra Trees",
-        "accuracy": 0.6748216106014271,
-        "balanced_accuracy": 0.6726228130046112,
-        "brier_score": 0.1969545408726103,
-        "n_test": 981,
-        "majority_baseline_accuracy": 0.5178389398572885
+        "accuracy": 0.6761710794297352,
+        "balanced_accuracy": 0.6739409446038952,
+        "brier_score": 0.19668430586856356,
+        "n_test": 982,
+        "majority_baseline_accuracy": 0.5183299389002036
       }
     ]
   },
   "history": [
-    {
-      "date": "2023-08-25",
-      "open": 31.375,
-      "high": 31.375,
-      "low": 31.125,
-      "close": 31.137500762939453,
-      "volume": 28754872.0,
-      "ma5": 31.170000076293945,
-      "ma20": 31.541874980926515,
-      "ma60": 32.03979174296061,
-      "rsi14": 35.74005808265541,
-      "macd": -0.25142767965975565,
-      "macd_signal": -0.2545200960631036,
-      "macd_hist": 0.003092416403347953,
-      "bb_upper": 32.54912738717352,
-      "bb_mid": 31.541874980926515,
-      "bb_lower": 30.534622574679506
-    },
     {
       "date": "2023-08-28",
       "open": 31.212499618530273,
@@ -14575,40 +14557,58 @@
       "bb_lower": 84.9443300074314
     },
     {
+      "date": "2026-12-09",
+      "open": 90.1500015258789,
+      "high": 91.3499984741211,
+      "low": 89.94999694824219,
+      "close": 90.44999694824219,
+      "volume": 84441714.0,
+      "ma5": 93.8,
+      "ma20": 94.09999961853028,
+      "ma60": 103.42749989827475,
+      "rsi14": 50.296560055402274,
+      "macd": -2.2387971536456064,
+      "macd_signal": -2.4628990367243246,
+      "macd_hist": 0.22410188307871826,
+      "bb_upper": 103.2097977616884,
+      "bb_mid": 94.09999961853028,
+      "bb_lower": 84.99020147537215
+    },
+    {
       "date": "2026-12-10",
       "open": 92.75,
       "high": 92.75,
       "low": 90.65,
       "close": 91.1,
       "volume": 86152923.0,
-      "ma5": 93.93000061035157,
-      "ma20": 94.13249977111816,
-      "ma60": 103.43833328247071,
-      "rsi14": 51.0843416641223,
-      "macd": -2.186945058348684,
-      "macd_signal": -2.45252861766494,
-      "macd_hist": 0.2655835593162563,
-      "bb_upper": 103.19196831034473,
-      "bb_mid": 94.13249977111816,
-      "bb_lower": 85.07303123189159
+      "ma5": 92.18000061035157,
+      "ma20": 93.60749977111816,
+      "ma60": 103.15083328247071,
+      "rsi14": 58.974367528028814,
+      "macd": -2.29787910451509,
+      "macd_signal": -2.429895050282478,
+      "macd_hist": 0.13201594576738795,
+      "bb_upper": 102.20886340588739,
+      "bb_mid": 93.60749977111816,
+      "bb_lower": 85.00613613634893
     }
   ],
   "forecast": {
     "direction": "UP",
-    "up_probability": 0.543316,
-    "down_probability": 0.456684,
+    "up_probability": 0.563359,
+    "down_probability": 0.436641,
     "target_session": "下一個台灣交易日（未接官方交易日曆）"
   },
   "backtest": {
     "method": "purged expanding-window walk-forward",
-    "accuracy": 0.6890927624872579,
-    "up_recall": 0.7381889763779528,
+    "accuracy": 0.6894093686354379,
+    "up_recall": 0.7387033398821218,
     "coverage": 1.0,
-    "base_rate": 0.5178389398572885,
-    "n_test": 981
+    "base_rate": 0.5183299389002036,
+    "n_test": 982
   },
   "explanation": {
-    "model_interpretation": "量化模型訊號接近中性。",
+    "model_interpretation": "量化模型偏向上漲。",
     "market_factors": [
       {
         "name": "費城半導體指數",
@@ -14657,12 +14657,12 @@
       },
       {
         "name": "美元兌新台幣",
-        "latest_return": 0.00274,
+        "latest_return": 0.002527,
         "tone": "偏多"
       },
       {
         "name": "VIX 波動率指數",
-        "latest_return": 0.03232,
+        "latest_return": 0.039556,
         "tone": "偏多"
       },
       {
@@ -14677,7 +14677,7 @@
       }
     ],
     "news": {
-      "generated_at_utc": "2026-12-10T09:59:56+00:00",
+      "generated_at_utc": "2026-12-10T10:28:52+00:00",
       "method": "Google News RSS 標題關鍵字初步分類；非語意模型、非投資建議",
       "international": {
         "tone": "偏空",
@@ -15056,10 +15056,10 @@
       ]
     },
     "market_briefing": {
-      "generated_at_utc": "2026-12-10T09:59:56+00:00",
+      "generated_at_utc": "2026-12-10T10:28:53+00:00",
       "taiwan_data_date": "2026-12-10",
       "us_session_date": "2026-12-09",
-      "us_timezone_checked_at": "2026-12-10T04:59-05:00",
+      "us_timezone_checked_at": "2026-12-10T05:28-05:00",
       "us_market": [
         {
           "ticker": "^GSPC",
@@ -15433,7 +15433,7 @@
       0.99
     ],
     "feature_count": 93,
-    "training_rows": 1231
+    "training_rows": 1232
   },
   "data_source": "Yahoo Finance (unofficial; verify independently)",
   "reference_links": [

@@ -70,8 +70,34 @@ US_MARKET_TICKERS = {
 def _ret(s):
     return s.pct_change()
 
+
+def adjusted_close(df):
+    """Total-return close when available; raw close only as a labelled fallback."""
+    for col in ("AdjClose", "Adj Close"):
+        if col in df and df[col].notna().any():
+            return df[col].astype(float)
+    return df["Close"].astype(float)
+
+
+def adjusted_open(df):
+    if "AdjOpen" in df and df["AdjOpen"].notna().any():
+        return df["AdjOpen"].astype(float)
+    # Derive from the adjustment factor when only Adj Close was supplied.
+    if "Adj Close" in df and df["Adj Close"].notna().any():
+        factor = (df["Adj Close"] / df["Close"]).ffill().bfill()
+        return df["Open"].astype(float) * factor
+    return df["Open"].astype(float)
+
+
 def build_features(raw, taifex_records=None):
-    target = raw["0050.TW"]["Close"].rename("close").to_frame()
+    # Labels and return features use dividend/split-adjusted (total-return)
+    # prices.  Raw close is retained only for display/official-price checks.
+    target = adjusted_close(raw["0050.TW"]).rename("close").to_frame()
+    target["raw_close"] = raw["0050.TW"]["Close"].reindex(target.index)
+    target["adj_open"] = adjusted_open(raw["0050.TW"]).reindex(target.index)
+    target["ret_close_to_close"] = target["close"].pct_change()
+    target["ret_open_to_close"] = target["close"] / target["adj_open"] - 1
+    target["ret_gap"] = target["adj_open"] / target["close"].shift(1) - 1
     # Target day D is predicted using Taiwan data through D-1 only.
     # Horizon labels: on prediction row D, features are available through D-1.
     # 1D compares close D vs D-1; 2D compares D+1 vs D-1; 3D compares D+2 vs D-1.
@@ -81,10 +107,16 @@ def build_features(raw, taifex_records=None):
         target[f"target_{horizon}d"] = (future_close > previous_close).astype(float)
         target.loc[future_close.isna() | previous_close.isna(), f"target_{horizon}d"] = np.nan
     target["target"] = target["target_1d"]
-    # Separate opening-gap target: next Taiwan session open vs prior Taiwan close.
-    next_open = raw["0050.TW"]["Open"].reindex(target.index)
+    # Separate opening-gap target: session open vs prior Taiwan close.  This
+    # is mostly already reflected in the opening print and is NOT tradable.
+    next_open = target["adj_open"]
     target["target_open_up"] = (next_open > target["close"].shift(1)).astype(float)
     target.loc[next_open.isna() | target["close"].shift(1).isna(), "target_open_up"] = np.nan
+    # Tradable target: a pre-open signal can enter at the open and exit at
+    # the close, so this is the direction that maps to a realisable return.
+    target["target_open_to_close_up"] = (target["close"] > next_open).astype(float)
+    target.loc[next_open.isna() | target["close"].isna(),
+               "target_open_to_close_up"] = np.nan
     X = pd.DataFrame(index=target.index)
     for ticker, df in raw.items():
         safe = ticker.replace("^","").replace(".","_").replace("=","_").replace("-","_")
@@ -94,7 +126,7 @@ def build_features(raw, taifex_records=None):
         # was completed before Taiwan's 09:00 open. Align by calendar date,
         # not by shifting one Taiwan trading row (which adds an accidental lag).
         if ticker in US_MARKET_TICKERS:
-            native_close = df["Close"].dropna().astype(float).copy()
+            native_close = adjusted_close(df).dropna().astype(float).copy()
             native_index = pd.DatetimeIndex(pd.to_datetime(native_close.index))
             if native_index.tz is not None:
                 native_index = native_index.tz_localize(None)
@@ -105,7 +137,7 @@ def build_features(raw, taifex_records=None):
             X[f"f_{safe}_ret5"] = native_close.pct_change(5).reindex(available_dates, method="ffill").to_numpy()
             continue
 
-        close = df["Close"].reindex(X.index).ffill()
+        close = adjusted_close(df).reindex(X.index).ffill()
         vol = df["Volume"].reindex(X.index).ffill()
         # Taiwan-listed instruments use the previous Taiwan trading session.
         r = _ret(close).shift(1)
@@ -129,8 +161,8 @@ def build_features(raw, taifex_records=None):
             ma20 = close.rolling(20).mean()
             std20 = close.rolling(20).std()
             X["f_0050_bollinger_pctb"] = ((close - (ma20 - 2 * std20)) / (4 * std20)).shift(1)
-            high = df["High"].reindex(X.index).ffill()
-            low = df["Low"].reindex(X.index).ffill()
+            high = (df["AdjHigh"] if "AdjHigh" in df else df["High"]).reindex(X.index).ffill()
+            low = (df["AdjLow"] if "AdjLow" in df else df["Low"]).reindex(X.index).ffill()
             previous_close = close.shift(1)
             true_range = pd.concat([high - low, (high - previous_close).abs(), (low - previous_close).abs()], axis=1).max(axis=1)
             X["f_0050_atr14_pct"] = (true_range.rolling(14).mean() / close).shift(1)

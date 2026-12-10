@@ -8,14 +8,38 @@ from sklearn.preprocessing import StandardScaler
 from sklearn.linear_model import LogisticRegression
 from sklearn.ensemble import RandomForestClassifier, ExtraTreesClassifier
 from sklearn.calibration import CalibratedClassifierCV
-from sklearn.model_selection import TimeSeriesSplit
 from sklearn.metrics import accuracy_score, recall_score, balanced_accuracy_score, brier_score_loss
 import joblib
+
+from evaluation import calibration_report, wilson_interval
+
+# Pre-registered production model.  Candidates are still evaluated and fully
+# reported, but the production choice is NOT made on the same out-of-sample
+# window that is then quoted as evidence (that selection inflates the report).
+PRODUCTION_MODEL = "Logistic Regression"
 
 OUT = Path("artifacts")
 OUT.mkdir(exist_ok=True)
 
-def _make_model(model_name="Logistic Regression", n_splits=3):
+def purged_time_series_splits(n_samples, n_splits=3, purge=0):
+    """Expanding calibration folds with an embargo before each validation block.
+
+    Multi-day labels overlap neighbouring rows; without purging, calibration
+    training rows can contain outcomes from inside the validation block.
+    """
+    if n_samples < (n_splits + 1) * 10:
+        n_splits = max(2, n_samples // 50)
+    fold_size = n_samples // (n_splits + 1)
+    splits = []
+    for i in range(n_splits):
+        valid_start = fold_size * (i + 1)
+        valid_end = n_samples if i == n_splits - 1 else fold_size * (i + 2)
+        train_end = max(10, valid_start - max(0, purge))
+        splits.append((np.arange(0, train_end), np.arange(valid_start, valid_end)))
+    return splits
+
+
+def _make_model(model_name="Logistic Regression", n_splits=3, horizon=1, n_samples=None):
     """Chronologically calibrated candidates for comparable probability forecasts."""
     if model_name == "Logistic Regression":
         base = Pipeline([
@@ -41,9 +65,14 @@ def _make_model(model_name="Logistic Regression", n_splits=3):
         ])
     else:
         raise ValueError(f"Unknown model: {model_name}")
+    if n_samples:
+        cv = purged_time_series_splits(
+            n_samples, n_splits=n_splits, purge=max(0, horizon - 1))
+    else:
+        from sklearn.model_selection import TimeSeriesSplit
+        cv = TimeSeriesSplit(n_splits=n_splits)
     return CalibratedClassifierCV(
-        estimator=base, method="sigmoid",
-        cv=TimeSeriesSplit(n_splits=n_splits), ensemble=True
+        estimator=base, method="sigmoid", cv=cv, ensemble=True
     )
 
 def _bounded_probabilities(values):
@@ -53,10 +82,19 @@ def _bounded_probabilities(values):
 def walk_forward_evaluate(data, test_window=40, min_train=250):
     return evaluate_horizon(data, "target", horizon=1, test_window=test_window, min_train=min_train)
 
+def _horizon_from_target(target_col):
+    for horizon in (3, 2):
+        if target_col.endswith(f"_{horizon}d"):
+            return horizon
+    return 1
+
+
 def fit_latest_model(data, target_col="target", model_name="Logistic Regression"):
     df = data.dropna(subset=[target_col]).copy()
     features = [c for c in df.columns if c.startswith("f_")]
-    model = _make_model(model_name, n_splits=5).fit(df[features], df[target_col].astype(int))
+    model = _make_model(
+        model_name, n_splits=5, horizon=_horizon_from_target(target_col),
+        n_samples=len(df)).fit(df[features], df[target_col].astype(int))
     joblib.dump({"model": model, "features": features, "target": target_col}, OUT / f"latest_model_{target_col}.joblib")
     return model, features
 
@@ -80,16 +118,32 @@ def evaluate_horizon(data, target_col, horizon=1, test_window=40, min_train=250,
         train, test = df.iloc[:train_end], df.iloc[start:end]
         if len(train) < min_train:
             break
-        estimator = _make_model(model_name)
+        estimator = _make_model(model_name, horizon=horizon, n_samples=len(train))
         estimator.fit(train[features], train[target_col].astype(int))
         probabilities = _bounded_probabilities(estimator.predict_proba(test[features])[:, 1])
-        for dt, probability, actual in zip(test.index, probabilities, test[target_col].astype(int)):
+        for (_, row), probability in zip(test.iterrows(), probabilities):
+            actual = int(row[target_col])
+            dt = row.name
             predictions.append({
-                "date": str(dt.date()),
+                "date": str(pd.Timestamp(dt).date()),
                 "up_probability": float(probability),
                 "prediction": "UP" if probability >= .5 else "DOWN",
                 "actual": "UP" if actual == 1 else "DOWN",
-                "correct": bool((probability >= .5) == (actual == 1))
+                "correct": bool((probability >= .5) == (actual == 1)),
+                # Realisable-return columns for tradable evaluation.  These
+                # are outcomes, never features.
+                "open_to_close_return": (
+                    float(row["ret_open_to_close"])
+                    if "ret_open_to_close" in test and pd.notna(row["ret_open_to_close"]) else np.nan),
+                "close_to_close_return": (
+                    float(row["ret_close_to_close"])
+                    if "ret_close_to_close" in test and pd.notna(row["ret_close_to_close"]) else np.nan),
+                "gap_return": (
+                    float(row["ret_gap"])
+                    if "ret_gap" in test and pd.notna(row["ret_gap"]) else np.nan),
+                "benchmark_signal_return": (
+                    float(row["f_SOX_ret1"])
+                    if "f_SOX_ret1" in test and pd.notna(row["f_SOX_ret1"]) else np.nan),
             })
         start = end
     if not predictions:
@@ -100,15 +154,32 @@ def evaluate_horizon(data, target_col, horizon=1, test_window=40, min_train=250,
     accuracy = float(accuracy_score(actual, predicted))
     base_rate = float(actual.mean())
     majority_baseline = max(base_rate, 1.0 - base_rate)
+    calibration = calibration_report(actual, pred["up_probability"])
+    balanced = float(balanced_accuracy_score(actual, predicted))
+    # Evidence grade is descriptive, not a trading signal: a horizon whose
+    # probabilities are worse than climatology should not be presented with
+    # the same confidence as one that beats its baselines.
+    if (calibration.get("brier_skill_score") or 0) > 0 and balanced > 0.55:
+        evidence = "moderate"
+    elif (calibration.get("brier_skill_score") or 0) > 0 and balanced > 0.52:
+        evidence = "weak"
+    else:
+        evidence = "insufficient_vs_baseline"
     report = {
         "accuracy": accuracy,
-        "balanced_accuracy": float(balanced_accuracy_score(actual, predicted)),
+        "accuracy_wilson_95ci": wilson_interval(int(pred["correct"].sum()), len(pred)),
+        "balanced_accuracy": balanced,
         "up_recall": float(recall_score(actual, predicted, zero_division=0)),
         "brier_score": float(brier_score_loss(actual, pred["up_probability"])),
+        "calibration": calibration,
+        "evidence_grade": evidence,
         "majority_baseline_accuracy": majority_baseline,
         "accuracy_lift_vs_baseline": accuracy - majority_baseline,
         "base_rate": base_rate,
-        "n_test": int(len(pred))
+        "n_test": int(len(pred)),
+        "date_start": str(pred["date"].iloc[0]),
+        "date_end": str(pred["date"].iloc[-1]),
+        "model_name": model_name,
     }
     return report, pred
 
@@ -127,7 +198,8 @@ def compare_models_walk_forward(data, target_col="target_1d", test_window=40, mi
         end = min(start + test_window, len(df))
         train, test = df.iloc[:start], df.iloc[start:end]
         for name in names:
-            estimator = _make_model(name)
+            estimator = _make_model(name, horizon=_horizon_from_target(target_col),
+                                    n_samples=len(train))
             estimator.fit(train[features], train[target_col].astype(int))
             probability = _bounded_probabilities(estimator.predict_proba(test[features])[:, 1])
             for dt, p, actual in zip(test.index, probability, test[target_col].astype(int)):
@@ -140,20 +212,159 @@ def compare_models_walk_forward(data, target_col="target_1d", test_window=40, mi
         pred = pd.DataFrame(rows, columns=["date", "probability", "actual"])
         direction = (pred["probability"] >= .5).astype(int)
         actual = pred["actual"]
+        calibration = calibration_report(actual, pred["probability"])
         reports.append({
             "name": name,
             "accuracy": float(accuracy_score(actual, direction)),
+            "accuracy_wilson_95ci": wilson_interval(
+                int((direction == actual).sum()), len(pred)),
             "balanced_accuracy": float(balanced_accuracy_score(actual, direction)),
             "brier_score": float(brier_score_loss(actual, pred["probability"])),
+            "brier_skill_score": calibration.get("brier_skill_score"),
+            "log_loss": calibration.get("log_loss"),
+            "expected_calibration_error": calibration.get("expected_calibration_error"),
             "n_test": int(len(pred)),
             "majority_baseline_accuracy": float(max(actual.mean(), 1 - actual.mean()))
         })
-    # Prefer balanced accuracy, but reject a candidate that fails to beat the
-    # majority baseline or has poor probability score. Fall back to Logistic.
-    eligible = [r for r in reports if r["balanced_accuracy"] > 0.52 and r["brier_score"] < 0.25
-                and r["balanced_accuracy"] > (2 * r["majority_baseline_accuracy"] - 1) * 0.5 + 0.5]
-    selected = max(eligible, key=lambda r: (r["balanced_accuracy"], -r["brier_score"]))["name"] if eligible else "Logistic Regression"
+    # Do NOT select the production model on this same out-of-sample window and
+    # then quote the winner's numbers as evidence: that is selection bias.
+    # The production model is fixed in advance; candidates are reported in
+    # full as exploratory comparisons only.  Changing the fixed choice should
+    # be justified on a later, untouched forward window.
     return {"status": "ok" if reports else "no_predictions", "target": target_col,
-            "method": "identical expanding-window out-of-sample folds; sigmoid calibration",
-            "selection_rule": "highest balanced accuracy among candidates passing baseline and Brier guardrails",
-            "selected_model": selected, "production_model": selected, "models": reports}
+            "method": "identical expanding-window out-of-sample folds; purged sigmoid calibration",
+            "selection_rule": (
+                "production model fixed in advance (Logistic Regression); "
+                "candidate OOS results are exploratory and were not used to "
+                "select the production model on this window"),
+            "selected_model": PRODUCTION_MODEL,
+            "production_model": PRODUCTION_MODEL, "models": reports}
+
+
+def _select_from_past(reports):
+    """Guardrailed selection using only already-observed validation rows."""
+    eligible = [r for r in reports
+                if r["balanced_accuracy"] > 0.52 and r["brier_score"] < 0.25
+                and r["balanced_accuracy"] > (2 * r["majority_baseline_accuracy"] - 1) * 0.5 + 0.5]
+    if not eligible:
+        return PRODUCTION_MODEL
+    return max(eligible, key=lambda r: (r["balanced_accuracy"], -r["brier_score"]))["name"]
+
+
+def prequential_model_selection_evaluation(data, target_col="target_1d", horizon=1,
+                                           test_window=40, min_train=250):
+    """Honest adaptive model selection (prequential / nested in time).
+
+    All candidates are trained each fold, but the model whose prediction is
+    recorded for a fold is chosen using only candidate performance on
+    earlier folds.  The quoted report therefore never selects on the same
+    rows it evaluates, unlike picking the best model on the full OOS window
+    afterwards.  ``selected_model_for_live`` applies the same rule to all
+    observed folds, which is legitimate for the next, unseen session.
+    """
+    df = data.dropna(subset=[target_col]).copy()
+    features = [col for col in df.columns if col.startswith("f_")]
+    df = df.dropna(subset=features, how="all")
+    if len(df) < min_train + 20:
+        raise ValueError(f"{target_col} 有效資料不足：{len(df)} 筆")
+    names = ["Logistic Regression", "Random Forest", "Extra Trees"]
+    candidate_rows = {name: [] for name in names}
+    selected_rows = []
+    selection_counts = {name: 0 for name in names}
+    start = min_train + (horizon - 1)
+    while start < len(df):
+        end = min(start + test_window, len(df))
+        train_end = max(0, start - (horizon - 1))
+        train, test = df.iloc[:train_end], df.iloc[start:end]
+        if len(train) < min_train:
+            break
+        # Select BEFORE seeing this fold's outcomes.
+        past_reports = []
+        for name in names:
+            rows = candidate_rows[name]
+            if len(rows) >= 80:
+                past = pd.DataFrame(rows, columns=["date", "probability", "actual"])
+                direction = (past["probability"] >= .5).astype(int)
+                past_reports.append({
+                    "name": name,
+                    "balanced_accuracy": float(balanced_accuracy_score(past["actual"], direction)),
+                    "brier_score": float(brier_score_loss(past["actual"], past["probability"])),
+                    "majority_baseline_accuracy": float(max(past["actual"].mean(), 1 - past["actual"].mean())),
+                })
+        chosen = _select_from_past(past_reports) if past_reports else PRODUCTION_MODEL
+        selection_counts[chosen] += 1
+        fold_predictions = {}
+        for name in names:
+            estimator = _make_model(name, horizon=horizon, n_samples=len(train))
+            estimator.fit(train[features], train[target_col].astype(int))
+            fold_predictions[name] = _bounded_probabilities(
+                estimator.predict_proba(test[features])[:, 1])
+        for (_, row), probability in zip(test.iterrows(), fold_predictions[chosen]):
+            actual = int(row[target_col])
+            selected_rows.append({
+                "date": str(pd.Timestamp(row.name).date()),
+                "up_probability": float(probability),
+                "prediction": "UP" if probability >= .5 else "DOWN",
+                "actual": "UP" if actual == 1 else "DOWN",
+                "correct": bool((probability >= .5) == (actual == 1)),
+                "selected_model": chosen,
+                "open_to_close_return": float(row["ret_open_to_close"]) if "ret_open_to_close" in test and pd.notna(row["ret_open_to_close"]) else np.nan,
+                "close_to_close_return": float(row["ret_close_to_close"]) if "ret_close_to_close" in test and pd.notna(row["ret_close_to_close"]) else np.nan,
+                "gap_return": float(row["ret_gap"]) if "ret_gap" in test and pd.notna(row["ret_gap"]) else np.nan,
+                "benchmark_signal_return": float(row["f_SOX_ret1"]) if "f_SOX_ret1" in test and pd.notna(row["f_SOX_ret1"]) else np.nan,
+            })
+        # Only now do this fold's outcomes enter the selection history.
+        for name in names:
+            for (_, row), probability in zip(test.iterrows(), fold_predictions[name]):
+                candidate_rows[name].append(
+                    (str(pd.Timestamp(row.name).date()), float(probability), int(row[target_col])))
+        start = end
+    if not selected_rows:
+        raise ValueError(f"{target_col} 沒有可用的樣本外預測")
+    pred = pd.DataFrame(selected_rows)
+    actual = (pred["actual"] == "UP").astype(int)
+    predicted = (pred["prediction"] == "UP").astype(int)
+    calibration = calibration_report(actual, pred["up_probability"])
+    balanced = float(balanced_accuracy_score(actual, predicted))
+    accuracy = float(accuracy_score(actual, predicted))
+    base_rate = float(actual.mean())
+    candidate_reports = []
+    for name in names:
+        rows = pd.DataFrame(candidate_rows[name], columns=["date", "probability", "actual"])
+        direction = (rows["probability"] >= .5).astype(int)
+        cal = calibration_report(rows["actual"], rows["probability"])
+        candidate_reports.append({
+            "name": name,
+            "accuracy": float(accuracy_score(rows["actual"], direction)),
+            "accuracy_wilson_95ci": wilson_interval(int((direction == rows["actual"]).sum()), len(rows)),
+            "balanced_accuracy": float(balanced_accuracy_score(rows["actual"], direction)),
+            "brier_score": float(brier_score_loss(rows["actual"], rows["probability"])),
+            "brier_skill_score": cal.get("brier_skill_score"),
+            "log_loss": cal.get("log_loss"),
+            "expected_calibration_error": cal.get("expected_calibration_error"),
+            "n_test": int(len(rows)),
+            "majority_baseline_accuracy": float(max(rows["actual"].mean(), 1 - rows["actual"].mean())),
+        })
+    report = {
+        "accuracy": accuracy,
+        "accuracy_wilson_95ci": wilson_interval(int(pred["correct"].sum()), len(pred)),
+        "balanced_accuracy": balanced,
+        "up_recall": float(recall_score(actual, predicted, zero_division=0)),
+        "brier_score": float(brier_score_loss(actual, pred["up_probability"])),
+        "calibration": calibration,
+        "evidence_grade": ("moderate" if (calibration.get("brier_skill_score") or 0) > 0 and balanced > 0.55
+                           else "weak" if (calibration.get("brier_skill_score") or 0) > 0 and balanced > 0.52
+                           else "insufficient_vs_baseline"),
+        "majority_baseline_accuracy": max(base_rate, 1 - base_rate),
+        "accuracy_lift_vs_baseline": accuracy - max(base_rate, 1 - base_rate),
+        "base_rate": base_rate,
+        "n_test": int(len(pred)),
+        "date_start": str(pred["date"].iloc[0]),
+        "date_end": str(pred["date"].iloc[-1]),
+        "model_name": "prequential selection",
+        "selection_method": "each fold selected using only earlier folds (prequential)",
+        "selection_counts": selection_counts,
+        "selected_model_for_live": _select_from_past(candidate_reports),
+        "candidate_models_exploratory": candidate_reports,
+    }
+    return report, pred

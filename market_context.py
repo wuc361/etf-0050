@@ -20,6 +20,49 @@ US_TICKERS = {
 }
 
 
+# Institutional-flow features may only enter the model once enough history
+# exists.  With ~60 backfilled sessions against 5 years of training rows, the
+# missing-value indicator is effectively a "recent period" flag and the
+# train/live feature distributions do not match.  Until the gate passes the
+# data are display-only, mirroring the TAIFEX night-session rule.
+MIN_INSTITUTIONAL_HISTORY = 250
+MIN_INSTITUTIONAL_COVERAGE = 0.80
+
+
+def _payload_date_matches(payload, date_text: str) -> bool:
+    """Reject a TWSE payload whose stated date is not the requested date."""
+    stated = str(payload.get("date") or "").replace("-", "").replace("/", "").strip()
+    if not stated:
+        return True  # some endpoints omit it; stat/rows are still checked
+    return stated == date_text.replace("-", "")
+
+
+def institutional_feature_status(records, trading_dates=None,
+                                 min_history=MIN_INSTITUTIONAL_HISTORY,
+                                 min_coverage=MIN_INSTITUTIONAL_COVERAGE):
+    valid = [r for r in (records or [])
+             if r.get("date") and r.get("total_net_100m") is not None]
+    valid_dates = sorted({str(r["date"]) for r in valid})
+    coverage = None
+    if trading_dates is not None and len(trading_dates):
+        import pandas as pd
+        window = [pd.Timestamp(d).date().isoformat()
+                  for d in list(trading_dates)[-min_history:]]
+        coverage = (sum(d in set(valid_dates) for d in window) / len(window)
+                    if window else 0.0)
+    enough = len(valid_dates) >= min_history and (
+        coverage is None or coverage >= min_coverage)
+    return {
+        "valid_sessions": len(valid_dates),
+        "min_history_sessions": min_history,
+        "coverage_last_window": coverage,
+        "min_coverage": min_coverage,
+        "in_model": bool(enough),
+        "reason": ("history and coverage thresholds met" if enough else
+                   "insufficient institutional history/coverage; display only, not in model"),
+    }
+
+
 def _request_json(url: str):
     req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 ETF0050Research/1.0"})
     with urllib.request.urlopen(req, timeout=10) as response:
@@ -33,6 +76,8 @@ def fetch_twse_institutional(date_text: str):
     })
     payload = _request_json(TWSE_URL + "?" + query)
     if str(payload.get("stat", "")).upper() not in {"OK", "OK "}:
+        return None
+    if not _payload_date_matches(payload, date_text):
         return None
     fields = payload.get("fields") or []
     rows = payload.get("data") or []
@@ -83,6 +128,8 @@ def fetch_twse_0050_flow(date_text: str):
     })
     payload = _request_json("https://www.twse.com.tw/rwd/zh/fund/T86?" + query)
     if str(payload.get("stat", "")).upper() not in {"OK", "OK "}:
+        return None
+    if not _payload_date_matches(payload, date_text):
         return None
     fields = payload.get("fields") or []
     rows = payload.get("data") or []
@@ -142,6 +189,9 @@ def update_institutional_history(trading_dates, path: Path, backfill_sessions: i
             except Exception as exc:
                 errors.append(f"{date_text}: T86 {type(exc).__name__}")
             if record:
+                record.setdefault(
+                    "fetched_at_utc",
+                    datetime.now(timezone.utc).isoformat(timespec="seconds"))
                 by_date[date_text] = record
             else:
                 errors.append(f"{date_text}: BFI82U無資料或非交易日")
@@ -153,12 +203,18 @@ def update_institutional_history(trading_dates, path: Path, backfill_sessions: i
     return result, errors
 
 
-def add_institutional_features(data, records):
+def add_institutional_features(data, records, min_history=MIN_INSTITUTIONAL_HISTORY):
+    """Add institutional features only past the coverage gate.
+
+    Below the gate no ``f_twse_*`` columns are created at all, so the features
+    cannot leak into training through imputation/missing indicators.  Callers
+    can surface ``institutional_feature_status`` for display purposes.
+    """
     import pandas as pd
-    if not records:
-        for name in ("foreign", "trust", "dealer", "total"):
-            data[f"f_twse_{name}_net_100m"] = float("nan")
-            data[f"f_twse_{name}_net_5d_100m"] = float("nan")
+    status = institutional_feature_status(
+        records, trading_dates=data.index, min_history=min_history)
+    data.attrs["institutional_feature_status"] = status
+    if not records or not status["in_model"]:
         return data
     frame = pd.DataFrame(records)
     frame["date"] = pd.to_datetime(frame["date"])
@@ -420,11 +476,34 @@ def sync_official_0050_latest(raw: dict, max_staleness_days: int = 7):
             "缺少中間交易日，停止發布以免錯誤補值。"
         )
 
-    bar = pd.DataFrame([{
+    # Keep the adjusted (total-return) series on the same basis as history.
+    # The official bar is unadjusted; scale it by Yahoo's adjustment factor.
+    # Prefer the same-date factor; if Yahoo has not published that session
+    # yet, carry the last known factor and flag it: on an ex-dividend day the
+    # true factor changes, so that one bar's adjusted return is approximate
+    # until Yahoo publishes Adj Close for the date.
+    adj_factor = None
+    adj_factor_source = "unavailable_raw_basis"
+    if "AdjClose" in frame and "Close" in frame:
+        factors = (frame["AdjClose"] / frame["Close"]).dropna()
+        same_day = factors[factors.index == pd.Timestamp(official_date)]
+        if len(same_day):
+            adj_factor = float(same_day.iloc[-1])
+            adj_factor_source = "yahoo_same_date_adj_factor"
+        elif len(factors):
+            adj_factor = float(factors.iloc[-1])
+            adj_factor_source = "last_known_adj_factor_approx_on_ex_dividend_day"
+    bar_values = {
         "Open": official["open"], "High": official["high"],
         "Low": official["low"], "Close": official["close"],
         "Volume": official["volume"]
-    }], index=[pd.Timestamp(official_date)])
+    }
+    if adj_factor is not None:
+        for col in ("Open", "High", "Low", "Close"):
+            bar_values[f"Adj{col}"] = official[col.lower()] * adj_factor
+        bar_values["AdjClose"] = official["close"] * adj_factor
+        bar_values["Adj Close"] = bar_values["AdjClose"]
+    bar = pd.DataFrame([bar_values], index=[pd.Timestamp(official_date)])
     # Official TWSE is the source of truth for the latest bar. Replace a same-date
     # Yahoo row or append the missing latest Taiwan session.
     frame = pd.concat([frame, bar])
@@ -441,5 +520,7 @@ def sync_official_0050_latest(raw: dict, max_staleness_days: int = 7):
         "yahoo_previous_latest_date": yahoo_date,
         "yahoo_latest_date_received": yahoo_received_latest_date,
         "yahoo_lag_calendar_days": gap,
+        "adjusted_price_factor": adj_factor,
+        "adjusted_price_basis": adj_factor_source,
         "status": "official_bar_merged"
     }

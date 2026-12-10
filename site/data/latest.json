@@ -1,69 +1,69 @@
 {
   "project": "0050 AI Forecast",
-  "generated_at_utc": "2026-12-09T21:09:46+00:00",
-  "data_as_of": "2026-12-09",
-  "latest_close": 90.45,
+  "generated_at_utc": "2026-12-10T09:58:51+00:00",
+  "data_as_of": "2026-12-10",
+  "latest_close": 91.1,
   "price_validation": {
-    "date": "2026-12-09",
-    "close": 90.45,
-    "open": 90.15,
-    "high": 91.35,
-    "low": 89.95,
-    "volume": 92301331,
+    "date": "2026-12-10",
+    "close": 91.1,
+    "open": 92.75,
+    "high": 92.75,
+    "low": 90.65,
+    "volume": 86152923,
     "source": "TWSE STOCK_DAY",
-    "yahoo_previous_latest_date": "2026-12-09",
-    "yahoo_latest_date_received": "2026-12-09",
+    "yahoo_previous_latest_date": "2026-12-10",
+    "yahoo_latest_date_received": "2026-12-10",
     "yahoo_lag_calendar_days": 0,
     "status": "official_bar_merged"
   },
   "forecasts": {
     "1d": {
       "direction": "UP",
-      "up_probability": 0.630961,
-      "down_probability": 0.369039,
+      "up_probability": 0.543316,
+      "down_probability": 0.456684,
       "backtest": {
-        "accuracy": 0.6812627291242362,
-        "balanced_accuracy": 0.6789386690587726,
-        "up_recall": 0.7460629921259843,
-        "brier_score": 0.19682850123750956,
-        "majority_baseline_accuracy": 0.5173116089613035,
-        "accuracy_lift_vs_baseline": 0.16395112016293278,
-        "base_rate": 0.5173116089613035,
-        "n_test": 982
+        "accuracy": 0.6890927624872579,
+        "balanced_accuracy": 0.6872763063707945,
+        "up_recall": 0.7381889763779528,
+        "brier_score": 0.19469610255280756,
+        "majority_baseline_accuracy": 0.5178389398572885,
+        "accuracy_lift_vs_baseline": 0.17125382262996947,
+        "base_rate": 0.5178389398572885,
+        "n_test": 981
       },
-      "model_name": "Extra Trees",
+      "model_name": "Random Forest",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 1 個台灣交易日收盤方向（不是開盤跳空預測）"
     },
     "2d": {
       "direction": "UP",
-      "up_probability": 0.817624,
-      "down_probability": 0.182376,
+      "up_probability": 0.757938,
+      "down_probability": 0.242062,
       "backtest": {
-        "accuracy": 0.5693877551020409,
-        "balanced_accuracy": 0.5571438226547716,
-        "up_recall": 0.6605839416058394,
-        "brier_score": 0.24541904048518587,
-        "majority_baseline_accuracy": 0.5591836734693878,
-        "accuracy_lift_vs_baseline": 0.010204081632653073,
-        "base_rate": 0.5591836734693878,
-        "n_test": 980
+        "accuracy": 0.5689479060265578,
+        "balanced_accuracy": 0.5617001828153565,
+        "up_recall": 0.623400365630713,
+        "brier_score": 0.2463093548648343,
+        "majority_baseline_accuracy": 0.5587334014300307,
+        "accuracy_lift_vs_baseline": 0.010214504596527063,
+        "base_rate": 0.5587334014300307,
+        "n_test": 979
       },
       "model_name": "Logistic Regression",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 2 個台灣交易日收盤方向（不是開盤跳空預測）"
     },
     "3d": {
       "direction": "UP",
-      "up_probability": 0.639587,
-      "down_probability": 0.360413,
+      "up_probability": 0.615717,
+      "down_probability": 0.384283,
       "backtest": {
-        "accuracy": 0.5408997955010225,
-        "balanced_accuracy": 0.5162026462187421,
-        "up_recall": 0.6887298747763864,
-        "brier_score": 0.25288877749444083,
-        "majority_baseline_accuracy": 0.5715746421267893,
-        "accuracy_lift_vs_baseline": -0.030674846625766805,
-        "base_rate": 0.5715746421267893,
-        "n_test": 978
+        "accuracy": 0.5404298874104401,
+        "balanced_accuracy": 0.5191935911583305,
+        "up_recall": 0.6684587813620072,
+        "brier_score": 0.2560517397561917,
+        "majority_baseline_accuracy": 0.5711361310133061,
+        "accuracy_lift_vs_baseline": -0.030706243602866,
+        "base_rate": 0.5711361310133061,
+        "n_test": 977
       },
       "model_name": "Logistic Regression",
       "target_definition": "相對最近一個台灣交易日收盤價，未來第 3 個台灣交易日收盤方向（不是開盤跳空預測）"
@@ -71,19 +71,19 @@
   },
   "opening_gap_forecast": {
     "direction": "UP",
-    "up_probability": 0.878049,
-    "down_probability": 0.121951,
+    "up_probability": 0.787016,
+    "down_probability": 0.212984,
     "backtest": {
-      "accuracy": 0.7637474541751528,
-      "balanced_accuracy": 0.7627175034101873,
-      "up_recall": 0.7829457364341085,
-      "brier_score": 0.15234968974143412,
-      "majority_baseline_accuracy": 0.5254582484725051,
-      "accuracy_lift_vs_baseline": 0.23828920570264767,
-      "base_rate": 0.5254582484725051,
-      "n_test": 982
+      "accuracy": 0.7767584097859327,
+      "balanced_accuracy": 0.7751437859464867,
+      "up_recall": 0.8062015503875969,
+      "brier_score": 0.14812470911168096,
+      "majority_baseline_accuracy": 0.5259938837920489,
+      "accuracy_lift_vs_baseline": 0.25076452599388377,
+      "base_rate": 0.5259938837920489,
+      "n_test": 981
     },
-    "model_name": "Extra Trees",
+    "model_name": "Random Forest",
     "target_definition": "下一台灣交易日開盤價相對最近一個台灣交易日收盤價的漲跌方向"
   },
   "market_risk": {
@@ -92,17 +92,17 @@
     "trigger_count": 0,
     "observations": {
       "^SOX": {
-        "return": 0.03294494499046374,
+        "return": 0.032944398436768996,
         "threshold": -0.03,
         "triggered": false
       },
       "^IXIC": {
-        "return": 0.0015513721725908258,
+        "return": 0.0015512908808190673,
         "threshold": -0.02,
         "triggered": false
       },
       "TSM": {
-        "return": 0.010543766746072825,
+        "return": 0.011224907780228666,
         "threshold": -0.03,
         "triggered": false
       }
@@ -111,32 +111,32 @@
   },
   "taifex_night": {
     "status": "available",
-    "label": "夜盤資料尚未更新：目前最新官方資料為 2026-12-08；尚無晚於最近台股收盤日（2026-12-09）的夜盤，暫不提供隔日開盤訊號",
+    "label": "夜盤資料尚未更新：目前最新官方資料為 2026-12-09；尚無晚於最近台股收盤日（2026-12-10）的夜盤，暫不提供隔日開盤訊號",
     "latest": {
-      "date": "2026-12-08",
+      "date": "2026-12-09",
       "contract": "TX",
       "contract_month": "202612",
       "session": "after_hours",
-      "open": 39041.0,
-      "high": 39391.0,
-      "low": 38326.0,
-      "last": 38534.0,
-      "change_points": -377.0,
-      "change_pct": -0.97,
-      "volume": 41678.0,
+      "open": 39100.0,
+      "high": 39159.0,
+      "low": 38531.0,
+      "last": 38942.0,
+      "change_points": -101.0,
+      "change_pct": -0.26,
+      "volume": 30229.0,
       "settlement": null,
       "open_interest": null,
       "source": "TAIFEX DailyMarketReportFut"
     },
     "prediction_session": null,
-    "history_sessions": 27,
+    "history_sessions": 28,
     "model_features_enabled": false,
-    "model_feature_status": "夜盤歷史累積 27/120 個交易日；樣本不足，暫不加入模型機率",
+    "model_feature_status": "夜盤歷史累積 28/120 個交易日；樣本不足，暫不加入模型機率",
     "fetch": {
       "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
-      "fetched_rows": 2268,
-      "stored_rows": 500,
-      "updated_at_taipei": "2026-12-10T05:09:57+08:00",
+      "fetched_rows": 2267,
+      "stored_rows": 515,
+      "updated_at_taipei": "2026-12-10T17:59:01+08:00",
       "errors": []
     },
     "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
@@ -148,13 +148,13 @@
     "total_features": 93,
     "signal_consensus": 1.0,
     "model_probabilities": {
-      "Logistic Regression": 0.8463498563470429,
-      "Random Forest": 0.6327080150871156,
-      "Extra Trees": 0.6309608810734305
+      "Logistic Regression": 0.6623930648506628,
+      "Random Forest": 0.543316221375428,
+      "Extra Trees": 0.6305717190928424
     },
-    "historical_balanced_accuracy": 0.6758447124489186,
-    "historical_brier_score": 0.19707202322275838,
-    "historical_test_count": 982,
+    "historical_balanced_accuracy": 0.682975146077142,
+    "historical_brier_score": 0.19495561304073017,
+    "historical_test_count": 981,
     "label": "可信度需搭配資料品質、模型一致性及樣本外回測解讀；非獲利保證"
   },
   "model_comparison": {
@@ -162,32 +162,32 @@
     "target": "target_1d",
     "method": "identical expanding-window out-of-sample folds; sigmoid calibration",
     "selection_rule": "highest balanced accuracy among candidates passing baseline and Brier guardrails",
-    "selected_model": "Extra Trees",
-    "production_model": "Extra Trees",
+    "selected_model": "Random Forest",
+    "production_model": "Random Forest",
     "models": [
       {
         "name": "Logistic Regression",
-        "accuracy": 0.6171079429735234,
-        "balanced_accuracy": 0.6157305890561148,
-        "brier_score": 0.2253545856401277,
-        "n_test": 982,
-        "majority_baseline_accuracy": 0.5173116089613035
+        "accuracy": 0.6106014271151886,
+        "balanced_accuracy": 0.6088670073746068,
+        "brier_score": 0.22519292825428402,
+        "n_test": 981,
+        "majority_baseline_accuracy": 0.5178389398572885
       },
       {
         "name": "Random Forest",
-        "accuracy": 0.6771894093686355,
-        "balanced_accuracy": 0.6747898601282435,
-        "brier_score": 0.1960284534113007,
-        "n_test": 982,
-        "majority_baseline_accuracy": 0.5173116089613035
+        "accuracy": 0.6850152905198776,
+        "balanced_accuracy": 0.682975146077142,
+        "brier_score": 0.19495561304073017,
+        "n_test": 981,
+        "majority_baseline_accuracy": 0.5178389398572885
       },
       {
         "name": "Extra Trees",
-        "accuracy": 0.6782077393075356,
-        "balanced_accuracy": 0.6758447124489186,
-        "brier_score": 0.19707202322275838,
-        "n_test": 982,
-        "majority_baseline_accuracy": 0.5173116089613035
+        "accuracy": 0.6748216106014271,
+        "balanced_accuracy": 0.6726228130046112,
+        "brier_score": 0.1969545408726103,
+        "n_test": 981,
+        "majority_baseline_accuracy": 0.5178389398572885
       }
     ]
   },
@@ -206,7 +206,7 @@
       "macd": -0.25142767965975565,
       "macd_signal": -0.2545200960631036,
       "macd_hist": 0.003092416403347953,
-      "bb_upper": 32.54912738717353,
+      "bb_upper": 32.54912738717352,
       "bb_mid": 31.541874980926515,
       "bb_lower": 30.534622574679506
     },
@@ -224,7 +224,7 @@
       "macd": -0.23088740325761137,
       "macd_signal": -0.24979355750200516,
       "macd_hist": 0.01890615424439379,
-      "bb_upper": 32.42053453783897,
+      "bb_upper": 32.42053453783896,
       "bb_mid": 31.489999961853027,
       "bb_lower": 30.55946538586709
     },
@@ -262,7 +262,7 @@
       "macd_hist": 0.06408549901292376,
       "bb_upper": 32.18443984370345,
       "bb_mid": 31.419999980926512,
-      "bb_lower": 30.655560118149573
+      "bb_lower": 30.655560118149577
     },
     {
       "date": "2023-08-31",
@@ -278,9 +278,9 @@
       "macd": -0.14507523785922416,
       "macd_signal": -0.20777833551132685,
       "macd_hist": 0.06270309765210269,
-      "bb_upper": 32.11380055801909,
+      "bb_upper": 32.113800558019086,
       "bb_mid": 31.393124961853026,
-      "bb_lower": 30.672449365686962
+      "bb_lower": 30.672449365686965
     },
     {
       "date": "2023-09-01",
@@ -332,9 +332,9 @@
       "macd": -0.07674620354190509,
       "macd_signal": -0.15360623475929785,
       "macd_hist": 0.07686003121739277,
-      "bb_upper": 31.950649471524258,
+      "bb_upper": 31.950649471524255,
       "bb_mid": 31.347499942779542,
-      "bb_lower": 30.744350414034827
+      "bb_lower": 30.74435041403483
     },
     {
       "date": "2023-09-06",
@@ -350,9 +350,9 @@
       "macd": -0.06926920050096896,
       "macd_signal": -0.1367388279076321,
       "macd_hist": 0.06746962740666312,
-      "bb_upper": 31.90226449565061,
+      "bb_upper": 31.902264495650606,
       "bb_mid": 31.332499980926514,
-      "bb_lower": 30.762735466202418
+      "bb_lower": 30.76273546620242
     },
     {
       "date": "2023-09-07",
@@ -368,9 +368,9 @@
       "macd": -0.08555626045222553,
       "macd_signal": -0.1265023144165508,
       "macd_hist": 0.04094605396432527,
-      "bb_upper": 31.8708148946071,
+      "bb_upper": 31.870814894607097,
       "bb_mid": 31.31312494277954,
-      "bb_lower": 30.755434990951983
+      "bb_lower": 30.755434990951986
     },
     {
       "date": "2023-09-08",
@@ -404,9 +404,9 @@
       "macd": -0.1348748269245199,
       "macd_signal": -0.1252661021420091,
       "macd_hist": -0.009608724782510819,
-      "bb_upper": 31.848612152565153,
+      "bb_upper": 31.84861215256515,
       "bb_mid": 31.279374980926512,
-      "bb_lower": 30.710137809287872
+      "bb_lower": 30.710137809287875
     },
     {
       "date": "2023-09-12",
@@ -440,9 +440,9 @@
       "macd": -0.12032856877561926,
       "macd_signal": -0.12491148210218322,
       "macd_hist": 0.004582913326563964,
-      "bb_upper": 31.850766437649437,
+      "bb_upper": 31.850766437649433,
       "bb_mid": 31.298124980926513,
-      "bb_lower": 30.74548352420359
+      "bb_lower": 30.745483524203593
     },
     {
       "date": "2023-09-14",
@@ -458,9 +458,9 @@
       "macd": -0.0770895093679087,
       "macd_signal": -0.11534708755532833,
       "macd_hist": 0.03825757818741962,
-      "bb_upper": 31.908707521010157,
+      "bb_upper": 31.908707521010154,
       "bb_mid": 31.32749996185303,
-      "bb_lower": 30.7462924026959
+      "bb_lower": 30.746292402695904
     },
     {
       "date": "2023-09-15",
@@ -476,9 +476,9 @@
       "macd": -0.034357002086586874,
       "macd_signal": -0.09914907046158004,
       "macd_hist": 0.06479206837499317,
-      "bb_upper": 31.968287160127574,
+      "bb_upper": 31.96828716012757,
       "bb_mid": 31.371249961853028,
-      "bb_lower": 30.774212763578483
+      "bb_lower": 30.774212763578486
     },
     {
       "date": "2023-09-18",
@@ -494,9 +494,9 @@
       "macd": -0.027408631169599573,
       "macd_signal": -0.08480098260318396,
       "macd_hist": 0.057392351433584385,
-      "bb_upper": 31.931023087376065,
+      "bb_upper": 31.93102308737606,
       "bb_mid": 31.408749961853026,
-      "bb_lower": 30.886476836329987
+      "bb_lower": 30.88647683632999
     },
     {
       "date": "2023-09-19",
@@ -512,9 +512,9 @@
       "macd": -0.03262112357830205,
       "macd_signal": -0.07436501079820758,
       "macd_hist": 0.04174388721990553,
-      "bb_upper": 31.913354456935437,
+      "bb_upper": 31.913354456935433,
       "bb_mid": 31.426874923706055,
-      "bb_lower": 30.940395390476674
+      "bb_lower": 30.940395390476677
     },
     {
       "date": "2023-09-20",
@@ -530,9 +530,9 @@
       "macd": -0.05029328755487583,
       "macd_signal": -0.06955066614954124,
       "macd_hist": 0.019257378594665406,
-      "bb_upper": 31.91454608178198,
+      "bb_upper": 31.914546081781978,
       "bb_mid": 31.425624942779542,
-      "bb_lower": 30.936703803777103
+      "bb_lower": 30.936703803777107
     },
     {
       "date": "2023-09-21",
@@ -548,9 +548,9 @@
       "macd": -0.10345189708005265,
       "macd_signal": -0.07633091233564353,
       "macd_hist": -0.02712098474440912,
-      "bb_upper": 31.937928959532204,
+      "bb_upper": 31.9379289595322,
       "bb_mid": 31.37249994277954,
-      "bb_lower": 30.807070926026878
+      "bb_lower": 30.80707092602688
     },
     {
       "date": "2023-09-22",
@@ -604,7 +604,7 @@
       "macd_hist": -0.0746079862981231,
       "bb_upper": 32.033219317618986,
       "bb_mid": 31.276874923706053,
-      "bb_lower": 30.520530529793117
+      "bb_lower": 30.52053052979312
     },
     {
       "date": "2023-09-27",
@@ -640,7 +640,7 @@
       "macd_hist": -0.07113521827684766,
       "bb_upper": 32.01719645989292,
       "bb_mid": 31.183125019073486,
-      "bb_lower": 30.349053578254047
+      "bb_lower": 30.34905357825405
     },
     {
       "date": "2023-10-02",
@@ -656,9 +656,9 @@
       "macd": -0.20370379908655778,
       "macd_signal": -0.1693360358464933,
       "macd_hist": -0.03436776324006449,
-      "bb_upper": 31.986522021891773,
+      "bb_upper": 31.98652202189177,
       "bb_mid": 31.1625,
-      "bb_lower": 30.33847797810823
+      "bb_lower": 30.338477978108234
     },
     {
       "date": "2023-10-03",
@@ -674,9 +674,9 @@
       "macd": -0.19426482014436885,
       "macd_signal": -0.17432179270606843,
       "macd_hist": -0.019943027438300426,
-      "bb_upper": 31.916505907657584,
+      "bb_upper": 31.91650590765758,
       "bb_mid": 31.121875,
-      "bb_lower": 30.327244092342415
+      "bb_lower": 30.32724409234242
     },
     {
       "date": "2023-10-04",
@@ -692,9 +692,9 @@
       "macd": -0.21656456609641594,
       "macd_signal": -0.18277034738413794,
       "macd_hist": -0.033794218712278,
-      "bb_upper": 31.874466583943803,
+      "bb_upper": 31.8744665839438,
       "bb_mid": 31.06500005722046,
-      "bb_lower": 30.255533530497114
+      "bb_lower": 30.255533530497118
     },
     {
       "date": "2023-10-05",
@@ -710,9 +710,9 @@
       "macd": -0.19666761986401227,
       "macd_signal": -0.18554980188011283,
       "macd_hist": -0.011117817983899436,
-      "bb_upper": 31.820903395812593,
+      "bb_upper": 31.82090339581259,
       "bb_mid": 31.035625076293947,
-      "bb_lower": 30.2503467567753
+      "bb_lower": 30.250346756775304
     },
     {
       "date": "2023-10-06",
@@ -728,9 +728,9 @@
       "macd": -0.16986331977551927,
       "macd_signal": -0.18241250545919413,
       "macd_hist": 0.012549185683674857,
-      "bb_upper": 31.807101860857312,
+      "bb_upper": 31.80710186085731,
       "bb_mid": 31.026250076293945,
-      "bb_lower": 30.245398291730577
+      "bb_lower": 30.24539829173058
     },
     {
       "date": "2023-10-11",
@@ -764,9 +764,9 @@
       "macd": -0.03036000638886449,
       "macd_signal": -0.1394639267119951,
       "macd_hist": 0.1091039203231306,
-      "bb_upper": 31.979428829461543,
+      "bb_upper": 31.97942882946154,
       "bb_mid": 31.09437503814697,
-      "bb_lower": 30.2093212468324
+      "bb_lower": 30.209321246832403
     },
     {
       "date": "2023-10-13",
@@ -800,7 +800,7 @@
       "macd": 0.046578752426849945,
       "macd_signal": -0.07662280402957837,
       "macd_hist": 0.12320155645642832,
-      "bb_upper": 32.07779806674296,
+      "bb_upper": 32.07779806674295,
       "bb_mid": 31.13125,
       "bb_lower": 30.18470193325705
     },
@@ -820,7 +820,7 @@
       "macd_hist": 0.11911836074202066,
       "bb_upper": 32.06028823796326,
       "bb_mid": 31.126250076293946,
-      "bb_lower": 30.192211914624625
+      "bb_lower": 30.19221191462463
     },
     {
       "date": "2023-10-18",
@@ -872,9 +872,9 @@
       "macd": 0.04598177691524441,
       "macd_signal": -0.00036076647337226174,
       "macd_hist": 0.046342543388616673,
-      "bb_upper": 31.933054298529804,
+      "bb_upper": 31.9330542985298,
       "bb_mid": 31.079375171661376,
-      "bb_lower": 30.225696044792947
+      "bb_lower": 30.22569604479295
     },
     {
       "date": "2023-10-23",
@@ -998,9 +998,9 @@
       "macd": -0.18187646954231695,
       "macd_signal": -0.08245737825853455,
       "macd_hist": -0.0994190912837824,
-      "bb_upper": 31.974594891464044,
+      "bb_upper": 31.97459489146404,
       "bb_mid": 31.06187505722046,
-      "bb_lower": 30.149155222976873
+      "bb_lower": 30.149155222976876
     },
     {
       "date": "2023-11-01",
@@ -1016,9 +1016,9 @@
       "macd": -0.19899487171691632,
       "macd_signal": -0.10576487695021092,
       "macd_hist": -0.0932299947667054,
-      "bb_upper": 31.98509770596187,
+      "bb_upper": 31.985097705961866,
       "bb_mid": 31.03062505722046,
-      "bb_lower": 30.076152408479047
+      "bb_lower": 30.07615240847905
     },
     {
       "date": "2023-11-02",
@@ -1034,9 +1034,9 @@
       "macd": -0.15529567260337274,
       "macd_signal": -0.11567103608084328,
       "macd_hist": -0.039624636522529455,
-      "bb_upper": 31.995562169173194,
+      "bb_upper": 31.99556216917319,
       "bb_mid": 31.043125057220458,
-      "bb_lower": 30.09068794526772
+      "bb_lower": 30.090687945267725
     },
     {
       "date": "2023-11-03",
@@ -1054,7 +1054,7 @@
       "macd_hist": 0.012262549663648231,
       "bb_upper": 32.010737969743445,
       "bb_mid": 31.0875,
-      "bb_lower": 30.164262030256552
+      "bb_lower": 30.164262030256555
     },
     {
       "date": "2023-11-06",
@@ -1072,7 +1072,7 @@
       "macd_hist": 0.06271816648006634,
       "bb_upper": 32.07457728788265,
       "bb_mid": 31.123750019073487,
-      "bb_lower": 30.172922750264327
+      "bb_lower": 30.17292275026433
     },
     {
       "date": "2023-11-07",
@@ -1108,7 +1108,7 @@
       "macd_hist": 0.11602187518623502,
       "bb_upper": 32.167264228261374,
       "bb_mid": 31.165625,
-      "bb_lower": 30.163985771738623
+      "bb_lower": 30.163985771738627
     },
     {
       "date": "2023-11-09",
@@ -1124,7 +1124,7 @@
       "macd": 0.11329484084842889,
       "macd_signal": -0.013449169481088714,
       "macd_hist": 0.1267440103295176,
-      "bb_upper": 32.16492085214296,
+      "bb_upper": 32.164920852142956,
       "bb_mid": 31.164999961853027,
       "bb_lower": 30.165079071563095
     },
@@ -1180,7 +1180,7 @@
       "macd_hist": 0.14830316626906456,
       "bb_upper": 32.388271829510884,
       "bb_mid": 31.223749923706055,
-      "bb_lower": 30.059228017901223
+      "bb_lower": 30.059228017901226
     },
     {
       "date": "2023-11-15",
@@ -1198,7 +1198,7 @@
       "macd_hist": 0.17040133683574793,
       "bb_upper": 32.62039585751173,
       "bb_mid": 31.295624923706054,
-      "bb_lower": 29.970853989900377
+      "bb_lower": 29.97085398990038
     },
     {
       "date": "2023-11-16",
@@ -1214,7 +1214,7 @@
       "macd": 0.34932974728401334,
       "macd_signal": 0.1744039719100242,
       "macd_hist": 0.17492577537398912,
-      "bb_upper": 32.82283077952399,
+      "bb_upper": 32.82283077952398,
       "bb_mid": 31.367500019073486,
       "bb_lower": 29.912169258622985
     },
@@ -1234,7 +1234,7 @@
       "macd_hist": 0.17338336888320222,
       "bb_upper": 33.018535051999336,
       "bb_mid": 31.4375,
-      "bb_lower": 29.856464948000664
+      "bb_lower": 29.856464948000667
     },
     {
       "date": "2023-11-20",
@@ -1252,7 +1252,7 @@
       "macd_hist": 0.16054462269947978,
       "bb_upper": 33.192021980932104,
       "bb_mid": 31.526249980926515,
-      "bb_lower": 29.860477980920923
+      "bb_lower": 29.860477980920926
     },
     {
       "date": "2023-11-21",
@@ -1268,7 +1268,7 @@
       "macd": 0.4669579656238483,
       "macd_signal": 0.2997003689693255,
       "macd_hist": 0.16725759665452278,
-      "bb_upper": 33.42583993287253,
+      "bb_upper": 33.42583993287252,
       "bb_mid": 31.63375005722046,
       "bb_lower": 29.841660181568397
     },
@@ -1288,7 +1288,7 @@
       "macd_hist": 0.14081967756850156,
       "bb_upper": 33.57008731119314,
       "bb_mid": 31.723125171661376,
-      "bb_lower": 29.876163032129607
+      "bb_lower": 29.87616303212961
     },
     {
       "date": "2023-11-23",
@@ -1358,7 +1358,7 @@
       "macd": 0.43238347177299374,
       "macd_signal": 0.40306339514437506,
       "macd_hist": 0.029320076628618685,
-      "bb_upper": 33.61546553267343,
+      "bb_upper": 33.615465532673426,
       "bb_mid": 32.18437519073486,
       "bb_lower": 30.753284848796294
     },
@@ -1378,7 +1378,7 @@
       "macd_hist": 0.012347558499360145,
       "bb_upper": 33.49520332744686,
       "bb_mid": 32.30187511444092,
-      "bb_lower": 31.108546901434977
+      "bb_lower": 31.10854690143498
     },
     {
       "date": "2023-11-30",
@@ -1394,7 +1394,7 @@
       "macd": 0.40683843083959204,
       "macd_signal": 0.40628791398329056,
       "macd_hist": 0.0005505168563014751,
-      "bb_upper": 33.46544957023412,
+      "bb_upper": 33.465449570234114,
       "bb_mid": 32.38750019073486,
       "bb_lower": 31.309550811235606
     },
@@ -1414,7 +1414,7 @@
       "macd_hist": -0.0033971101699584727,
       "bb_upper": 33.45726620436376,
       "bb_mid": 32.46687526702881,
-      "bb_lower": 31.476484329693857
+      "bb_lower": 31.47648432969386
     },
     {
       "date": "2023-12-04",
@@ -1450,7 +1450,7 @@
       "macd_hist": -0.044025766292965285,
       "bb_upper": 33.39184456957762,
       "bb_mid": 32.57437534332276,
-      "bb_lower": 31.756906117067892
+      "bb_lower": 31.756906117067896
     },
     {
       "date": "2023-12-06",
@@ -1468,7 +1468,7 @@
       "macd_hist": -0.054804104148227006,
       "bb_upper": 33.35204737897972,
       "bb_mid": 32.6193754196167,
-      "bb_lower": 31.886703460253685
+      "bb_lower": 31.88670346025369
     },
     {
       "date": "2023-12-07",
@@ -1538,9 +1538,9 @@
       "macd": 0.25525362406765595,
       "macd_signal": 0.3103647232631629,
       "macd_hist": -0.05511109919550694,
-      "bb_upper": 33.051139876021,
+      "bb_upper": 33.05113987602099,
       "bb_mid": 32.77000045776367,
-      "bb_lower": 32.48886103950635
+      "bb_lower": 32.488861039506354
     },
     {
       "date": "2023-12-13",
@@ -1556,9 +1556,9 @@
       "macd": 0.2495559302980226,
       "macd_signal": 0.29820296467013485,
       "macd_hist": -0.04864703437211226,
-      "bb_upper": 33.061053928754035,
+      "bb_upper": 33.06105392875403,
       "bb_mid": 32.782500457763675,
-      "bb_lower": 32.503946986773315
+      "bb_lower": 32.50394698677332
     },
     {
       "date": "2023-12-14",
@@ -1574,9 +1574,9 @@
       "macd": 0.2741566323072675,
       "macd_signal": 0.2933936981975614,
       "macd_hist": -0.019237065890293892,
-      "bb_upper": 33.165526519739984,
+      "bb_upper": 33.16552651973998,
       "bb_mid": 32.81437530517578,
-      "bb_lower": 32.463224090611575
+      "bb_lower": 32.46322409061158
     },
     {
       "date": "2023-12-15",
@@ -1592,9 +1592,9 @@
       "macd": 0.30127511631187787,
       "macd_signal": 0.2949699818204247,
       "macd_hist": 0.006305134491453146,
-      "bb_upper": 33.290997540726764,
+      "bb_upper": 33.29099754072676,
       "bb_mid": 32.848125267028806,
-      "bb_lower": 32.40525299333085
+      "bb_lower": 32.405252993330855
     },
     {
       "date": "2023-12-18",
@@ -1610,9 +1610,9 @@
       "macd": 0.3230770002825807,
       "macd_signal": 0.3005913855128559,
       "macd_hist": 0.02248561476972477,
-      "bb_upper": 33.40515849110994,
+      "bb_upper": 33.40515849110993,
       "bb_mid": 32.885000228881836,
-      "bb_lower": 32.364841966653735
+      "bb_lower": 32.36484196665374
     },
     {
       "date": "2023-12-19",
@@ -1700,9 +1700,9 @@
       "macd": 0.2932823224772605,
       "macd_signal": 0.305120077588278,
       "macd_hist": -0.011837755111017534,
-      "bb_upper": 33.618169688676865,
+      "bb_upper": 33.61816968867686,
       "bb_mid": 33.003125,
-      "bb_lower": 32.38808031132313
+      "bb_lower": 32.38808031132314
     },
     {
       "date": "2023-12-26",
@@ -1790,9 +1790,9 @@
       "macd": 0.356695125021119,
       "macd_signal": 0.33490834557556826,
       "macd_hist": 0.02178677944555074,
-      "bb_upper": 34.13966435962921,
+      "bb_upper": 34.1396643596292,
       "bb_mid": 33.24374980926514,
-      "bb_lower": 32.34783525890107
+      "bb_lower": 32.34783525890108
     },
     {
       "date": "2024-01-03",
@@ -1952,9 +1952,9 @@
       "macd": 0.0752695336031266,
       "macd_signal": 0.1547339974401432,
       "macd_hist": -0.07946446383701661,
-      "bb_upper": 33.95074303557588,
+      "bb_upper": 33.950743035575876,
       "bb_mid": 33.369999694824216,
-      "bb_lower": 32.78925635407255
+      "bb_lower": 32.789256354072556
     },
     {
       "date": "2024-01-16",
@@ -2042,9 +2042,9 @@
       "macd": -0.04303430126110186,
       "macd_signal": 0.006871391558369359,
       "macd_hist": -0.049905692819471215,
-      "bb_upper": 34.261865125233165,
+      "bb_upper": 34.26186512523316,
       "bb_mid": 33.213749694824216,
-      "bb_lower": 32.16563426441527
+      "bb_lower": 32.165634264415274
     },
     {
       "date": "2024-01-23",
@@ -2060,9 +2060,9 @@
       "macd": 0.0019577371023657975,
       "macd_signal": 0.005888660667168647,
       "macd_hist": -0.00393092356480285,
-      "bb_upper": 34.274978963392186,
+      "bb_upper": 34.27497896339218,
       "bb_mid": 33.22062473297119,
-      "bb_lower": 32.16627050255019
+      "bb_lower": 32.1662705025502
     },
     {
       "date": "2024-01-24",
@@ -2240,7 +2240,7 @@
       "macd": 0.35089053744956544,
       "macd_signal": 0.2017208366085016,
       "macd_hist": 0.14916970084106385,
-      "bb_upper": 35.02734792104751,
+      "bb_upper": 35.0273479210475,
       "bb_mid": 33.48312492370606,
       "bb_lower": 31.93890192636461
     },
@@ -2278,7 +2278,7 @@
       "macd_hist": 0.19369344582683418,
       "bb_upper": 35.57719330834942,
       "bb_mid": 33.69874992370605,
-      "bb_lower": 31.82030653906268
+      "bb_lower": 31.820306539062685
     },
     {
       "date": "2024-02-20",
@@ -2332,7 +2332,7 @@
       "macd_hist": 0.17478405718479278,
       "bb_upper": 36.23388978222291,
       "bb_mid": 34.05750007629395,
-      "bb_lower": 31.881110370364983
+      "bb_lower": 31.881110370364986
     },
     {
       "date": "2024-02-23",
@@ -2348,9 +2348,9 @@
       "macd": 0.6538316249414464,
       "macd_signal": 0.4768147765447608,
       "macd_hist": 0.17701684839668563,
-      "bb_upper": 36.33287709724051,
+      "bb_upper": 36.332877097240505,
       "bb_mid": 34.26125011444092,
-      "bb_lower": 32.189623131641326
+      "bb_lower": 32.18962313164133
     },
     {
       "date": "2024-02-26",
@@ -3086,9 +3086,9 @@
       "macd": 0.05250906237457542,
       "macd_signal": 0.3602738354471904,
       "macd_hist": -0.30776477307261496,
-      "bb_upper": 41.310949803128814,
+      "bb_upper": 41.31094980312881,
       "bb_mid": 39.41687450408936,
-      "bb_lower": 37.5227992050499
+      "bb_lower": 37.52279920504991
     },
     {
       "date": "2024-04-26",
@@ -3302,9 +3302,9 @@
       "macd": 0.4821817236366144,
       "macd_signal": 0.3287998570818701,
       "macd_hist": 0.15338186655474428,
-      "bb_upper": 41.31300475082953,
+      "bb_upper": 41.31300475082952,
       "bb_mid": 39.388749504089354,
-      "bb_lower": 37.46449425734918
+      "bb_lower": 37.46449425734919
     },
     {
       "date": "2024-05-15",
@@ -3410,9 +3410,9 @@
       "macd": 0.8127770060079555,
       "macd_signal": 0.6273370616767795,
       "macd_hist": 0.18543994433117605,
-      "bb_upper": 42.794231176221025,
+      "bb_upper": 42.79423117622102,
       "bb_mid": 40.39249973297119,
-      "bb_lower": 37.99076828972135
+      "bb_lower": 37.99076828972136
     },
     {
       "date": "2024-05-23",
@@ -3554,9 +3554,9 @@
       "macd": 0.7295725338015444,
       "macd_signal": 0.814448752509847,
       "macd_hist": -0.08487621870830264,
-      "bb_upper": 43.77216781473115,
+      "bb_upper": 43.77216781473114,
       "bb_mid": 41.73187484741211,
-      "bb_lower": 39.69158188009307
+      "bb_lower": 39.691581880093075
     },
     {
       "date": "2024-06-04",
@@ -3572,9 +3572,9 @@
       "macd": 0.6425977803479626,
       "macd_signal": 0.7800785580774702,
       "macd_hist": -0.13748077772950762,
-      "bb_upper": 43.69229575032152,
+      "bb_upper": 43.69229575032151,
       "bb_mid": 41.81624984741211,
-      "bb_lower": 39.9402039445027
+      "bb_lower": 39.940203944502706
     },
     {
       "date": "2024-06-05",
@@ -3590,9 +3590,9 @@
       "macd": 0.5990407649404474,
       "macd_signal": 0.7438709994500656,
       "macd_hist": -0.14483023450961818,
-      "bb_upper": 43.62526225668175,
+      "bb_upper": 43.625262256681744,
       "bb_mid": 41.91312484741211,
-      "bb_lower": 40.20098743814246
+      "bb_lower": 40.20098743814247
     },
     {
       "date": "2024-06-06",
@@ -3608,9 +3608,9 @@
       "macd": 0.672760587456601,
       "macd_signal": 0.7296489170513728,
       "macd_hist": -0.05688832959477186,
-      "bb_upper": 43.7272000537054,
+      "bb_upper": 43.727200053705396,
       "bb_mid": 42.084374809265135,
-      "bb_lower": 40.44154956482487
+      "bb_lower": 40.441549564824875
     },
     {
       "date": "2024-06-07",
@@ -3842,9 +3842,9 @@
       "macd": 1.353015759224391,
       "macd_signal": 1.2653936015614007,
       "macd_hist": 0.08762215766299031,
-      "bb_upper": 48.23882133513488,
+      "bb_upper": 48.23882133513487,
       "bb_mid": 44.34812507629395,
-      "bb_lower": 40.457428817453014
+      "bb_lower": 40.45742881745302
     },
     {
       "date": "2024-06-27",
@@ -3968,9 +3968,9 @@
       "macd": 1.2706399739565413,
       "macd_signal": 1.2469411156531316,
       "macd_hist": 0.023698858303409676,
-      "bb_upper": 48.77962914414466,
+      "bb_upper": 48.77962914414465,
       "bb_mid": 45.99562530517578,
-      "bb_lower": 43.2116214662069
+      "bb_lower": 43.21162146620691
     },
     {
       "date": "2024-07-08",
@@ -14575,44 +14575,44 @@
       "bb_lower": 84.9443300074314
     },
     {
-      "date": "2026-12-09",
-      "open": 90.15,
-      "high": 91.35,
-      "low": 89.95,
-      "close": 90.45,
-      "volume": 92301331.0,
-      "ma5": 93.80000061035156,
-      "ma20": 94.09999977111816,
-      "ma60": 103.42749994913737,
-      "rsi14": 50.29656369699206,
-      "macd": -2.2387969102005343,
-      "macd_signal": -2.4628989880353105,
-      "macd_hist": 0.2241020778347762,
-      "bb_upper": 103.20979765685722,
-      "bb_mid": 94.09999977111816,
-      "bb_lower": 84.99020188537911
+      "date": "2026-12-10",
+      "open": 92.75,
+      "high": 92.75,
+      "low": 90.65,
+      "close": 91.1,
+      "volume": 86152923.0,
+      "ma5": 93.93000061035157,
+      "ma20": 94.13249977111816,
+      "ma60": 103.43833328247071,
+      "rsi14": 51.0843416641223,
+      "macd": -2.186945058348684,
+      "macd_signal": -2.45252861766494,
+      "macd_hist": 0.2655835593162563,
+      "bb_upper": 103.19196831034473,
+      "bb_mid": 94.13249977111816,
+      "bb_lower": 85.07303123189159
     }
   ],
   "forecast": {
     "direction": "UP",
-    "up_probability": 0.630961,
-    "down_probability": 0.369039,
+    "up_probability": 0.543316,
+    "down_probability": 0.456684,
     "target_session": "下一個台灣交易日（未接官方交易日曆）"
   },
   "backtest": {
     "method": "purged expanding-window walk-forward",
-    "accuracy": 0.6812627291242362,
-    "up_recall": 0.7460629921259843,
+    "accuracy": 0.6890927624872579,
+    "up_recall": 0.7381889763779528,
     "coverage": 1.0,
-    "base_rate": 0.5173116089613035,
-    "n_test": 982
+    "base_rate": 0.5178389398572885,
+    "n_test": 981
   },
   "explanation": {
-    "model_interpretation": "量化模型偏向上漲。",
+    "model_interpretation": "量化模型訊號接近中性。",
     "market_factors": [
       {
         "name": "費城半導體指數",
-        "latest_return": 0.032945,
+        "latest_return": 0.032944,
         "tone": "偏多"
       },
       {
@@ -14632,7 +14632,7 @@
       },
       {
         "name": "台積電 ADR",
-        "latest_return": 0.010544,
+        "latest_return": 0.011225,
         "tone": "偏多"
       },
       {
@@ -14642,28 +14642,28 @@
       },
       {
         "name": "台積電",
-        "latest_return": -0.004673,
+        "latest_return": -0.004717,
         "tone": "偏空"
       },
       {
         "name": "台灣加權指數",
-        "latest_return": 0.002328,
+        "latest_return": 0.006389,
         "tone": "偏多"
       },
       {
         "name": "台灣 ETF",
-        "latest_return": 0.02092,
+        "latest_return": 0.021269,
         "tone": "偏多"
       },
       {
         "name": "美元兌新台幣",
-        "latest_return": 0.001371,
+        "latest_return": 0.00274,
         "tone": "偏多"
       },
       {
         "name": "VIX 波動率指數",
-        "latest_return": -0.03344,
-        "tone": "偏空"
+        "latest_return": 0.03232,
+        "tone": "偏多"
       },
       {
         "name": "美國10年期公債殖利率",
@@ -14677,12 +14677,12 @@
       }
     ],
     "news": {
-      "generated_at_utc": "2026-12-09T21:10:41+00:00",
+      "generated_at_utc": "2026-12-10T09:59:56+00:00",
       "method": "Google News RSS 標題關鍵字初步分類；非語意模型、非投資建議",
       "international": {
         "tone": "偏空",
         "keyword_score": -2,
-        "article_count": 11,
+        "article_count": 10,
         "items": [
           {
             "category": "國際市場",
@@ -14742,9 +14742,9 @@
           },
           {
             "category": "國際市場",
-            "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg.com",
+            "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg",
             "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
-            "source": "Bloomberg.com",
+            "source": "Bloomberg",
             "published_at": "2026-12-07T12:00+00:00",
             "keyword_score": 0,
             "positive_terms": [],
@@ -14791,10 +14791,10 @@
           },
           {
             "category": "台灣市場",
-            "title": "〈華南金法說〉央行不排除年底前升息！蕭玉美看AI與出口支撐動能 台幣震盪偏升 - TradingView",
-            "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YZE9sWWlKU1l0WHM1UkVPU3JuQkZDVlFlV25IUjhjY0Q1cHNDTGpwUXBPM2JrR01INTlvZWNTQVpOcHRYTDJDVWVUZ0xvb3M0VjA5NWV3T0lCMmMzczNVTG9LSTNyM3d0T0ZqemRlM1lOdkRoT3hSd2gyT3V2Sms?oc=5",
-            "source": "TradingView",
-            "published_at": "2026-11-26T12:21+00:00",
+            "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由財經",
+            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQ2JOVkJXUzVPV29DOVRlcWk2Q0VsOVNNQmdTS1FZRWdIS2dVYlJSdmw0NmhLNlE2bjA5QWlLWTJJLVNlU3ZTQ0lkRXYtbzJLblNnSi11X2xJek1Sa3FN0gFkQVVfeXFMT0NMWlB1TExYMWpiOWk0U3k4cWVPQTRiNE5IaDNuMEtKLTNGNmZQQmJESnpzUmU1cE1qRXRaSWVwTjdZR2Q0UERqa0JRUllkVmZsQUE5NW5nZEh1LWU2Z0RSRllJOA?oc=5",
+            "source": "自由財經",
+            "published_at": "2026-11-26T08:00+00:00",
             "keyword_score": -1,
             "positive_terms": [],
             "negative_terms": [
@@ -14803,9 +14803,9 @@
           },
           {
             "category": "台灣市場",
-            "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由財經",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQ2JOVkJXUzVPV29DOVRlcWk2Q0VsOVNNQmdTS1FZRWdIS2dVYlJSdmw0NmhLNlE2bjA5QWlLWTJJLVNlU3ZTQ0lkRXYtbzJLblNnSi11X2xJek1Sa3FN0gFkQVVfeXFMT0NMWlB1TExYMWpiOWk0U3k4cWVPQTRiNE5IaDNuMEtKLTNGNmZQQmJESnpzUmU1cE1qRXRaSWVwTjdZR2Q0UERqa0JRUllkVmZsQUE5NW5nZEh1LWU2Z0RSRllJOA?oc=5",
-            "source": "自由財經",
+            "title": "〈華南金法說〉央行不排除年底前升息！蕭玉美看AI與出口支撐動能 台幣震盪偏升 - TradingView",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ET3ViWHJ1UTJra3dUYzN3RVhMMjI5RHkzSVVEUEZjdDM4SFpDRms5NG1uM2Q0X1lRT3JHNzllZDZkRE1fblZackhlNzNSY3pfd0k4QTBrN09HUTBnSzBWLWJteEdhdw?oc=5",
+            "source": "TradingView",
             "published_at": "2026-11-26T08:00+00:00",
             "keyword_score": -1,
             "positive_terms": [],
@@ -14818,7 +14818,7 @@
       "industry": {
         "tone": "中性或訊號不足",
         "keyword_score": 0,
-        "article_count": 2,
+        "article_count": 3,
         "items": [
           {
             "category": "產業消息",
@@ -14826,6 +14826,16 @@
             "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE81aGZXcU9maHVFUlYzZVpNX3l6QU1GODZ0QWtWZjhaVE5PaVZKUm51WjNxejRJN3R6QnM2WTgtRVl1SW1JM3kyUnVOaU9rQ2M?oc=5",
             "source": "TVBS新聞",
             "published_at": "2026-12-02T08:05+00:00",
+            "keyword_score": 0,
+            "positive_terms": [],
+            "negative_terms": []
+          },
+          {
+            "category": "產業消息",
+            "title": "台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進 - 自由時報",
+            "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBURGNkM2ZndjdKM19TUWxGSVdoOTlDWXMzYnc0bExaQTRnNjVCaVV1ZmcwTTQ5R1RvRUxmVUZ6MFJRVExUN2FiS25EY3dqVDlqUXVfNm1fZE0?oc=5",
+            "source": "自由時報",
+            "published_at": "2026-12-02T05:43+00:00",
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
@@ -14901,9 +14911,9 @@
         },
         {
           "category": "國際市場",
-          "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg.com",
+          "title": "Trump Administration Shines a Light on an ‘Intriguing’ Fed-Treasury Idea - Bloomberg",
           "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOVlVajRPZXByMlQzUnZ1RlRZNVk1enJVNG9YOWt0RHlMZ1RFSDdiT1M0VEMxRkl1bzZDV0VvOXpfaDBHcWZ0STJld1lLT1ZTbHR6eUhQVlIwTHJtWXg2ODZwU2VQOHl3ODVZWVE1NE5UT3hhN2VPMmplREo1eVdNWm43LWNjRlFxMnZQeDJ0OHdGd044Z2I1X3Vta3RJTTNIcmZOeVQyTW1HYkVSUHZjUnJrYnJDQ0xrZUVUdTJtVXBYZw?oc=5",
-          "source": "Bloomberg.com",
+          "source": "Bloomberg",
           "published_at": "2026-12-07T12:00+00:00",
           "keyword_score": 0,
           "positive_terms": [],
@@ -14951,6 +14961,16 @@
         },
         {
           "category": "產業消息",
+          "title": "台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進 - 自由時報",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBURGNkM2ZndjdKM19TUWxGSVdoOTlDWXMzYnc0bExaQTRnNjVCaVV1ZmcwTTQ5R1RvRUxmVUZ6MFJRVExUN2FiS25EY3dqVDlqUXVfNm1fZE0?oc=5",
+          "source": "自由時報",
+          "published_at": "2026-12-02T05:43+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
+        {
+          "category": "產業消息",
           "title": "台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進 - 自由財經",
           "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5SGZsX28wSXNDUDl5UnBlQTJ6Qms3YnlIYlhTbjM5OFl5TjJyYVdBLXJndFY4X053OFVuOUhhVGlfdEI3OE1CMWYzeXo1RVk4YWNLTVhmbG8tYWFqUHdB0gFkQVVfeXFMUHpHNC1pa2ZVVElZZ2RSWGQ3aDRjXzUtQXU2ckNHYklQMFV4LUpyVU5pbHhrSjNCNGtTRWQySlllWmFBczlKaXdkZHI0MnQtcHVwcDZMQXpsRi1PVUR5dGVUNjl3TQ?oc=5",
           "source": "自由財經",
@@ -14983,10 +15003,10 @@
         },
         {
           "category": "台灣市場",
-          "title": "〈華南金法說〉央行不排除年底前升息！蕭玉美看AI與出口支撐動能 台幣震盪偏升 - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9YZE9sWWlKU1l0WHM1UkVPU3JuQkZDVlFlV25IUjhjY0Q1cHNDTGpwUXBPM2JrR01INTlvZWNTQVpOcHRYTDJDVWVUZ0xvb3M0VjA5NWV3T0lCMmMzczNVTG9LSTNyM3d0T0ZqemRlM1lOdkRoT3hSd2gyT3V2Sms?oc=5",
-          "source": "TradingView",
-          "published_at": "2026-11-26T12:21+00:00",
+          "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由財經",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQ2JOVkJXUzVPV29DOVRlcWk2Q0VsOVNNQmdTS1FZRWdIS2dVYlJSdmw0NmhLNlE2bjA5QWlLWTJJLVNlU3ZTQ0lkRXYtbzJLblNnSi11X2xJek1Sa3FN0gFkQVVfeXFMT0NMWlB1TExYMWpiOWk0U3k4cWVPQTRiNE5IaDNuMEtKLTNGNmZQQmJESnpzUmU1cE1qRXRaSWVwTjdZR2Q0UERqa0JRUllkVmZsQUE5NW5nZEh1LWU2Z0RSRllJOA?oc=5",
+          "source": "自由財經",
+          "published_at": "2026-11-26T08:00+00:00",
           "keyword_score": -1,
           "positive_terms": [],
           "negative_terms": [
@@ -14995,9 +15015,9 @@
         },
         {
           "category": "台灣市場",
-          "title": "華南金看央行12月可能預防性升息半碼、新台幣震盪偏升 - 自由財經",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1KQ2JOVkJXUzVPV29DOVRlcWk2Q0VsOVNNQmdTS1FZRWdIS2dVYlJSdmw0NmhLNlE2bjA5QWlLWTJJLVNlU3ZTQ0lkRXYtbzJLblNnSi11X2xJek1Sa3FN0gFkQVVfeXFMT0NMWlB1TExYMWpiOWk0U3k4cWVPQTRiNE5IaDNuMEtKLTNGNmZQQmJESnpzUmU1cE1qRXRaSWVwTjdZR2Q0UERqa0JRUllkVmZsQUE5NW5nZEh1LWU2Z0RSRllJOA?oc=5",
-          "source": "自由財經",
+          "title": "〈華南金法說〉央行不排除年底前升息！蕭玉美看AI與出口支撐動能 台幣震盪偏升 - TradingView",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ET3ViWHJ1UTJra3dUYzN3RVhMMjI5RHkzSVVEUEZjdDM4SFpDRms5NG1uM2Q0X1lRT3JHNzllZDZkRE1fblZackhlNzNSY3pfd0k4QTBrN09HUTBnSzBWLWJteEdhdw?oc=5",
+          "source": "TradingView",
           "published_at": "2026-11-26T08:00+00:00",
           "keyword_score": -1,
           "positive_terms": [],
@@ -15019,20 +15039,10 @@
         },
         {
           "category": "國際市場",
-          "title": "S&P 500 forecast for 2027: Wall Street expects a rebound after an 11.6% drop fueled by AI fears - Beinsure",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPVUd5RzZ5ZVE5cnYtV3BVUEV5MkEtZExtelRVUUU2MFZBbHBSbmFieVlIM1NQRGh1N0dKWnJKSU9sUHI5VmxtbDVrQWhlZUlJY3ZoYTBzQ091TTk2U01yYnNWb05QaFpxaEdsLUV0bkVwa2F1OUNOQzdJN194ZE1CcUcybUFHbTFBNUJfVA?oc=5",
+          "title": "CBOE Volatility Index (VIX) forecast: US stock market fear signals a possible bottom - Beinsure",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNX2VsN2tRUFVVV2tNRktWbThwcGtMUExwNGpWbXZLN3dnLXpmT0JWNHVRUlNaV05wLTBBSC1rYWJxSDVla1pIcEp3cnFMR2lmMzNZZEdza3Rrd292SHYzR1R6d1NkSWhYOXdKV01nTjZnVmtqaUhQMFhBWTg3VU5xTkxqTUdhQnFoWUN4ZGZ2dDI1d2hVRjBhT084VDZsc2RMbVRVZVpqaXFOMjha?oc=5",
           "source": "Beinsure",
-          "published_at": "2026-11-21T08:00+00:00",
-          "keyword_score": 0,
-          "positive_terms": [],
-          "negative_terms": []
-        },
-        {
-          "category": "國際市場",
-          "title": "Stock Market Crash: Nasdaq, S&P 500 Suffer Worst Weekly Losses in Years - TradingView",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZjJ6ZHh3Z08xNlJiSGNqQk5acy11bkFsM3NqQVJ4Q2lON2FVejFJMXhJM093MWYzN1J3M0VLd2NMUHotOVhvbThvWXhFSmFMWUlocUo5RXgwLXc0UkpMdlNFUG9idWs1Q1QyNE9Lc3NTZFpwcmVVTzY1QmRaYUhNMUlyaWdqNExaeDlPSjhmMVB5VnRFU2JkYW5faEZLMDhZTlhPTWx2OS16UGFfSno3OTRoY3dLd1dtVEhvNl9GUUVzZllKOE1Ocw?oc=5",
-          "source": "TradingView",
-          "published_at": "2026-11-21T08:00+00:00",
+          "published_at": "2026-11-20T08:00+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
@@ -15046,182 +15056,182 @@
       ]
     },
     "market_briefing": {
-      "generated_at_utc": "2026-12-09T21:10:41+00:00",
-      "taiwan_data_date": "2026-12-09",
-      "us_session_date": "2026-12-08",
-      "us_timezone_checked_at": "2026-12-09T16:10-05:00",
+      "generated_at_utc": "2026-12-10T09:59:56+00:00",
+      "taiwan_data_date": "2026-12-10",
+      "us_session_date": "2026-12-09",
+      "us_timezone_checked_at": "2026-12-10T04:59-05:00",
       "us_market": [
         {
           "ticker": "^GSPC",
           "name": "S&P 500",
-          "date": "2026-12-08",
-          "close": 7257.080078125,
-          "previous_close": 7222.5400390625,
-          "display_close": "7,257.08",
-          "display_change": "+0.48%",
-          "change_pct": 0.478,
+          "date": "2026-12-09",
+          "close": 7258.06982421875,
+          "previous_close": 7257.080078125,
+          "display_close": "7,258.07",
+          "display_change": "+0.01%",
+          "change_pct": 0.014,
           "yield_change_bps": null,
           "tone": "偏多"
         },
         {
           "ticker": "^IXIC",
           "name": "NASDAQ",
-          "date": "2026-12-08",
-          "close": 24026.109375,
-          "previous_close": 23826.0390625,
-          "display_close": "24,026.11",
-          "display_change": "+0.84%",
-          "change_pct": 0.84,
+          "date": "2026-12-09",
+          "close": 24063.380859375,
+          "previous_close": 24026.109375,
+          "display_close": "24,063.38",
+          "display_change": "+0.16%",
+          "change_pct": 0.155,
           "yield_change_bps": null,
           "tone": "偏多"
         },
         {
           "ticker": "^SOX",
           "name": "費半",
-          "date": "2026-12-08",
-          "close": 8933.8203125,
-          "previous_close": 8991.849609375,
-          "display_close": "8,933.82",
-          "display_change": "-0.65%",
-          "change_pct": -0.645,
-          "yield_change_bps": null,
-          "tone": "偏空"
-        },
-        {
-          "ticker": "^DJI",
-          "name": "道瓊指數",
-          "date": "2026-12-08",
-          "close": 50738.80078125,
-          "previous_close": 50420.609375,
-          "display_close": "50,738.80",
-          "display_change": "+0.63%",
-          "change_pct": 0.631,
+          "date": "2026-12-09",
+          "close": 9228.1396484375,
+          "previous_close": 8933.8203125,
+          "display_close": "9,228.14",
+          "display_change": "+3.29%",
+          "change_pct": 3.294,
           "yield_change_bps": null,
           "tone": "偏多"
         },
         {
-          "ticker": "TSM",
-          "name": "台積電 ADR",
-          "date": "2026-12-08",
-          "close": 337.6400146484375,
-          "previous_close": 340.79998779296875,
-          "display_close": "337.64",
-          "display_change": "-0.93%",
-          "change_pct": -0.927,
+          "ticker": "^DJI",
+          "name": "道瓊指數",
+          "date": "2026-12-09",
+          "close": 50735.171875,
+          "previous_close": 50738.80078125,
+          "display_close": "50,735.17",
+          "display_change": "-0.01%",
+          "change_pct": -0.007,
           "yield_change_bps": null,
           "tone": "偏空"
+        },
+        {
+          "ticker": "TSM",
+          "name": "台積電 ADR",
+          "date": "2026-12-09",
+          "close": 341.42999267578125,
+          "previous_close": 337.6400146484375,
+          "display_close": "341.43",
+          "display_change": "+1.12%",
+          "change_pct": 1.122,
+          "yield_change_bps": null,
+          "tone": "偏多"
         },
         {
           "ticker": "NVDA",
           "name": "NVIDIA",
-          "date": "2026-12-08",
-          "close": 129.86000061035156,
-          "previous_close": 130.8699951171875,
-          "display_close": "129.86",
-          "display_change": "-0.77%",
-          "change_pct": -0.772,
+          "date": "2026-12-09",
+          "close": 132.82000732421875,
+          "previous_close": 129.86000061035156,
+          "display_close": "132.82",
+          "display_change": "+2.28%",
+          "change_pct": 2.279,
           "yield_change_bps": null,
-          "tone": "偏空"
+          "tone": "偏多"
         },
         {
           "ticker": "AMD",
           "name": "AMD",
-          "date": "2026-12-08",
-          "close": 418.9599914550781,
-          "previous_close": 428.69000244140625,
-          "display_close": "418.96",
-          "display_change": "-2.27%",
-          "change_pct": -2.27,
+          "date": "2026-12-09",
+          "close": 437.8500061035156,
+          "previous_close": 418.9599914550781,
+          "display_close": "437.85",
+          "display_change": "+4.51%",
+          "change_pct": 4.509,
           "yield_change_bps": null,
-          "tone": "偏空"
+          "tone": "偏多"
         },
         {
           "ticker": "MU",
           "name": "美光",
-          "date": "2026-12-08",
-          "close": 665.1500244140625,
-          "previous_close": 678.1199951171875,
-          "display_close": "665.15",
-          "display_change": "-1.91%",
-          "change_pct": -1.913,
+          "date": "2026-12-09",
+          "close": 739.0800170898438,
+          "previous_close": 665.1500244140625,
+          "display_close": "739.08",
+          "display_change": "+11.11%",
+          "change_pct": 11.115,
           "yield_change_bps": null,
-          "tone": "偏空"
+          "tone": "偏多"
         },
         {
           "ticker": "ASML",
           "name": "ASML",
-          "date": "2026-12-08",
-          "close": 1329.5699462890625,
-          "previous_close": 1333.5699462890625,
-          "display_close": "1,329.57",
-          "display_change": "-0.30%",
-          "change_pct": -0.3,
+          "date": "2026-12-09",
+          "close": 1309.239990234375,
+          "previous_close": 1329.5699462890625,
+          "display_close": "1,309.24",
+          "display_change": "-1.53%",
+          "change_pct": -1.529,
           "yield_change_bps": null,
           "tone": "偏空"
         },
         {
           "ticker": "^VIX",
           "name": "VIX 波動率指數",
-          "date": "2026-12-08",
-          "close": 21.829999923706055,
-          "previous_close": 23.260000228881836,
-          "display_close": "21.83",
-          "display_change": "-6.15%",
-          "change_pct": -6.148,
+          "date": "2026-12-09",
+          "close": 20.729999542236328,
+          "previous_close": 21.829999923706055,
+          "display_close": "20.73",
+          "display_change": "-5.04%",
+          "change_pct": -5.039,
           "yield_change_bps": null,
           "tone": "波動風險下降"
         },
         {
           "ticker": "^TNX",
           "name": "美國10年期公債殖利率",
-          "date": "2026-12-08",
-          "close": 5.004000186920166,
+          "date": "2026-12-09",
+          "close": 4.936999797821045,
           "previous_close": 5.004000186920166,
-          "display_close": "0.50%",
-          "display_change": "+0.0 bps",
-          "change_pct": 0.0,
-          "yield_change_bps": 0.0,
-          "tone": "中性"
+          "display_close": "0.49%",
+          "display_change": "-0.7 bps",
+          "change_pct": -1.339,
+          "yield_change_bps": -0.67,
+          "tone": "殖利率下降"
         },
         {
           "ticker": "^FVX",
           "name": "美國5年期公債殖利率",
-          "date": "2026-12-08",
-          "close": 4.8480000495910645,
-          "previous_close": 4.836999893188477,
+          "date": "2026-12-09",
+          "close": 4.7779998779296875,
+          "previous_close": 4.8480000495910645,
           "display_close": "0.48%",
-          "display_change": "+0.1 bps",
-          "change_pct": 0.227,
-          "yield_change_bps": 0.11,
-          "tone": "殖利率上升"
+          "display_change": "-0.7 bps",
+          "change_pct": -1.444,
+          "yield_change_bps": -0.7,
+          "tone": "殖利率下降"
         }
       ],
       "institutional": {
-        "date": "2026-12-09",
-        "foreign_net_ntd": -35730599876,
-        "trust_net_ntd": 2149239554,
-        "dealer_net_ntd": -1755551315,
-        "total_net_ntd": -35336911637,
-        "foreign_net_100m": -357.306,
-        "trust_net_100m": 21.492,
-        "dealer_net_100m": -17.556,
-        "total_net_100m": -353.369,
+        "date": "2026-12-10",
+        "foreign_net_ntd": -8297817641,
+        "trust_net_ntd": 1264049788,
+        "dealer_net_ntd": -458520945,
+        "total_net_ntd": -7492288798,
+        "foreign_net_100m": -82.978,
+        "trust_net_100m": 12.64,
+        "dealer_net_100m": -4.585,
+        "total_net_100m": -74.923,
         "source": "TWSE BFI82U",
-        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=html&dayDate=20261209&type=day",
-        "0050_foreign_net_shares": -22495669,
-        "0050_trust_net_shares": 340000,
-        "0050_dealer_net_shares": -22660789,
-        "0050_total_net_shares": -44816458,
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=html&dayDate=20261210&type=day",
+        "0050_foreign_net_shares": -18499949,
+        "0050_trust_net_shares": 1100000,
+        "0050_dealer_net_shares": -5803683,
+        "0050_total_net_shares": -23203632,
         "0050_flow_source": "TWSE T86",
-        "0050_flow_source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=html&date=20261209&selectType=ALLBUT0999"
+        "0050_flow_source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=html&date=20261210&selectType=ALLBUT0999"
       },
       "etf_0050_institutional": {
-        "date": "2026-12-09",
-        "foreign_net_shares": -22495669,
-        "trust_net_shares": 340000,
-        "dealer_net_shares": -22660789,
-        "total_net_shares": -44816458,
-        "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=html&date=20261209&selectType=ALLBUT0999"
+        "date": "2026-12-10",
+        "foreign_net_shares": -18499949,
+        "trust_net_shares": 1100000,
+        "dealer_net_shares": -5803683,
+        "total_net_shares": -23203632,
+        "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=html&date=20261210&selectType=ALLBUT0999"
       },
       "institutional_errors": [
         "2026-10-23: T86找不到0050資料",
@@ -15230,59 +15240,66 @@
       "events": [
         {
           "group": "台灣法人籌碼",
-          "title": "外資賣超 357.3 億元",
-          "date": "2026-12-09",
+          "title": "外資賣超 83.0 億元",
+          "date": "2026-12-10",
           "tone": "偏空",
           "detail": "TWSE 三大法人買賣金額統計表；為全市場金額，不等於0050單一ETF的資金流。"
         },
         {
           "group": "台灣法人籌碼",
-          "title": "投信買超 21.5 億元",
-          "date": "2026-12-09",
+          "title": "投信買超 12.6 億元",
+          "date": "2026-12-10",
           "tone": "偏多",
           "detail": "TWSE 三大法人買賣金額統計表；為全市場金額，不等於0050單一ETF的資金流。"
         },
         {
           "group": "台灣法人籌碼",
-          "title": "自營商賣超 17.6 億元",
-          "date": "2026-12-09",
+          "title": "自營商賣超 4.6 億元",
+          "date": "2026-12-10",
           "tone": "偏空",
           "detail": "TWSE 三大法人買賣金額統計表；為全市場金額，不等於0050單一ETF的資金流。"
         },
         {
           "group": "台灣法人籌碼",
-          "title": "三大法人合計賣超 353.4 億元",
-          "date": "2026-12-09",
+          "title": "三大法人合計賣超 74.9 億元",
+          "date": "2026-12-10",
           "tone": "偏空",
           "detail": "外資、投信及自營商合計；自營商自行買賣與避險部位合併計算。"
         },
         {
           "group": "0050個別ETF籌碼",
-          "title": "0050外資賣超 22,495,669 股",
-          "date": "2026-12-09",
+          "title": "0050外資賣超 18,499,949 股",
+          "date": "2026-12-10",
           "tone": "偏空",
           "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
         },
         {
           "group": "0050個別ETF籌碼",
-          "title": "0050投信買超 340,000 股",
-          "date": "2026-12-09",
+          "title": "0050投信買超 1,100,000 股",
+          "date": "2026-12-10",
           "tone": "偏多",
           "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
         },
         {
           "group": "0050個別ETF籌碼",
-          "title": "0050自營商賣超 22,660,789 股",
-          "date": "2026-12-09",
+          "title": "0050自營商賣超 5,803,683 股",
+          "date": "2026-12-10",
           "tone": "偏空",
           "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
         },
         {
           "group": "美股前夜",
-          "title": "美股市場出現較大跌幅：AMD、美光",
-          "date": "2026-12-08",
+          "title": "美股市場出現較大跌幅：ASML",
+          "date": "2026-12-09",
           "tone": "偏空",
           "detail": "單日跌幅達或超過1.5%的觀察標的；此為量化門檻，不代表事件因果。"
+        },
+        {
+          "group": "美股前夜",
+          "title": "美股市場出現較大漲幅：費半、NVIDIA、AMD、美光",
+          "date": "2026-12-09",
+          "tone": "偏多",
+          "detail": "單日漲幅達或超過1.5%的觀察標的；此為量化門檻，不代表事件因果。"
         },
         {
           "group": "國際新聞",
@@ -15369,7 +15386,7 @@
       ],
       "domestic_news": [],
       "industry_news": [],
-      "narrative": "美股科技與半導體觀察組合變動有限，暫未形成明確單向訊號。 前一台灣交易日三大法人合計賣超 353.4 億元。",
+      "narrative": "美股科技與半導體觀察組合偏強，可能對台灣電子權值及0050開盤情緒形成支撐；仍需搭配台灣法人籌碼與匯率確認。 前一台灣交易日三大法人合計賣超 74.9 億元。",
       "interpretation_note": "事件清單是可查證資料與規則式提示，不是因果判定；新聞標題關鍵字只供人工閱讀，不直接改寫模型機率。",
       "sources": [
         {
@@ -15407,7 +15424,7 @@
     "summary": "交叉閱讀量化模型、前一個台灣交易日法人籌碼、前一個已完成美股交易時段及國內外新聞；新聞事件只作解釋參考，不直接改寫模型機率。市場恐慌規則獨立顯示，不隱藏改寫模型機率。"
   },
   "model": {
-    "name": "Extra Trees",
+    "name": "Random Forest",
     "probability_calibration": "sigmoid / chronological time-series folds",
     "selection_method": "identical expanding-window out-of-sample folds; sigmoid calibration",
     "selection_rule": "highest balanced accuracy among candidates passing baseline and Brier guardrails",
@@ -15416,7 +15433,7 @@
       0.99
     ],
     "feature_count": 93,
-    "training_rows": 1232
+    "training_rows": 1231
   },
   "data_source": "Yahoo Finance (unofficial; verify independently)",
   "reference_links": [

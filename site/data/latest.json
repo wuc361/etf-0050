@@ -1,127 +1,127 @@
 {
   "project": "0050 AI Forecast",
-  "generated_at_utc": "2026-12-17T02:30:02+00:00",
-  "data_as_of": "2026-12-16",
-  "latest_close": 86.5,
+  "generated_at_utc": "2026-12-17T06:21:30+00:00",
+  "data_as_of": "2026-12-17",
+  "latest_close": 89.95,
   "price_validation": {
-    "date": "2026-12-16",
-    "close": 86.5,
-    "open": 84.1,
-    "high": 86.5,
-    "low": 82.05,
-    "volume": 279012288,
+    "date": "2026-12-17",
+    "close": 89.95,
+    "open": 88.4,
+    "high": 90.0,
+    "low": 88.3,
+    "volume": 121722000,
     "source": "TWSE STOCK_DAY",
-    "yahoo_previous_latest_date": "2026-12-15",
+    "yahoo_previous_latest_date": "2026-12-17",
     "yahoo_latest_date_received": "2026-12-17",
-    "yahoo_lag_calendar_days": 1,
+    "yahoo_lag_calendar_days": 0,
     "adjusted_price_factor": 1.0,
-    "adjusted_price_basis": "last_known_adj_factor_approx_on_ex_dividend_day",
+    "adjusted_price_basis": "yahoo_same_date_adj_factor",
     "status": "official_bar_merged"
   },
   "forecasts": {
     "1d": {
       "direction": "UP",
-      "up_probability": 0.745589,
-      "down_probability": 0.254411,
+      "up_probability": 0.727524,
+      "down_probability": 0.272476,
       "backtest": {
-        "accuracy": 0.6921508664627931,
+        "accuracy": 0.6931702344546381,
         "accuracy_wilson_95ci": {
-          "lower": 0.6625623119955124,
-          "upper": 0.7202404189417524,
+          "lower": 0.6636041751201582,
+          "upper": 0.7212293395356066,
           "n": 981,
           "method": "Wilson 95%; naive, ignores time dependence and model selection"
         },
-        "balanced_accuracy": 0.6902023229674035,
-        "up_recall": 0.7392156862745098,
-        "brier_score": 0.19471047895100274,
+        "balanced_accuracy": 0.6911827151242662,
+        "up_recall": 0.7411764705882353,
+        "brier_score": 0.19438061018424152,
         "calibration": {
           "n": 981,
           "base_rate": 0.5198776758409785,
-          "brier_score": 0.19471047895100274,
+          "brier_score": 0.19438061018424152,
           "climatology_brier_score": 0.249604878003161,
-          "brier_skill_score": 0.21992518532215177,
-          "log_loss": 0.571524744329405,
-          "expected_calibration_error": 0.02593368550842027,
+          "brier_skill_score": 0.22124674910487974,
+          "log_loss": 0.570835884440299,
+          "expected_calibration_error": 0.02744244212548016,
           "bins": [
             {
               "lower": 0.0,
               "upper": 0.1,
               "n": 9,
-              "mean_probability": 0.0869386609641986,
+              "mean_probability": 0.0869567426998569,
               "observed_rate": 0.0
             },
             {
               "lower": 0.1,
               "upper": 0.2,
               "n": 76,
-              "mean_probability": 0.15315924501661263,
+              "mean_probability": 0.15328340451058253,
               "observed_rate": 0.07894736842105263
             },
             {
               "lower": 0.2,
               "upper": 0.3,
               "n": 87,
-              "mean_probability": 0.2527930800799509,
+              "mean_probability": 0.2529563238817448,
               "observed_rate": 0.20689655172413793
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "n": 105,
-              "mean_probability": 0.35004923154055784,
-              "observed_rate": 0.34285714285714286
+              "n": 104,
+              "mean_probability": 0.34984728819395866,
+              "observed_rate": 0.33653846153846156
             },
             {
               "lower": 0.4,
               "upper": 0.5,
               "n": 158,
-              "mean_probability": 0.4538564845188992,
+              "mean_probability": 0.45373291439517877,
               "observed_rate": 0.4620253164556962
             },
             {
               "lower": 0.5,
               "upper": 0.6,
               "n": 158,
-              "mean_probability": 0.5493322745546386,
-              "observed_rate": 0.5316455696202531
+              "mean_probability": 0.5492911604125175,
+              "observed_rate": 0.5379746835443038
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "n": 141,
-              "mean_probability": 0.6524928336263671,
-              "observed_rate": 0.6382978723404256
+              "n": 140,
+              "mean_probability": 0.6523445199147885,
+              "observed_rate": 0.6285714285714286
             },
             {
               "lower": 0.7,
               "upper": 0.8,
-              "n": 144,
-              "mean_probability": 0.752775825066931,
-              "observed_rate": 0.7916666666666666
+              "n": 146,
+              "mean_probability": 0.752736270407993,
+              "observed_rate": 0.7945205479452054
             },
             {
               "lower": 0.8,
               "upper": 0.9,
               "n": 102,
-              "mean_probability": 0.8382932842668507,
+              "mean_probability": 0.8384130504015549,
               "observed_rate": 0.8627450980392157
             },
             {
               "lower": 0.9,
               "upper": 1.0,
               "n": 1,
-              "mean_probability": 0.9108029270021349,
+              "mean_probability": 0.9112408901747845,
               "observed_rate": 1.0
             }
           ]
         },
         "evidence_grade": "moderate",
         "majority_baseline_accuracy": 0.5198776758409785,
-        "accuracy_lift_vs_baseline": 0.17227319062181456,
+        "accuracy_lift_vs_baseline": 0.17329255861365955,
         "base_rate": 0.5198776758409785,
         "n_test": 981,
         "date_start": "2022-11-28",
-        "date_end": "2026-12-16",
+        "date_end": "2026-12-17",
         "model_name": "prequential selection",
         "selection_method": "each fold selected using only earlier folds (prequential)",
         "selection_counts": {
@@ -141,44 +141,44 @@
               "method": "Wilson 95%; naive, ignores time dependence and model selection"
             },
             "balanced_accuracy": 0.6265829898838516,
-            "brier_score": 0.22479904311059618,
-            "brier_skill_score": 0.09938040911304102,
-            "log_loss": 0.6403875467629695,
-            "expected_calibration_error": 0.03135979417245585,
+            "brier_score": 0.22467683618045023,
+            "brier_skill_score": 0.09987001064296142,
+            "log_loss": 0.6401123025140069,
+            "expected_calibration_error": 0.03206053507432071,
             "n_test": 981,
             "majority_baseline_accuracy": 0.5198776758409785
           },
           {
             "name": "Random Forest",
-            "accuracy": 0.7033639143730887,
+            "accuracy": 0.7043832823649337,
             "accuracy_wilson_95ci": {
-              "lower": 0.6740319361199422,
-              "upper": 0.7311094157208234,
+              "lower": 0.6750756357181935,
+              "upper": 0.7320964998410722,
               "n": 981,
               "method": "Wilson 95%; naive, ignores time dependence and model selection"
             },
-            "balanced_accuracy": 0.7019607843137254,
-            "brier_score": 0.19186007137410363,
-            "brier_skill_score": 0.23134486429518453,
-            "log_loss": 0.5650277744164972,
-            "expected_calibration_error": 0.03130968790079692,
+            "balanced_accuracy": 0.7029411764705882,
+            "brier_score": 0.19153254638732076,
+            "brier_skill_score": 0.2326570381172791,
+            "log_loss": 0.5643469936347919,
+            "expected_calibration_error": 0.032235965296872025,
             "n_test": 981,
             "majority_baseline_accuracy": 0.5198776758409785
           },
           {
             "name": "Extra Trees",
-            "accuracy": 0.6850152905198776,
+            "accuracy": 0.6860346585117227,
             "accuracy_wilson_95ci": {
-              "lower": 0.6552738413238267,
-              "upper": 0.7133134035839374,
+              "lower": 0.6563145647107503,
+              "upper": 0.714303463915514,
               "n": 981,
               "method": "Wilson 95%; naive, ignores time dependence and model selection"
             },
-            "balanced_accuracy": 0.6826089671537405,
-            "brier_score": 0.19658724040217843,
-            "brier_skill_score": 0.2124062559398826,
-            "log_loss": 0.5760322718977444,
-            "expected_calibration_error": 0.03694999646916878,
+            "balanced_accuracy": 0.6835893593106033,
+            "brier_score": 0.19611614491733698,
+            "brier_skill_score": 0.21429362083679582,
+            "log_loss": 0.5749912231170838,
+            "expected_calibration_error": 0.03619433085975382,
             "n_test": 981,
             "majority_baseline_accuracy": 0.5198776758409785
           }
@@ -190,31 +190,31 @@
         "status": "ok",
         "definition": "Pre-open signal; enter at that session's open and exit at its close. Long/cash only. Cost is charged per turnover unit, so a one-day open-to-close round trip is 2 units. Close-to-close and opening-gap accuracy are not tradable returns.",
         "date_start": "2022-11-28",
-        "date_end": "2026-12-16",
+        "date_end": "2026-12-17",
         "n_days": 981,
         "open_to_close_up_rate": 0.48114169215086644,
         "cost_sensitivity": {
           "0": {
             "cost_bps_per_turnover_unit": 0.0,
             "model_long_cash_open_to_close": {
-              "total_return": 0.38745043807589363,
-              "annualized_return_arithmetic": 0.08907311119864948,
-              "annualized_volatility": 0.09943285201680015,
-              "sharpe_rf0": 0.8958116899191397,
+              "total_return": 0.4117779061643283,
+              "annualized_return_arithmetic": 0.0935772417146529,
+              "annualized_volatility": 0.09981322481376155,
+              "sharpe_rf0": 0.9375234783692824,
               "max_drawdown": -0.14908027951741587,
-              "exposure": 0.5565749235474006,
-              "turnover_total": 1092.0,
-              "turnover_per_day": 1.1131498470948011,
-              "position_changes": 546,
-              "active_win_rate": 0.4835164835164835,
+              "exposure": 0.5575942915392457,
+              "turnover_total": 1094.0,
+              "turnover_per_day": 1.1151885830784913,
+              "position_changes": 547,
+              "active_win_rate": 0.4844606946983547,
               "n_days": 981
             },
             "always_long_open_to_close": {
-              "total_return": 0.09447537044639831,
-              "annualized_return_arithmetic": 0.033759548053803906,
-              "annualized_volatility": 0.1452802763108473,
-              "sharpe_rf0": 0.23237530180332716,
-              "max_drawdown": -0.2781588803471461,
+              "total_return": 0.08276643344441914,
+              "annualized_return_arithmetic": 0.03093295607910782,
+              "annualized_volatility": 0.1448334462334095,
+              "sharpe_rf0": 0.21357605500360144,
+              "max_drawdown": -0.2781588803471464,
               "exposure": 1.0,
               "turnover_total": 1962.0,
               "turnover_per_day": 2.0,
@@ -223,40 +223,40 @@
               "n_days": 981
             },
             "benchmark_sign_long_cash_open_to_close": {
-              "total_return": 0.3621280845132058,
-              "annualized_return_arithmetic": 0.08456918904548145,
-              "annualized_volatility": 0.10169020516148386,
-              "sharpe_rf0": 0.8316355435726158,
+              "total_return": 0.3860115520584033,
+              "annualized_return_arithmetic": 0.08907331956148472,
+              "annualized_volatility": 0.10206295498176446,
+              "sharpe_rf0": 0.8727291854071775,
               "max_drawdown": -0.17946262443064132,
-              "exposure": 0.5535168195718655,
-              "turnover_total": 1086.0,
-              "turnover_per_day": 1.107033639143731,
-              "position_changes": 543,
-              "active_win_rate": 0.48987108655616945,
+              "exposure": 0.5545361875637105,
+              "turnover_total": 1088.0,
+              "turnover_per_day": 1.109072375127421,
+              "position_changes": 544,
+              "active_win_rate": 0.49080882352941174,
               "n_days": 981
             }
           },
           "5": {
             "cost_bps_per_turnover_unit": 5.0,
             "model_long_cash_open_to_close": {
-              "total_return": -0.196273996099824,
-              "annualized_return_arithmetic": -0.051183769535295555,
-              "annualized_volatility": 0.09934824523869343,
-              "sharpe_rf0": -0.5151955065972406,
-              "max_drawdown": -0.2569152461648173,
-              "exposure": 0.5565749235474006,
-              "turnover_total": 1092.0,
-              "turnover_per_day": 1.1131498470948011,
-              "position_changes": 546,
-              "active_win_rate": 0.4413919413919414,
+              "total_return": -0.18298524126610816,
+              "annualized_return_arithmetic": -0.04693651975323708,
+              "annualized_volatility": 0.09970970198959514,
+              "sharpe_rf0": -0.4707317223567169,
+              "max_drawdown": -0.256915246164817,
+              "exposure": 0.5575942915392457,
+              "turnover_total": 1094.0,
+              "turnover_per_day": 1.1151885830784913,
+              "position_changes": 547,
+              "active_win_rate": 0.4424131627056673,
               "n_days": 981
             },
             "always_long_open_to_close": {
-              "total_return": -0.5898230653986745,
-              "annualized_return_arithmetic": -0.21824045194619626,
-              "annualized_volatility": 0.1452802763108473,
-              "sharpe_rf0": -1.5022028969661412,
-              "max_drawdown": -0.6083914646064894,
+              "total_return": -0.5942154985605824,
+              "annualized_return_arithmetic": -0.22106704392089235,
+              "annualized_volatility": 0.1448334462334095,
+              "sharpe_rf0": -1.526353543812159,
+              "max_drawdown": -0.6083914646064876,
               "exposure": 1.0,
               "turnover_total": 1962.0,
               "turnover_per_day": 2.0,
@@ -265,40 +265,40 @@
               "n_days": 981
             },
             "benchmark_sign_long_cash_open_to_close": {
-              "total_return": -0.20858618642824467,
-              "annualized_return_arithmetic": -0.05491704948662872,
-              "annualized_volatility": 0.10162502218862728,
-              "sharpe_rf0": -0.5403890528525209,
-              "max_drawdown": -0.2824838578032779,
-              "exposure": 0.5535168195718655,
-              "turnover_total": 1086.0,
-              "turnover_per_day": 1.107033639143731,
-              "position_changes": 543,
-              "active_win_rate": 0.44935543278084716,
+              "total_return": -0.19550100056946096,
+              "annualized_return_arithmetic": -0.05066979970457042,
+              "annualized_volatility": 0.10197902698464381,
+              "sharpe_rf0": -0.49686490646944853,
+              "max_drawdown": -0.28248385780327734,
+              "exposure": 0.5545361875637105,
+              "turnover_total": 1088.0,
+              "turnover_per_day": 1.109072375127421,
+              "position_changes": 544,
+              "active_win_rate": 0.45036764705882354,
               "n_days": 981
             }
           },
           "10": {
             "cost_bps_per_turnover_unit": 10.0,
             "model_long_cash_open_to_close": {
-              "total_return": -0.5346698281100661,
-              "annualized_return_arithmetic": -0.19144065026924048,
-              "annualized_volatility": 0.09988878498254025,
-              "sharpe_rf0": -1.91653798074231,
-              "max_drawdown": -0.5421375254195075,
-              "exposure": 0.5565749235474006,
-              "turnover_total": 1092.0,
-              "turnover_per_day": 1.1131498470948011,
-              "position_changes": 546,
-              "active_win_rate": 0.38095238095238093,
+              "total_return": -0.5274414186978567,
+              "annualized_return_arithmetic": -0.18745028122112695,
+              "annualized_volatility": 0.10022886081292556,
+              "sharpe_rf0": -1.870222605552684,
+              "max_drawdown": -0.5421375254195068,
+              "exposure": 0.5575942915392457,
+              "turnover_total": 1094.0,
+              "turnover_per_day": 1.1151885830784913,
+              "position_changes": 547,
+              "active_win_rate": 0.3820840950639854,
               "n_days": 981
             },
             "always_long_open_to_close": {
-              "total_return": -0.8464288673172534,
-              "annualized_return_arithmetic": -0.4702404519461963,
-              "annualized_volatility": 0.1452802763108473,
-              "sharpe_rf0": -3.2367810957356085,
-              "max_drawdown": -0.8527997236024916,
+              "total_return": -0.8480750058291546,
+              "annualized_return_arithmetic": -0.4730670439208923,
+              "annualized_volatility": 0.1448334462334095,
+              "sharpe_rf0": -3.266283142627918,
+              "max_drawdown": -0.852799723602491,
               "exposure": 1.0,
               "turnover_total": 1962.0,
               "turnover_per_day": 2.0,
@@ -307,40 +307,40 @@
               "n_days": 981
             },
             "benchmark_sign_long_cash_open_to_close": {
-              "total_return": -0.5404283343850755,
-              "annualized_return_arithmetic": -0.19440328801873877,
-              "annualized_volatility": 0.1021717967992803,
-              "sharpe_rf0": -1.902709887745736,
-              "max_drawdown": -0.5419054719850582,
-              "exposure": 0.5535168195718655,
-              "turnover_total": 1086.0,
-              "turnover_per_day": 1.107033639143731,
-              "position_changes": 543,
-              "active_win_rate": 0.3867403314917127,
+              "total_return": -0.53328937724455,
+              "annualized_return_arithmetic": -0.19041291897062543,
+              "annualized_volatility": 0.10250475675324495,
+              "sharpe_rf0": -1.857600808019064,
+              "max_drawdown": -0.5419054719850576,
+              "exposure": 0.5545361875637105,
+              "turnover_total": 1088.0,
+              "turnover_per_day": 1.109072375127421,
+              "position_changes": 544,
+              "active_win_rate": 0.38786764705882354,
               "n_days": 981
             }
           },
           "20": {
             "cost_bps_per_turnover_unit": 20.0,
             "model_long_cash_open_to_close": {
-              "total_return": -0.8442766813304574,
-              "annualized_return_arithmetic": -0.4719544117371304,
-              "annualized_volatility": 0.10279446345136006,
-              "sharpe_rf0": -4.591243495915013,
-              "max_drawdown": -0.8458576826676955,
-              "exposure": 0.5565749235474006,
-              "turnover_total": 1092.0,
-              "turnover_per_day": 1.1131498470948011,
-              "position_changes": 546,
-              "active_win_rate": 0.2783882783882784,
+              "total_return": -0.8421691318004092,
+              "annualized_return_arithmetic": -0.46847780415690676,
+              "annualized_volatility": 0.10308632021503798,
+              "sharpe_rf0": -4.5445196140444475,
+              "max_drawdown": -0.8458576826676953,
+              "exposure": 0.5575942915392457,
+              "turnover_total": 1094.0,
+              "turnover_per_day": 1.1151885830784913,
+              "position_changes": 547,
+              "active_win_rate": 0.2797074954296161,
               "n_days": 981
             },
             "always_long_open_to_close": {
-              "total_return": -0.9785364183045632,
-              "annualized_return_arithmetic": -0.9742404519461964,
-              "annualized_volatility": 0.1452802763108473,
-              "sharpe_rf0": -6.705937493274543,
-              "max_drawdown": -0.9792631594228429,
+              "total_return": -0.9787669368888923,
+              "annualized_return_arithmetic": -0.9770670439208925,
+              "annualized_volatility": 0.1448334462334095,
+              "sharpe_rf0": -6.746142340259437,
+              "max_drawdown": -0.9792631594228428,
               "exposure": 1.0,
               "turnover_total": 1962.0,
               "turnover_per_day": 2.0,
@@ -349,39 +349,39 @@
               "n_days": 981
             },
             "benchmark_sign_long_cash_open_to_close": {
-              "total_return": -0.8452814426965136,
-              "annualized_return_arithmetic": -0.473375765082959,
-              "annualized_volatility": 0.10505231442382743,
-              "sharpe_rf0": -4.506095536107392,
+              "total_return": -0.8431874915431439,
+              "annualized_return_arithmetic": -0.46989915750273553,
+              "annualized_volatility": 0.1053381019536751,
+              "sharpe_rf0": -4.460865999934048,
               "max_drawdown": -0.8452814426965136,
-              "exposure": 0.5535168195718655,
-              "turnover_total": 1086.0,
-              "turnover_per_day": 1.107033639143731,
-              "position_changes": 543,
-              "active_win_rate": 0.289134438305709,
+              "exposure": 0.5545361875637105,
+              "turnover_total": 1088.0,
+              "turnover_per_day": 1.109072375127421,
+              "position_changes": 544,
+              "active_win_rate": 0.29044117647058826,
               "n_days": 981
             }
           },
           "30": {
             "cost_bps_per_turnover_unit": 30.0,
             "model_long_cash_open_to_close": {
-              "total_return": -0.9480014817289978,
-              "annualized_return_arithmetic": -0.7524681732050201,
-              "annualized_volatility": 0.10795225385831182,
-              "sharpe_rf0": -6.9703794623189665,
-              "max_drawdown": -0.9482203902042454,
-              "exposure": 0.5565749235474006,
-              "turnover_total": 1092.0,
-              "turnover_per_day": 1.1131498470948011,
-              "position_changes": 546,
-              "active_win_rate": 0.21794871794871795,
+              "total_return": -0.9474017341132837,
+              "annualized_return_arithmetic": -0.7495053270926865,
+              "annualized_volatility": 0.10819230321323292,
+              "sharpe_rf0": -6.927529083242725,
+              "max_drawdown": -0.9482203902042453,
+              "exposure": 0.5575942915392457,
+              "turnover_total": 1094.0,
+              "turnover_per_day": 1.1151885830784913,
+              "position_changes": 547,
+              "active_win_rate": 0.21937842778793418,
               "n_days": 981
             },
             "always_long_open_to_close": {
-              "total_return": -0.9970120251439076,
-              "annualized_return_arithmetic": -1.4782404519461962,
-              "annualized_volatility": 0.1452802763108473,
-              "sharpe_rf0": -10.175093890813477,
+              "total_return": -0.9970441787214664,
+              "annualized_return_arithmetic": -1.4810670439208924,
+              "annualized_volatility": 0.14483344623340946,
+              "sharpe_rf0": -10.226001537890957,
               "max_drawdown": -0.9970901840612372,
               "exposure": 1.0,
               "turnover_total": 1962.0,
@@ -391,26 +391,26 @@
               "n_days": 981
             },
             "benchmark_sign_long_cash_open_to_close": {
-              "total_return": -0.9480265397498556,
-              "annualized_return_arithmetic": -0.752348242147179,
-              "annualized_volatility": 0.11014370585563432,
-              "sharpe_rf0": -6.830605855347595,
+              "total_return": -0.9474270811517669,
+              "annualized_return_arithmetic": -0.7493853960348456,
+              "annualized_volatility": 0.1103789766128156,
+              "sharpe_rf0": -6.789204058880882,
               "max_drawdown": -0.9480265397498556,
-              "exposure": 0.5535168195718655,
-              "turnover_total": 1086.0,
-              "turnover_per_day": 1.107033639143731,
-              "position_changes": 543,
-              "active_win_rate": 0.22467771639042358,
+              "exposure": 0.5545361875637105,
+              "turnover_total": 1088.0,
+              "turnover_per_day": 1.109072375127421,
+              "position_changes": 544,
+              "active_win_rate": 0.2261029411764706,
               "n_days": 981
             }
           }
         },
         "buy_and_hold_close_to_close": {
-          "total_return": 2.2955429241465697,
-          "annualized_return_arithmetic": 0.3402662112977477,
-          "annualized_volatility": 0.25994777465663693,
-          "sharpe_rf0": 1.3089791276236267,
-          "max_drawdown": -0.27510732233268487,
+          "total_return": 2.426983404460407,
+          "annualized_return_arithmetic": 0.35069253527220273,
+          "annualized_volatility": 0.2614119840087778,
+          "sharpe_rf0": 1.3415319752916417,
+          "max_drawdown": -0.27510732233268465,
           "exposure": 1.0,
           "turnover_total": 0.0,
           "turnover_per_day": 0.0,
@@ -423,90 +423,90 @@
     },
     "2d": {
       "direction": "UP",
-      "up_probability": 0.715877,
-      "down_probability": 0.284123,
+      "up_probability": 0.597122,
+      "down_probability": 0.402878,
       "backtest": {
-        "accuracy": 0.5720122574055159,
+        "accuracy": 0.5730337078651685,
         "accuracy_wilson_95ci": {
-          "lower": 0.5407963264250615,
-          "upper": 0.6026652651936835,
+          "lower": 0.5418231090677051,
+          "upper": 0.6036733987442134,
           "n": 979,
           "method": "Wilson 95%; naive, ignores time dependence and model selection"
         },
-        "balanced_accuracy": 0.5632710438422187,
-        "up_recall": 0.6403669724770642,
-        "brier_score": 0.24612905068553614,
+        "balanced_accuracy": 0.5641617812518506,
+        "up_recall": 0.6410256410256411,
+        "brier_score": 0.24578966642422642,
         "calibration": {
           "n": 979,
-          "base_rate": 0.5566905005107252,
-          "brier_score": 0.24612905068553614,
-          "climatology_brier_score": 0.24678618715184353,
-          "brier_skill_score": 0.002662776526885069,
-          "log_loss": 0.6863827509326035,
-          "expected_calibration_error": 0.06162988208070826,
+          "base_rate": 0.557711950970378,
+          "brier_score": 0.24578966642422642,
+          "climatology_brier_score": 0.24666933071519268,
+          "brier_skill_score": 0.0035661680696815745,
+          "log_loss": 0.6856779186992644,
+          "expected_calibration_error": 0.060597787987481534,
           "bins": [
             {
               "lower": 0.2,
               "upper": 0.3,
               "n": 17,
-              "mean_probability": 0.26548152113216616,
+              "mean_probability": 0.26550611973715865,
               "observed_rate": 0.4117647058823529
             },
             {
               "lower": 0.3,
               "upper": 0.4,
               "n": 134,
-              "mean_probability": 0.36090341805424275,
+              "mean_probability": 0.36090222306826547,
               "observed_rate": 0.44029850746268656
             },
             {
               "lower": 0.4,
               "upper": 0.5,
               "n": 256,
-              "mean_probability": 0.45698912543652237,
+              "mean_probability": 0.456997849599584,
               "observed_rate": 0.5078125
             },
             {
               "lower": 0.5,
               "upper": 0.6,
               "n": 303,
-              "mean_probability": 0.5509935161367441,
+              "mean_probability": 0.5510026722860346,
               "observed_rate": 0.6072607260726073
             },
             {
               "lower": 0.6,
               "upper": 0.7,
               "n": 186,
-              "mean_probability": 0.6425770547296111,
-              "observed_rate": 0.6129032258064516
+              "mean_probability": 0.6425535538138185,
+              "observed_rate": 0.6182795698924731
             },
             {
               "lower": 0.7,
               "upper": 0.8,
               "n": 70,
-              "mean_probability": 0.7371065582107095,
+              "mean_probability": 0.7370984779598941,
               "observed_rate": 0.6285714285714286
             },
             {
               "lower": 0.8,
               "upper": 0.9,
               "n": 12,
-              "mean_probability": 0.8292906348259471,
+              "mean_probability": 0.8292677553928135,
               "observed_rate": 0.5
             },
             {
               "lower": 0.9,
               "upper": 1.0,
               "n": 1,
-              "mean_probability": 0.9181289356567716,
+              "mean_probability": 0.9180719646909213,
               "observed_rate": 1.0
             }
           ]
         },
         "evidence_grade": "moderate",
-        "majority_baseline_accuracy": 0.5566905005107252,
-        "accuracy_lift_vs_baseline": 0.01532175689479065,
-        "base_rate": 0.5566905005107252,
+        "majority_baseline_accuracy": 0.557711950970378,
+        "accuracy_lift_vs_baseline": 0.01532175689479054,
+        "base_rate": 0.557711950970378,
         "n_test": 979,
         "date_start": "2022-11-29",
         "date_end": "2026-12-15",
@@ -517,8 +517,8 @@
     },
     "3d": {
       "direction": "UP",
-      "up_probability": 0.583801,
-      "down_probability": 0.416199,
+      "up_probability": 0.540004,
+      "down_probability": 0.459996,
       "backtest": {
         "accuracy": 0.5465711361310133,
         "accuracy_wilson_95ci": {
@@ -529,63 +529,63 @@
         },
         "balanced_accuracy": 0.521602478403949,
         "up_recall": 0.6898395721925134,
-        "brier_score": 0.25207153024112616,
+        "brier_score": 0.2520684417628196,
         "calibration": {
           "n": 977,
           "base_rate": 0.5742067553735927,
-          "brier_score": 0.25207153024112616,
+          "brier_score": 0.2520684417628196,
           "climatology_brier_score": 0.2444933574569238,
-          "brier_skill_score": -0.030995413793757365,
-          "log_loss": 0.6985275937072227,
-          "expected_calibration_error": 0.07724694251056287,
+          "brier_skill_score": -0.030982781637453938,
+          "log_loss": 0.6985209486243258,
+          "expected_calibration_error": 0.07641867421662231,
           "bins": [
             {
               "lower": 0.1,
               "upper": 0.2,
               "n": 4,
-              "mean_probability": 0.17684502938182714,
+              "mean_probability": 0.17683580566753956,
               "observed_rate": 0.5
             },
             {
               "lower": 0.2,
               "upper": 0.3,
               "n": 37,
-              "mean_probability": 0.2587565935043445,
+              "mean_probability": 0.25876819260775397,
               "observed_rate": 0.4594594594594595
             },
             {
               "lower": 0.3,
               "upper": 0.4,
-              "n": 99,
-              "mean_probability": 0.3564014434746931,
-              "observed_rate": 0.494949494949495
+              "n": 98,
+              "mean_probability": 0.35596058594038776,
+              "observed_rate": 0.4897959183673469
             },
             {
               "lower": 0.4,
               "upper": 0.5,
-              "n": 181,
-              "mean_probability": 0.45556231769098376,
-              "observed_rate": 0.585635359116022
+              "n": 182,
+              "mean_probability": 0.45525754940078494,
+              "observed_rate": 0.5879120879120879
             },
             {
               "lower": 0.5,
               "upper": 0.6,
-              "n": 405,
-              "mean_probability": 0.5530026732221531,
-              "observed_rate": 0.5925925925925926
+              "n": 404,
+              "mean_probability": 0.5528873963864804,
+              "observed_rate": 0.5915841584158416
             },
             {
               "lower": 0.6,
               "upper": 0.7,
-              "n": 236,
-              "mean_probability": 0.6335605662010528,
-              "observed_rate": 0.5805084745762712
+              "n": 237,
+              "mean_probability": 0.6333905180380549,
+              "observed_rate": 0.5822784810126582
             },
             {
               "lower": 0.7,
               "upper": 0.8,
               "n": 15,
-              "mean_probability": 0.729196556506281,
+              "mean_probability": 0.7291185224678001,
               "observed_rate": 0.6666666666666666
             }
           ]
@@ -605,107 +605,107 @@
   },
   "opening_gap_forecast": {
     "direction": "UP",
-    "up_probability": 0.914113,
-    "down_probability": 0.085887,
+    "up_probability": 0.884722,
+    "down_probability": 0.115278,
     "backtest": {
-      "accuracy": 0.7930682976554536,
+      "accuracy": 0.7879714576962283,
       "accuracy_wilson_95ci": {
-        "lower": 0.7665985778352012,
-        "upper": 0.8172517412335712,
+        "lower": 0.7612954677292617,
+        "upper": 0.8124009327470104,
         "n": 981,
         "method": "Wilson 95%; naive, ignores time dependence and model selection"
       },
-      "balanced_accuracy": 0.7846529628219769,
-      "up_recall": 0.8486486486486486,
-      "brier_score": 0.14111147028836493,
+      "balanced_accuracy": 0.780170011148272,
+      "up_recall": 0.842391304347826,
+      "brier_score": 0.14440433233483443,
       "calibration": {
         "n": 981,
-        "base_rate": 0.5657492354740061,
-        "brier_score": 0.14111147028836493,
-        "climatology_brier_score": 0.24567703803458366,
-        "brier_skill_score": 0.4256220629438684,
-        "log_loss": 0.43899530180262636,
-        "expected_calibration_error": 0.029265092758531747,
+        "base_rate": 0.5626911314984709,
+        "brier_score": 0.14440433233483443,
+        "climatology_brier_score": 0.24606982203144143,
+        "brier_skill_score": 0.41315708223504444,
+        "log_loss": 0.44697170546973414,
+        "expected_calibration_error": 0.028584329767105263,
         "bins": [
           {
             "lower": 0.0,
             "upper": 0.1,
-            "n": 87,
-            "mean_probability": 0.0693657704013351,
-            "observed_rate": 0.011494252873563218
+            "n": 75,
+            "mean_probability": 0.07421017251775565,
+            "observed_rate": 0.02666666666666667
           },
           {
             "lower": 0.1,
             "upper": 0.2,
-            "n": 115,
-            "mean_probability": 0.14275688428438796,
-            "observed_rate": 0.12173913043478261
+            "n": 112,
+            "mean_probability": 0.14884005791247892,
+            "observed_rate": 0.09821428571428571
           },
           {
             "lower": 0.2,
             "upper": 0.3,
-            "n": 71,
-            "mean_probability": 0.24246739761159636,
-            "observed_rate": 0.22535211267605634
+            "n": 76,
+            "mean_probability": 0.24408951506335508,
+            "observed_rate": 0.21052631578947367
           },
           {
             "lower": 0.3,
             "upper": 0.4,
-            "n": 53,
-            "mean_probability": 0.35259186392248354,
-            "observed_rate": 0.32075471698113206
+            "n": 63,
+            "mean_probability": 0.3454466527779938,
+            "observed_rate": 0.3968253968253968
           },
           {
             "lower": 0.4,
             "upper": 0.5,
-            "n": 65,
-            "mean_probability": 0.4590343940137111,
-            "observed_rate": 0.5538461538461539
+            "n": 69,
+            "mean_probability": 0.4534701758067411,
+            "observed_rate": 0.4782608695652174
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "n": 58,
-            "mean_probability": 0.5496235625201717,
-            "observed_rate": 0.5517241379310345
+            "n": 57,
+            "mean_probability": 0.5513426693255469,
+            "observed_rate": 0.5263157894736842
           },
           {
             "lower": 0.6,
             "upper": 0.7,
-            "n": 95,
-            "mean_probability": 0.6559977685146904,
-            "observed_rate": 0.6631578947368421
+            "n": 80,
+            "mean_probability": 0.6524449829844782,
+            "observed_rate": 0.6375
           },
           {
             "lower": 0.7,
             "upper": 0.8,
-            "n": 100,
-            "mean_probability": 0.748285859095444,
-            "observed_rate": 0.7
+            "n": 107,
+            "mean_probability": 0.7492321849408002,
+            "observed_rate": 0.7009345794392523
           },
           {
             "lower": 0.8,
             "upper": 0.9,
-            "n": 179,
-            "mean_probability": 0.8537779485268259,
-            "observed_rate": 0.8770949720670391
+            "n": 167,
+            "mean_probability": 0.8569884402913058,
+            "observed_rate": 0.8562874251497006
           },
           {
             "lower": 0.9,
             "upper": 1.0,
-            "n": 158,
-            "mean_probability": 0.9279272444120373,
-            "observed_rate": 0.9430379746835443
+            "n": 175,
+            "mean_probability": 0.9291422166872196,
+            "observed_rate": 0.9485714285714286
           }
         ]
       },
       "evidence_grade": "moderate",
-      "majority_baseline_accuracy": 0.5657492354740061,
-      "accuracy_lift_vs_baseline": 0.22731906218144748,
-      "base_rate": 0.5657492354740061,
+      "majority_baseline_accuracy": 0.5626911314984709,
+      "accuracy_lift_vs_baseline": 0.2252803261977574,
+      "base_rate": 0.5626911314984709,
       "n_test": 981,
       "date_start": "2022-11-28",
-      "date_end": "2026-12-16",
+      "date_end": "2026-12-17",
       "model_name": "Random Forest"
     },
     "model_name": "Random Forest",
@@ -713,8 +713,8 @@
   },
   "tradable_open_to_close_forecast": {
     "direction": "DOWN",
-    "up_probability": 0.456863,
-    "down_probability": 0.543137,
+    "up_probability": 0.457932,
+    "down_probability": 0.542068,
     "backtest": {
       "accuracy": 0.48827726809378186,
       "accuracy_wilson_95ci": {
@@ -723,38 +723,38 @@
         "n": 981,
         "method": "Wilson 95%; naive, ignores time dependence and model selection"
       },
-      "balanced_accuracy": 0.4816959974692817,
-      "up_recall": 0.3072033898305085,
-      "brier_score": 0.25103909651544204,
+      "balanced_accuracy": 0.4816189937065033,
+      "up_recall": 0.3050847457627119,
+      "brier_score": 0.25106269285484567,
       "calibration": {
         "n": 981,
         "base_rate": 0.48114169215086644,
-        "brier_score": 0.25103909651544204,
+        "brier_score": 0.25106269285484567,
         "climatology_brier_score": 0.24964436422506722,
-        "brier_skill_score": -0.005586876734446911,
-        "log_loss": 0.6952309609395566,
-        "expected_calibration_error": 0.030811173528193528,
+        "brier_skill_score": -0.005681396550573536,
+        "log_loss": 0.6952782721260801,
+        "expected_calibration_error": 0.030836782374262003,
         "bins": [
           {
             "lower": 0.3,
             "upper": 0.4,
             "n": 1,
-            "mean_probability": 0.39262511437912667,
+            "mean_probability": 0.3927551097642857,
             "observed_rate": 1.0
           },
           {
             "lower": 0.4,
             "upper": 0.5,
-            "n": 660,
-            "mean_probability": 0.4781673844089671,
-            "observed_rate": 0.49393939393939396
+            "n": 662,
+            "mean_probability": 0.4781947375235755,
+            "observed_rate": 0.49395770392749244
           },
           {
             "lower": 0.5,
             "upper": 0.6,
-            "n": 320,
-            "mean_probability": 0.5131526876732977,
-            "observed_rate": 0.453125
+            "n": 318,
+            "mean_probability": 0.5132344492437808,
+            "observed_rate": 0.4528301886792453
           }
         ]
       },
@@ -764,38 +764,38 @@
       "base_rate": 0.48114169215086644,
       "n_test": 981,
       "date_start": "2022-11-28",
-      "date_end": "2026-12-16",
+      "date_end": "2026-12-17",
       "model_name": "Random Forest"
     },
     "tradable_evaluation": {
       "status": "ok",
       "definition": "Pre-open signal; enter at that session's open and exit at its close. Long/cash only. Cost is charged per turnover unit, so a one-day open-to-close round trip is 2 units. Close-to-close and opening-gap accuracy are not tradable returns.",
       "date_start": "2022-11-28",
-      "date_end": "2026-12-16",
+      "date_end": "2026-12-17",
       "n_days": 981,
       "open_to_close_up_rate": 0.48114169215086644,
       "cost_sensitivity": {
         "0": {
           "cost_bps_per_turnover_unit": 0.0,
           "model_long_cash_open_to_close": {
-            "total_return": -0.16669969839534626,
-            "annualized_return_arithmetic": -0.04340247551651614,
-            "annualized_volatility": 0.0827201134006497,
-            "sharpe_rf0": -0.5246907158637338,
-            "max_drawdown": -0.23876950485030124,
-            "exposure": 0.32619775739041795,
-            "turnover_total": 640.0,
-            "turnover_per_day": 0.6523955147808359,
-            "position_changes": 320,
-            "active_win_rate": 0.453125,
+            "total_return": -0.18578056829462786,
+            "annualized_return_arithmetic": -0.049362413553412636,
+            "annualized_volatility": 0.0825893481004329,
+            "sharpe_rf0": -0.5976849883036417,
+            "max_drawdown": -0.25241476334628055,
+            "exposure": 0.3241590214067278,
+            "turnover_total": 636.0,
+            "turnover_per_day": 0.6483180428134556,
+            "position_changes": 318,
+            "active_win_rate": 0.4528301886792453,
             "n_days": 981
           },
           "always_long_open_to_close": {
-            "total_return": 0.09447537044639831,
-            "annualized_return_arithmetic": 0.033759548053803906,
-            "annualized_volatility": 0.1452802763108473,
-            "sharpe_rf0": 0.23237530180332716,
-            "max_drawdown": -0.2781588803471461,
+            "total_return": 0.08276643344441914,
+            "annualized_return_arithmetic": 0.03093295607910782,
+            "annualized_volatility": 0.1448334462334095,
+            "sharpe_rf0": 0.21357605500360144,
+            "max_drawdown": -0.2781588803471464,
             "exposure": 1.0,
             "turnover_total": 1962.0,
             "turnover_per_day": 2.0,
@@ -804,40 +804,40 @@
             "n_days": 981
           },
           "benchmark_sign_long_cash_open_to_close": {
-            "total_return": 0.3621280845132058,
-            "annualized_return_arithmetic": 0.08456918904548145,
-            "annualized_volatility": 0.10169020516148386,
-            "sharpe_rf0": 0.8316355435726158,
+            "total_return": 0.3860115520584033,
+            "annualized_return_arithmetic": 0.08907331956148472,
+            "annualized_volatility": 0.10206295498176446,
+            "sharpe_rf0": 0.8727291854071775,
             "max_drawdown": -0.17946262443064132,
-            "exposure": 0.5535168195718655,
-            "turnover_total": 1086.0,
-            "turnover_per_day": 1.107033639143731,
-            "position_changes": 543,
-            "active_win_rate": 0.48987108655616945,
+            "exposure": 0.5545361875637105,
+            "turnover_total": 1088.0,
+            "turnover_per_day": 1.109072375127421,
+            "position_changes": 544,
+            "active_win_rate": 0.49080882352941174,
             "n_days": 981
           }
         },
         "5": {
           "cost_bps_per_turnover_unit": 5.0,
           "model_long_cash_open_to_close": {
-            "total_return": -0.3951152658138938,
-            "annualized_return_arithmetic": -0.1256043103789015,
-            "annualized_volatility": 0.08340629780504448,
-            "sharpe_rf0": -1.505933169129404,
-            "max_drawdown": -0.4155119126950727,
-            "exposure": 0.32619775739041795,
-            "turnover_total": 640.0,
-            "turnover_per_day": 0.6523955147808359,
-            "position_changes": 320,
-            "active_win_rate": 0.396875,
+            "total_return": -0.40779575373705035,
+            "annualized_return_arithmetic": -0.1310504869479081,
+            "annualized_volatility": 0.08332499786791187,
+            "sharpe_rf0": -1.5727631599301264,
+            "max_drawdown": -0.42776481595650406,
+            "exposure": 0.3241590214067278,
+            "turnover_total": 636.0,
+            "turnover_per_day": 0.6483180428134556,
+            "position_changes": 318,
+            "active_win_rate": 0.39308176100628933,
             "n_days": 981
           },
           "always_long_open_to_close": {
-            "total_return": -0.5898230653986745,
-            "annualized_return_arithmetic": -0.21824045194619626,
-            "annualized_volatility": 0.1452802763108473,
-            "sharpe_rf0": -1.5022028969661412,
-            "max_drawdown": -0.6083914646064894,
+            "total_return": -0.5942154985605824,
+            "annualized_return_arithmetic": -0.22106704392089235,
+            "annualized_volatility": 0.1448334462334095,
+            "sharpe_rf0": -1.526353543812159,
+            "max_drawdown": -0.6083914646064876,
             "exposure": 1.0,
             "turnover_total": 1962.0,
             "turnover_per_day": 2.0,
@@ -846,40 +846,40 @@
             "n_days": 981
           },
           "benchmark_sign_long_cash_open_to_close": {
-            "total_return": -0.20858618642824467,
-            "annualized_return_arithmetic": -0.05491704948662872,
-            "annualized_volatility": 0.10162502218862728,
-            "sharpe_rf0": -0.5403890528525209,
-            "max_drawdown": -0.2824838578032779,
-            "exposure": 0.5535168195718655,
-            "turnover_total": 1086.0,
-            "turnover_per_day": 1.107033639143731,
-            "position_changes": 543,
-            "active_win_rate": 0.44935543278084716,
+            "total_return": -0.19550100056946096,
+            "annualized_return_arithmetic": -0.05066979970457042,
+            "annualized_volatility": 0.10197902698464381,
+            "sharpe_rf0": -0.49686490646944853,
+            "max_drawdown": -0.28248385780327734,
+            "exposure": 0.5545361875637105,
+            "turnover_total": 1088.0,
+            "turnover_per_day": 1.109072375127421,
+            "position_changes": 544,
+            "active_win_rate": 0.45036764705882354,
             "n_days": 981
           }
         },
         "10": {
           "cost_bps_per_turnover_unit": 10.0,
           "model_long_cash_open_to_close": {
-            "total_return": -0.5610608947241176,
-            "annualized_return_arithmetic": -0.20780614524128685,
-            "annualized_volatility": 0.08474368686640957,
-            "sharpe_rf0": -2.452172579756574,
-            "max_drawdown": -0.574175587425058,
-            "exposure": 0.32619775739041795,
-            "turnover_total": 640.0,
-            "turnover_per_day": 0.6523955147808359,
-            "position_changes": 320,
-            "active_win_rate": 0.334375,
+            "total_return": -0.5694109450405211,
+            "annualized_return_arithmetic": -0.21273856034240352,
+            "annualized_volatility": 0.08470914404203315,
+            "sharpe_rf0": -2.5114001888254407,
+            "max_drawdown": -0.5822761536043211,
+            "exposure": 0.3241590214067278,
+            "turnover_total": 636.0,
+            "turnover_per_day": 0.6483180428134556,
+            "position_changes": 318,
+            "active_win_rate": 0.330188679245283,
             "n_days": 981
           },
           "always_long_open_to_close": {
-            "total_return": -0.8464288673172534,
-            "annualized_return_arithmetic": -0.4702404519461963,
-            "annualized_volatility": 0.1452802763108473,
-            "sharpe_rf0": -3.2367810957356085,
-            "max_drawdown": -0.8527997236024916,
+            "total_return": -0.8480750058291546,
+            "annualized_return_arithmetic": -0.4730670439208923,
+            "annualized_volatility": 0.1448334462334095,
+            "sharpe_rf0": -3.266283142627918,
+            "max_drawdown": -0.852799723602491,
             "exposure": 1.0,
             "turnover_total": 1962.0,
             "turnover_per_day": 2.0,
@@ -888,40 +888,40 @@
             "n_days": 981
           },
           "benchmark_sign_long_cash_open_to_close": {
-            "total_return": -0.5404283343850755,
-            "annualized_return_arithmetic": -0.19440328801873877,
-            "annualized_volatility": 0.1021717967992803,
-            "sharpe_rf0": -1.902709887745736,
-            "max_drawdown": -0.5419054719850582,
-            "exposure": 0.5535168195718655,
-            "turnover_total": 1086.0,
-            "turnover_per_day": 1.107033639143731,
-            "position_changes": 543,
-            "active_win_rate": 0.3867403314917127,
+            "total_return": -0.53328937724455,
+            "annualized_return_arithmetic": -0.19041291897062543,
+            "annualized_volatility": 0.10250475675324495,
+            "sharpe_rf0": -1.857600808019064,
+            "max_drawdown": -0.5419054719850576,
+            "exposure": 0.5545361875637105,
+            "turnover_total": 1088.0,
+            "turnover_per_day": 1.109072375127421,
+            "position_changes": 544,
+            "active_win_rate": 0.38786764705882354,
             "n_days": 981
           }
         },
         "20": {
           "cost_bps_per_turnover_unit": 20.0,
           "model_long_cash_open_to_close": {
-            "total_return": -0.7690871250398824,
-            "annualized_return_arithmetic": -0.37220981496605743,
-            "annualized_volatility": 0.08924080993005036,
-            "sharpe_rf0": -4.170847566912568,
-            "max_drawdown": -0.7741989009915923,
-            "exposure": 0.32619775739041795,
-            "turnover_total": 640.0,
-            "turnover_per_day": 0.6523955147808359,
-            "position_changes": 320,
-            "active_win_rate": 0.2375,
+            "total_return": -0.7725797896163339,
+            "annualized_return_arithmetic": -0.37611470713139433,
+            "annualized_volatility": 0.0892882613083424,
+            "sharpe_rf0": -4.212364555207809,
+            "max_drawdown": -0.7776142475805023,
+            "exposure": 0.3241590214067278,
+            "turnover_total": 636.0,
+            "turnover_per_day": 0.6483180428134556,
+            "position_changes": 318,
+            "active_win_rate": 0.23270440251572327,
             "n_days": 981
           },
           "always_long_open_to_close": {
-            "total_return": -0.9785364183045632,
-            "annualized_return_arithmetic": -0.9742404519461964,
-            "annualized_volatility": 0.1452802763108473,
-            "sharpe_rf0": -6.705937493274543,
-            "max_drawdown": -0.9792631594228429,
+            "total_return": -0.9787669368888923,
+            "annualized_return_arithmetic": -0.9770670439208925,
+            "annualized_volatility": 0.1448334462334095,
+            "sharpe_rf0": -6.746142340259437,
+            "max_drawdown": -0.9792631594228428,
             "exposure": 1.0,
             "turnover_total": 1962.0,
             "turnover_per_day": 2.0,
@@ -930,39 +930,39 @@
             "n_days": 981
           },
           "benchmark_sign_long_cash_open_to_close": {
-            "total_return": -0.8452814426965136,
-            "annualized_return_arithmetic": -0.473375765082959,
-            "annualized_volatility": 0.10505231442382743,
-            "sharpe_rf0": -4.506095536107392,
+            "total_return": -0.8431874915431439,
+            "annualized_return_arithmetic": -0.46989915750273553,
+            "annualized_volatility": 0.1053381019536751,
+            "sharpe_rf0": -4.460865999934048,
             "max_drawdown": -0.8452814426965136,
-            "exposure": 0.5535168195718655,
-            "turnover_total": 1086.0,
-            "turnover_per_day": 1.107033639143731,
-            "position_changes": 543,
-            "active_win_rate": 0.289134438305709,
+            "exposure": 0.5545361875637105,
+            "turnover_total": 1088.0,
+            "turnover_per_day": 1.109072375127421,
+            "position_changes": 544,
+            "active_win_rate": 0.29044117647058826,
             "n_days": 981
           }
         },
         "30": {
           "cost_bps_per_turnover_unit": 30.0,
           "model_long_cash_open_to_close": {
-            "total_return": -0.8786804156312522,
-            "annualized_return_arithmetic": -0.5366134846908279,
-            "annualized_volatility": 0.09586399866891758,
-            "sharpe_rf0": -5.5976538861487795,
-            "max_drawdown": -0.8804175877852789,
-            "exposure": 0.32619775739041795,
-            "turnover_total": 640.0,
-            "turnover_per_day": 0.6523955147808359,
-            "position_changes": 320,
-            "active_win_rate": 0.190625,
+            "total_return": -0.8800397286229733,
+            "annualized_return_arithmetic": -0.5394908539203851,
+            "annualized_volatility": 0.0959753301065082,
+            "sharpe_rf0": -5.6211409048730285,
+            "max_drawdown": -0.8817574368075995,
+            "exposure": 0.3241590214067278,
+            "turnover_total": 636.0,
+            "turnover_per_day": 0.6483180428134556,
+            "position_changes": 318,
+            "active_win_rate": 0.18867924528301888,
             "n_days": 981
           },
           "always_long_open_to_close": {
-            "total_return": -0.9970120251439076,
-            "annualized_return_arithmetic": -1.4782404519461962,
-            "annualized_volatility": 0.1452802763108473,
-            "sharpe_rf0": -10.175093890813477,
+            "total_return": -0.9970441787214664,
+            "annualized_return_arithmetic": -1.4810670439208924,
+            "annualized_volatility": 0.14483344623340946,
+            "sharpe_rf0": -10.226001537890957,
             "max_drawdown": -0.9970901840612372,
             "exposure": 1.0,
             "turnover_total": 1962.0,
@@ -972,26 +972,26 @@
             "n_days": 981
           },
           "benchmark_sign_long_cash_open_to_close": {
-            "total_return": -0.9480265397498556,
-            "annualized_return_arithmetic": -0.752348242147179,
-            "annualized_volatility": 0.11014370585563432,
-            "sharpe_rf0": -6.830605855347595,
+            "total_return": -0.9474270811517669,
+            "annualized_return_arithmetic": -0.7493853960348456,
+            "annualized_volatility": 0.1103789766128156,
+            "sharpe_rf0": -6.789204058880882,
             "max_drawdown": -0.9480265397498556,
-            "exposure": 0.5535168195718655,
-            "turnover_total": 1086.0,
-            "turnover_per_day": 1.107033639143731,
-            "position_changes": 543,
-            "active_win_rate": 0.22467771639042358,
+            "exposure": 0.5545361875637105,
+            "turnover_total": 1088.0,
+            "turnover_per_day": 1.109072375127421,
+            "position_changes": 544,
+            "active_win_rate": 0.2261029411764706,
             "n_days": 981
           }
         }
       },
       "buy_and_hold_close_to_close": {
-        "total_return": 2.2955429241465697,
-        "annualized_return_arithmetic": 0.3402662112977477,
-        "annualized_volatility": 0.25994777465663693,
-        "sharpe_rf0": 1.3089791276236267,
-        "max_drawdown": -0.27510732233268487,
+        "total_return": 2.426983404460407,
+        "annualized_return_arithmetic": 0.35069253527220273,
+        "annualized_volatility": 0.2614119840087778,
+        "sharpe_rf0": 1.3415319752916417,
+        "max_drawdown": -0.27510732233268465,
         "exposure": 1.0,
         "turnover_total": 0.0,
         "turnover_per_day": 0.0,
@@ -1008,31 +1008,31 @@
     "status": "ok",
     "definition": "Pre-open signal; enter at that session's open and exit at its close. Long/cash only. Cost is charged per turnover unit, so a one-day open-to-close round trip is 2 units. Close-to-close and opening-gap accuracy are not tradable returns.",
     "date_start": "2022-11-28",
-    "date_end": "2026-12-16",
+    "date_end": "2026-12-17",
     "n_days": 981,
     "open_to_close_up_rate": 0.48114169215086644,
     "cost_sensitivity": {
       "0": {
         "cost_bps_per_turnover_unit": 0.0,
         "model_long_cash_open_to_close": {
-          "total_return": 0.38745043807589363,
-          "annualized_return_arithmetic": 0.08907311119864948,
-          "annualized_volatility": 0.09943285201680015,
-          "sharpe_rf0": 0.8958116899191397,
+          "total_return": 0.4117779061643283,
+          "annualized_return_arithmetic": 0.0935772417146529,
+          "annualized_volatility": 0.09981322481376155,
+          "sharpe_rf0": 0.9375234783692824,
           "max_drawdown": -0.14908027951741587,
-          "exposure": 0.5565749235474006,
-          "turnover_total": 1092.0,
-          "turnover_per_day": 1.1131498470948011,
-          "position_changes": 546,
-          "active_win_rate": 0.4835164835164835,
+          "exposure": 0.5575942915392457,
+          "turnover_total": 1094.0,
+          "turnover_per_day": 1.1151885830784913,
+          "position_changes": 547,
+          "active_win_rate": 0.4844606946983547,
           "n_days": 981
         },
         "always_long_open_to_close": {
-          "total_return": 0.09447537044639831,
-          "annualized_return_arithmetic": 0.033759548053803906,
-          "annualized_volatility": 0.1452802763108473,
-          "sharpe_rf0": 0.23237530180332716,
-          "max_drawdown": -0.2781588803471461,
+          "total_return": 0.08276643344441914,
+          "annualized_return_arithmetic": 0.03093295607910782,
+          "annualized_volatility": 0.1448334462334095,
+          "sharpe_rf0": 0.21357605500360144,
+          "max_drawdown": -0.2781588803471464,
           "exposure": 1.0,
           "turnover_total": 1962.0,
           "turnover_per_day": 2.0,
@@ -1041,40 +1041,40 @@
           "n_days": 981
         },
         "benchmark_sign_long_cash_open_to_close": {
-          "total_return": 0.3621280845132058,
-          "annualized_return_arithmetic": 0.08456918904548145,
-          "annualized_volatility": 0.10169020516148386,
-          "sharpe_rf0": 0.8316355435726158,
+          "total_return": 0.3860115520584033,
+          "annualized_return_arithmetic": 0.08907331956148472,
+          "annualized_volatility": 0.10206295498176446,
+          "sharpe_rf0": 0.8727291854071775,
           "max_drawdown": -0.17946262443064132,
-          "exposure": 0.5535168195718655,
-          "turnover_total": 1086.0,
-          "turnover_per_day": 1.107033639143731,
-          "position_changes": 543,
-          "active_win_rate": 0.48987108655616945,
+          "exposure": 0.5545361875637105,
+          "turnover_total": 1088.0,
+          "turnover_per_day": 1.109072375127421,
+          "position_changes": 544,
+          "active_win_rate": 0.49080882352941174,
           "n_days": 981
         }
       },
       "5": {
         "cost_bps_per_turnover_unit": 5.0,
         "model_long_cash_open_to_close": {
-          "total_return": -0.196273996099824,
-          "annualized_return_arithmetic": -0.051183769535295555,
-          "annualized_volatility": 0.09934824523869343,
-          "sharpe_rf0": -0.5151955065972406,
-          "max_drawdown": -0.2569152461648173,
-          "exposure": 0.5565749235474006,
-          "turnover_total": 1092.0,
-          "turnover_per_day": 1.1131498470948011,
-          "position_changes": 546,
-          "active_win_rate": 0.4413919413919414,
+          "total_return": -0.18298524126610816,
+          "annualized_return_arithmetic": -0.04693651975323708,
+          "annualized_volatility": 0.09970970198959514,
+          "sharpe_rf0": -0.4707317223567169,
+          "max_drawdown": -0.256915246164817,
+          "exposure": 0.5575942915392457,
+          "turnover_total": 1094.0,
+          "turnover_per_day": 1.1151885830784913,
+          "position_changes": 547,
+          "active_win_rate": 0.4424131627056673,
           "n_days": 981
         },
         "always_long_open_to_close": {
-          "total_return": -0.5898230653986745,
-          "annualized_return_arithmetic": -0.21824045194619626,
-          "annualized_volatility": 0.1452802763108473,
-          "sharpe_rf0": -1.5022028969661412,
-          "max_drawdown": -0.6083914646064894,
+          "total_return": -0.5942154985605824,
+          "annualized_return_arithmetic": -0.22106704392089235,
+          "annualized_volatility": 0.1448334462334095,
+          "sharpe_rf0": -1.526353543812159,
+          "max_drawdown": -0.6083914646064876,
           "exposure": 1.0,
           "turnover_total": 1962.0,
           "turnover_per_day": 2.0,
@@ -1083,40 +1083,40 @@
           "n_days": 981
         },
         "benchmark_sign_long_cash_open_to_close": {
-          "total_return": -0.20858618642824467,
-          "annualized_return_arithmetic": -0.05491704948662872,
-          "annualized_volatility": 0.10162502218862728,
-          "sharpe_rf0": -0.5403890528525209,
-          "max_drawdown": -0.2824838578032779,
-          "exposure": 0.5535168195718655,
-          "turnover_total": 1086.0,
-          "turnover_per_day": 1.107033639143731,
-          "position_changes": 543,
-          "active_win_rate": 0.44935543278084716,
+          "total_return": -0.19550100056946096,
+          "annualized_return_arithmetic": -0.05066979970457042,
+          "annualized_volatility": 0.10197902698464381,
+          "sharpe_rf0": -0.49686490646944853,
+          "max_drawdown": -0.28248385780327734,
+          "exposure": 0.5545361875637105,
+          "turnover_total": 1088.0,
+          "turnover_per_day": 1.109072375127421,
+          "position_changes": 544,
+          "active_win_rate": 0.45036764705882354,
           "n_days": 981
         }
       },
       "10": {
         "cost_bps_per_turnover_unit": 10.0,
         "model_long_cash_open_to_close": {
-          "total_return": -0.5346698281100661,
-          "annualized_return_arithmetic": -0.19144065026924048,
-          "annualized_volatility": 0.09988878498254025,
-          "sharpe_rf0": -1.91653798074231,
-          "max_drawdown": -0.5421375254195075,
-          "exposure": 0.5565749235474006,
-          "turnover_total": 1092.0,
-          "turnover_per_day": 1.1131498470948011,
-          "position_changes": 546,
-          "active_win_rate": 0.38095238095238093,
+          "total_return": -0.5274414186978567,
+          "annualized_return_arithmetic": -0.18745028122112695,
+          "annualized_volatility": 0.10022886081292556,
+          "sharpe_rf0": -1.870222605552684,
+          "max_drawdown": -0.5421375254195068,
+          "exposure": 0.5575942915392457,
+          "turnover_total": 1094.0,
+          "turnover_per_day": 1.1151885830784913,
+          "position_changes": 547,
+          "active_win_rate": 0.3820840950639854,
           "n_days": 981
         },
         "always_long_open_to_close": {
-          "total_return": -0.8464288673172534,
-          "annualized_return_arithmetic": -0.4702404519461963,
-          "annualized_volatility": 0.1452802763108473,
-          "sharpe_rf0": -3.2367810957356085,
-          "max_drawdown": -0.8527997236024916,
+          "total_return": -0.8480750058291546,
+          "annualized_return_arithmetic": -0.4730670439208923,
+          "annualized_volatility": 0.1448334462334095,
+          "sharpe_rf0": -3.266283142627918,
+          "max_drawdown": -0.852799723602491,
           "exposure": 1.0,
           "turnover_total": 1962.0,
           "turnover_per_day": 2.0,
@@ -1125,40 +1125,40 @@
           "n_days": 981
         },
         "benchmark_sign_long_cash_open_to_close": {
-          "total_return": -0.5404283343850755,
-          "annualized_return_arithmetic": -0.19440328801873877,
-          "annualized_volatility": 0.1021717967992803,
-          "sharpe_rf0": -1.902709887745736,
-          "max_drawdown": -0.5419054719850582,
-          "exposure": 0.5535168195718655,
-          "turnover_total": 1086.0,
-          "turnover_per_day": 1.107033639143731,
-          "position_changes": 543,
-          "active_win_rate": 0.3867403314917127,
+          "total_return": -0.53328937724455,
+          "annualized_return_arithmetic": -0.19041291897062543,
+          "annualized_volatility": 0.10250475675324495,
+          "sharpe_rf0": -1.857600808019064,
+          "max_drawdown": -0.5419054719850576,
+          "exposure": 0.5545361875637105,
+          "turnover_total": 1088.0,
+          "turnover_per_day": 1.109072375127421,
+          "position_changes": 544,
+          "active_win_rate": 0.38786764705882354,
           "n_days": 981
         }
       },
       "20": {
         "cost_bps_per_turnover_unit": 20.0,
         "model_long_cash_open_to_close": {
-          "total_return": -0.8442766813304574,
-          "annualized_return_arithmetic": -0.4719544117371304,
-          "annualized_volatility": 0.10279446345136006,
-          "sharpe_rf0": -4.591243495915013,
-          "max_drawdown": -0.8458576826676955,
-          "exposure": 0.5565749235474006,
-          "turnover_total": 1092.0,
-          "turnover_per_day": 1.1131498470948011,
-          "position_changes": 546,
-          "active_win_rate": 0.2783882783882784,
+          "total_return": -0.8421691318004092,
+          "annualized_return_arithmetic": -0.46847780415690676,
+          "annualized_volatility": 0.10308632021503798,
+          "sharpe_rf0": -4.5445196140444475,
+          "max_drawdown": -0.8458576826676953,
+          "exposure": 0.5575942915392457,
+          "turnover_total": 1094.0,
+          "turnover_per_day": 1.1151885830784913,
+          "position_changes": 547,
+          "active_win_rate": 0.2797074954296161,
           "n_days": 981
         },
         "always_long_open_to_close": {
-          "total_return": -0.9785364183045632,
-          "annualized_return_arithmetic": -0.9742404519461964,
-          "annualized_volatility": 0.1452802763108473,
-          "sharpe_rf0": -6.705937493274543,
-          "max_drawdown": -0.9792631594228429,
+          "total_return": -0.9787669368888923,
+          "annualized_return_arithmetic": -0.9770670439208925,
+          "annualized_volatility": 0.1448334462334095,
+          "sharpe_rf0": -6.746142340259437,
+          "max_drawdown": -0.9792631594228428,
           "exposure": 1.0,
           "turnover_total": 1962.0,
           "turnover_per_day": 2.0,
@@ -1167,39 +1167,39 @@
           "n_days": 981
         },
         "benchmark_sign_long_cash_open_to_close": {
-          "total_return": -0.8452814426965136,
-          "annualized_return_arithmetic": -0.473375765082959,
-          "annualized_volatility": 0.10505231442382743,
-          "sharpe_rf0": -4.506095536107392,
+          "total_return": -0.8431874915431439,
+          "annualized_return_arithmetic": -0.46989915750273553,
+          "annualized_volatility": 0.1053381019536751,
+          "sharpe_rf0": -4.460865999934048,
           "max_drawdown": -0.8452814426965136,
-          "exposure": 0.5535168195718655,
-          "turnover_total": 1086.0,
-          "turnover_per_day": 1.107033639143731,
-          "position_changes": 543,
-          "active_win_rate": 0.289134438305709,
+          "exposure": 0.5545361875637105,
+          "turnover_total": 1088.0,
+          "turnover_per_day": 1.109072375127421,
+          "position_changes": 544,
+          "active_win_rate": 0.29044117647058826,
           "n_days": 981
         }
       },
       "30": {
         "cost_bps_per_turnover_unit": 30.0,
         "model_long_cash_open_to_close": {
-          "total_return": -0.9480014817289978,
-          "annualized_return_arithmetic": -0.7524681732050201,
-          "annualized_volatility": 0.10795225385831182,
-          "sharpe_rf0": -6.9703794623189665,
-          "max_drawdown": -0.9482203902042454,
-          "exposure": 0.5565749235474006,
-          "turnover_total": 1092.0,
-          "turnover_per_day": 1.1131498470948011,
-          "position_changes": 546,
-          "active_win_rate": 0.21794871794871795,
+          "total_return": -0.9474017341132837,
+          "annualized_return_arithmetic": -0.7495053270926865,
+          "annualized_volatility": 0.10819230321323292,
+          "sharpe_rf0": -6.927529083242725,
+          "max_drawdown": -0.9482203902042453,
+          "exposure": 0.5575942915392457,
+          "turnover_total": 1094.0,
+          "turnover_per_day": 1.1151885830784913,
+          "position_changes": 547,
+          "active_win_rate": 0.21937842778793418,
           "n_days": 981
         },
         "always_long_open_to_close": {
-          "total_return": -0.9970120251439076,
-          "annualized_return_arithmetic": -1.4782404519461962,
-          "annualized_volatility": 0.1452802763108473,
-          "sharpe_rf0": -10.175093890813477,
+          "total_return": -0.9970441787214664,
+          "annualized_return_arithmetic": -1.4810670439208924,
+          "annualized_volatility": 0.14483344623340946,
+          "sharpe_rf0": -10.226001537890957,
           "max_drawdown": -0.9970901840612372,
           "exposure": 1.0,
           "turnover_total": 1962.0,
@@ -1209,26 +1209,26 @@
           "n_days": 981
         },
         "benchmark_sign_long_cash_open_to_close": {
-          "total_return": -0.9480265397498556,
-          "annualized_return_arithmetic": -0.752348242147179,
-          "annualized_volatility": 0.11014370585563432,
-          "sharpe_rf0": -6.830605855347595,
+          "total_return": -0.9474270811517669,
+          "annualized_return_arithmetic": -0.7493853960348456,
+          "annualized_volatility": 0.1103789766128156,
+          "sharpe_rf0": -6.789204058880882,
           "max_drawdown": -0.9480265397498556,
-          "exposure": 0.5535168195718655,
-          "turnover_total": 1086.0,
-          "turnover_per_day": 1.107033639143731,
-          "position_changes": 543,
-          "active_win_rate": 0.22467771639042358,
+          "exposure": 0.5545361875637105,
+          "turnover_total": 1088.0,
+          "turnover_per_day": 1.109072375127421,
+          "position_changes": 544,
+          "active_win_rate": 0.2261029411764706,
           "n_days": 981
         }
       }
     },
     "buy_and_hold_close_to_close": {
-      "total_return": 2.2955429241465697,
-      "annualized_return_arithmetic": 0.3402662112977477,
-      "annualized_volatility": 0.25994777465663693,
-      "sharpe_rf0": 1.3089791276236267,
-      "max_drawdown": -0.27510732233268487,
+      "total_return": 2.426983404460407,
+      "annualized_return_arithmetic": 0.35069253527220273,
+      "annualized_volatility": 0.2614119840087778,
+      "sharpe_rf0": 1.3415319752916417,
+      "max_drawdown": -0.27510732233268465,
       "exposure": 1.0,
       "turnover_total": 0.0,
       "turnover_per_day": 0.0,
@@ -1239,25 +1239,25 @@
     "buy_and_hold_note": "Gross of a single round-trip cost; includes overnight gaps, unlike the open-to-close strategies above."
   },
   "forecast_vintage": {
-    "forecast_vintage_utc": "2026-12-17T02:30:02+00:00",
-    "forecast_vintage_taipei": "2026-12-17T10:30:02+08:00",
+    "forecast_vintage_utc": "2026-12-17T06:21:30+00:00",
+    "forecast_vintage_taipei": "2026-12-17T14:21:30+08:00",
     "completed_bar_cutoffs": {
-      "taiwan": "2026-12-16",
+      "taiwan": "2026-12-17",
       "us": "2026-12-16",
       "other": "2026-12-16"
     },
     "feature_as_of": {
-      "0050.TW": "2026-12-16",
-      "2330.TW": "2026-12-16",
-      "2454.TW": "2026-12-16",
-      "2317.TW": "2026-12-16",
-      "2308.TW": "2026-12-16",
-      "3711.TW": "2026-12-16",
-      "2383.TW": "2026-12-16",
-      "3037.TW": "2026-12-16",
-      "2303.TW": "2026-12-16",
-      "2382.TW": "2026-12-16",
-      "2881.TW": "2026-12-16",
+      "0050.TW": "2026-12-17",
+      "2330.TW": "2026-12-17",
+      "2454.TW": "2026-12-17",
+      "2317.TW": "2026-12-17",
+      "2308.TW": "2026-12-17",
+      "3711.TW": "2026-12-17",
+      "2383.TW": "2026-12-17",
+      "3037.TW": "2026-12-17",
+      "2303.TW": "2026-12-17",
+      "2382.TW": "2026-12-17",
+      "2881.TW": "2026-12-17",
       "TSM": "2026-12-16",
       "NVDA": "2026-12-16",
       "AMD": "2026-12-16",
@@ -1274,25 +1274,17 @@
       "GC=F": "2026-12-16",
       "CL=F": "2026-12-16",
       "TWD=X": "2026-12-16",
-      "^TWII": "2026-12-16",
+      "^TWII": "2026-12-17",
       "^N225": "2026-12-16",
       "^HSI": "2026-12-16",
       "000001.SS": "2026-12-16",
       "EWT": "2026-12-16"
     },
     "excluded_uncompleted_bars": {
-      "2330.TW": 1,
-      "2454.TW": 1,
-      "2317.TW": 1,
-      "2308.TW": 1,
-      "3711.TW": 1,
-      "2383.TW": 1,
-      "3037.TW": 1,
-      "2303.TW": 1,
-      "2382.TW": 1,
-      "2881.TW": 1,
+      "DX-Y.NYB": 1,
+      "GC=F": 1,
+      "CL=F": 1,
       "TWD=X": 1,
-      "^TWII": 1,
       "^N225": 1,
       "^HSI": 1,
       "000001.SS": 1
@@ -1302,7 +1294,7 @@
   "institutional_feature_status": {
     "valid_sessions": 253,
     "min_history_sessions": 250,
-    "coverage_last_window": 0.996,
+    "coverage_last_window": 0.992,
     "min_coverage": 0.8,
     "in_model": true,
     "reason": "history and coverage thresholds met"
@@ -1319,7 +1311,7 @@
         "triggered": false
       },
       "^IXIC": {
-        "return": 0.014804033509341785,
+        "return": 0.014804118036680025,
         "threshold": -0.02,
         "triggered": false
       },
@@ -1333,7 +1325,7 @@
   },
   "taifex_night": {
     "status": "available",
-    "label": "夜盤資料尚未更新：目前最新官方資料為 2026-12-16；尚無晚於最近台股收盤日（2026-12-16）的夜盤，暫不提供隔日開盤訊號",
+    "label": "夜盤資料尚未更新：目前最新官方資料為 2026-12-16；尚無晚於最近台股收盤日（2026-12-17）的夜盤，暫不提供隔日開盤訊號",
     "latest": {
       "date": "2026-12-16",
       "contract": "TX",
@@ -1358,24 +1350,24 @@
       "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
       "fetched_rows": 2372,
       "stored_rows": 608,
-      "updated_at_taipei": "2026-12-17T10:30:15+08:00",
+      "updated_at_taipei": "2026-12-17T14:21:38+08:00",
       "errors": []
     },
     "source": "https://openapi.taifex.com.tw/v1/DailyMarketReportFut",
     "attribution_note": "TAIFEX 夜盤交易日歸屬隔日交易日；模型只使用台股開盤前已完成的夜盤資料。"
   },
   "confidence": {
-    "data_quality_score": 1.0,
-    "available_features": 93,
+    "data_quality_score": 0.828,
+    "available_features": 77,
     "total_features": 93,
-    "signal_consensus": 1.0,
+    "signal_consensus": 0.6667,
     "model_probabilities": {
-      "Logistic Regression": 0.6634267189214001,
-      "Random Forest": 0.745588737082959,
-      "Extra Trees": 0.830585507974177
+      "Logistic Regression": 0.305998113379071,
+      "Random Forest": 0.7275241549995514,
+      "Extra Trees": 0.8058880524336752
     },
-    "historical_balanced_accuracy": 0.7019607843137254,
-    "historical_brier_score": 0.19186007137410363,
+    "historical_balanced_accuracy": 0.7029411764705882,
+    "historical_brier_score": 0.19153254638732076,
     "historical_test_count": 981,
     "label": "可信度需搭配資料品質、模型一致性及樣本外回測解讀；非獲利保證"
   },
@@ -1402,44 +1394,44 @@
           "method": "Wilson 95%; naive, ignores time dependence and model selection"
         },
         "balanced_accuracy": 0.6265829898838516,
-        "brier_score": 0.22479904311059618,
-        "brier_skill_score": 0.09938040911304102,
-        "log_loss": 0.6403875467629695,
-        "expected_calibration_error": 0.03135979417245585,
+        "brier_score": 0.22467683618045023,
+        "brier_skill_score": 0.09987001064296142,
+        "log_loss": 0.6401123025140069,
+        "expected_calibration_error": 0.03206053507432071,
         "n_test": 981,
         "majority_baseline_accuracy": 0.5198776758409785
       },
       {
         "name": "Random Forest",
-        "accuracy": 0.7033639143730887,
+        "accuracy": 0.7043832823649337,
         "accuracy_wilson_95ci": {
-          "lower": 0.6740319361199422,
-          "upper": 0.7311094157208234,
+          "lower": 0.6750756357181935,
+          "upper": 0.7320964998410722,
           "n": 981,
           "method": "Wilson 95%; naive, ignores time dependence and model selection"
         },
-        "balanced_accuracy": 0.7019607843137254,
-        "brier_score": 0.19186007137410363,
-        "brier_skill_score": 0.23134486429518453,
-        "log_loss": 0.5650277744164972,
-        "expected_calibration_error": 0.03130968790079692,
+        "balanced_accuracy": 0.7029411764705882,
+        "brier_score": 0.19153254638732076,
+        "brier_skill_score": 0.2326570381172791,
+        "log_loss": 0.5643469936347919,
+        "expected_calibration_error": 0.032235965296872025,
         "n_test": 981,
         "majority_baseline_accuracy": 0.5198776758409785
       },
       {
         "name": "Extra Trees",
-        "accuracy": 0.6850152905198776,
+        "accuracy": 0.6860346585117227,
         "accuracy_wilson_95ci": {
-          "lower": 0.6552738413238267,
-          "upper": 0.7133134035839374,
+          "lower": 0.6563145647107503,
+          "upper": 0.714303463915514,
           "n": 981,
           "method": "Wilson 95%; naive, ignores time dependence and model selection"
         },
-        "balanced_accuracy": 0.6826089671537405,
-        "brier_score": 0.19658724040217843,
-        "brier_skill_score": 0.2124062559398826,
-        "log_loss": 0.5760322718977444,
-        "expected_calibration_error": 0.03694999646916878,
+        "balanced_accuracy": 0.6835893593106033,
+        "brier_score": 0.19611614491733698,
+        "brier_skill_score": 0.21429362083679582,
+        "log_loss": 0.5749912231170838,
+        "expected_calibration_error": 0.03619433085975382,
         "n_test": 981,
         "majority_baseline_accuracy": 0.5198776758409785
       }
@@ -15829,34 +15821,34 @@
       "bb_lower": 82.9677589591139
     },
     {
-      "date": "2026-12-16",
-      "open": 84.1,
-      "high": 86.5,
-      "low": 82.05,
-      "close": 86.5,
-      "volume": 279012288.0,
-      "ma5": 87.16000061035156,
-      "ma20": 91.4900001525879,
-      "ma60": 101.76083323160807,
-      "rsi14": 38.34862339086225,
-      "macd": -3.3214657040260676,
-      "macd_signal": -2.831424589215726,
-      "macd_hist": -0.4900411148103414,
-      "bb_upper": 100.63690666951548,
-      "bb_mid": 91.4900001525879,
-      "bb_lower": 82.34309363566031
+      "date": "2026-12-17",
+      "open": 88.4,
+      "high": 90.0,
+      "low": 88.3,
+      "close": 89.95,
+      "volume": 121722000.0,
+      "ma5": 87.85000061035156,
+      "ma20": 91.6625001525879,
+      "ma60": 101.81833323160807,
+      "rsi14": 45.276874275549055,
+      "macd": -3.0462520288123898,
+      "macd_signal": -2.7763818541729908,
+      "macd_hist": -0.269870174639399,
+      "bb_upper": 100.53931078641415,
+      "bb_mid": 91.6625001525879,
+      "bb_lower": 82.78568951876164
     }
   ],
   "forecast": {
     "direction": "UP",
-    "up_probability": 0.745589,
-    "down_probability": 0.254411,
+    "up_probability": 0.727524,
+    "down_probability": 0.272476,
     "target_session": "下一個台灣交易日（未接官方交易日曆）"
   },
   "backtest": {
     "method": "purged expanding-window walk-forward",
-    "accuracy": 0.6921508664627931,
-    "up_recall": 0.7392156862745098,
+    "accuracy": 0.6931702344546381,
+    "up_recall": 0.7411764705882353,
     "coverage": 1.0,
     "base_rate": 0.5198776758409785,
     "n_test": 981
@@ -15901,7 +15893,7 @@
       },
       {
         "name": "台灣加權指數",
-        "latest_return": 0.03594,
+        "latest_return": 0.037994,
         "tone": "偏多"
       },
       {
@@ -15911,7 +15903,7 @@
       },
       {
         "name": "美元兌新台幣",
-        "latest_return": -0.001326,
+        "latest_return": -0.001115,
         "tone": "偏空"
       },
       {
@@ -15931,11 +15923,11 @@
       }
     ],
     "news": {
-      "generated_at_utc": "2026-12-17T02:31:26+00:00",
+      "generated_at_utc": "2026-12-17T06:23:00+00:00",
       "method": "Google News RSS 標題關鍵字初步分類；非語意模型、非投資建議",
       "international": {
-        "tone": "偏空",
-        "keyword_score": -2,
+        "tone": "中性或訊號不足",
+        "keyword_score": 0,
         "article_count": 10,
         "items": [
           {
@@ -15961,19 +15953,6 @@
               "growth"
             ],
             "negative_terms": []
-          },
-          {
-            "category": "國際市場",
-            "title": "We Warned You About the S&P 500 Selloff. Here’s What the Data Says About 2027 - I/O Fund",
-            "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BY2RKTEc4Nk1NRF91MmxSV3BUSjFCaTE3SHlFMkF0SGxfUHpHZFJhRVZfVkl3U084amlDWTVGYVF4VFF3RG04VlVPMFJna3d6X2dJd2ZhTW8xTlZrVTRLcGlDb21fWHNi?oc=5",
-            "source": "I/O Fund",
-            "published_at": "2026-12-13T16:36+00:00",
-            "keyword_score": -2,
-            "positive_terms": [],
-            "negative_terms": [
-              "selloff",
-              "war"
-            ]
           },
           {
             "category": "國際市場",
@@ -16006,6 +15985,16 @@
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
+          },
+          {
+            "category": "國際市場",
+            "title": "Fed Rate Decision, Trump Urges Cuts Ahead of Expected Hike - Gotrade",
+            "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOHo0dEVCUVZnaWN3WnBCaE9rTzlFVmJwd2FZTkRCTzE1T2RuZ3d0MG5lN1dEQXg5S1ZKSFA1WDVjTlMtZzk3SG9OOVpuM0VZaTN3Vk0xR1FpOWszRjM0MTlIYjh4MllPVVBSektCZ0lRbkhTVnF2cVRrdUxaOHlnOURFT1NIUkZkNGJmWlBtSzZ1V1FFNG4tYQ?oc=5",
+            "source": "Gotrade",
+            "published_at": "2026-12-09T06:55+00:00",
+            "keyword_score": 0,
+            "positive_terms": [],
+            "negative_terms": []
           }
         ]
       },
@@ -16014,18 +16003,6 @@
         "keyword_score": 1,
         "article_count": 6,
         "items": [
-          {
-            "category": "台灣市場",
-            "title": "台灣央行12/17會升息嗎？升息半碼對房貸、台股、房市影響一次看 - 商業周刊",
-            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5",
-            "source": "商業周刊",
-            "published_at": "2026-12-16T09:34+00:00",
-            "keyword_score": -1,
-            "positive_terms": [],
-            "negative_terms": [
-              "升息"
-            ]
-          },
           {
             "category": "台灣市場",
             "title": "【1216台股盤前】權值股遭提款、加權重挫926點，外資期現貨雙殺、投信同步調節逾200億，營收創高策略逆勢鎖定【麗臺】、【微端】、【騰輝電子-KY】｜豐雲學堂2026 年 12 月 - 永豐金證券",
@@ -16047,6 +16024,18 @@
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
+          },
+          {
+            "category": "台灣市場",
+            "title": "台灣央行12/17會升息嗎？升息半碼對房貸、台股、房市影響一次看 - 商業周刊",
+            "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5",
+            "source": "商業周刊",
+            "published_at": "2026-12-15T08:00+00:00",
+            "keyword_score": -1,
+            "positive_terms": [],
+            "negative_terms": [
+              "升息"
+            ]
           },
           {
             "category": "台灣市場",
@@ -16083,26 +16072,28 @@
         ]
       },
       "industry": {
-        "tone": "中性或訊號不足",
-        "keyword_score": 0,
+        "tone": "偏空",
+        "keyword_score": -1,
         "article_count": 2,
         "items": [
+          {
+            "category": "產業消息",
+            "title": "AI半導體盛世下的地緣政治變局 NVIDIA、台積電迎華府國安新考驗 - DIGITIMES",
+            "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGUtZTBPcWRFWi1WNHNtYTRxSTB6WFJEaEd2THNSQnRwUHVIU3VycER2X1c5LW9wT2pFaXZVR3NJSWRHczFqNk83UHMtWTRXNmtWMFNjREVwNDBtejIweFpvbC1VT0gxa1RwTUpDN3Nad2JTQ1VQYll4Wk8zUlFnNlpBR0RZRWdDbXFQTlpB?oc=5",
+            "source": "DIGITIMES",
+            "published_at": "2026-12-14T01:26+00:00",
+            "keyword_score": -1,
+            "positive_terms": [],
+            "negative_terms": [
+              "地緣政治"
+            ]
+          },
           {
             "category": "產業消息",
             "title": "Nvidia fallout hastens global investor exodus from TSMC shares - The Straits Times",
             "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNM1plUEp3aWx5b1djb1EwRFZoTTRBa2NVbjc2TUdmSEdGOFc2Q3hpQ05hcEU3Uk5EVnhfWndqdlVKdzg5c25PY1RqdXhvOGh3QXQ0N3JjbWpqZjV4YkN0X1hyXzgwV1N2VHJhbjRTX1hoUDIwNUJDUFE2ZmdGck9NN2pZb0pnTlo0NGJxdGRKRW1tUEJmV29MLWRlc0NLbzdZOEE?oc=5",
             "source": "The Straits Times",
             "published_at": "2026-12-04T08:00+00:00",
-            "keyword_score": 0,
-            "positive_terms": [],
-            "negative_terms": []
-          },
-          {
-            "category": "產業消息",
-            "title": "台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進 - 自由財經",
-            "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5SGZsX28wSXNDUDl5UnBlQTJ6Qms3YnlIYlhTbjM5OFl5TjJyYVdBLXJndFY4X053OFVuOUhhVGlfdEI3OE1CMWYzeXo1RVk4YWNLTVhmbG8tYWFqUHdB0gFkQVVfeXFMUHpHNC1pa2ZVVElZZ2RSWGQ3aDRjXzUtQXU2ckNHYklQMFV4LUpyVU5pbHhrSjNCNGtTRWQySlllWmFBczlKaXdkZHI0MnQtcHVwcDZMQXpsRi1PVUR5dGVUNjl3TQ?oc=5",
-            "source": "自由財經",
-            "published_at": "2026-12-02T08:00+00:00",
             "keyword_score": 0,
             "positive_terms": [],
             "negative_terms": []
@@ -16121,18 +16112,6 @@
             "rally"
           ],
           "negative_terms": []
-        },
-        {
-          "category": "台灣市場",
-          "title": "台灣央行12/17會升息嗎？升息半碼對房貸、台股、房市影響一次看 - 商業周刊",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5",
-          "source": "商業周刊",
-          "published_at": "2026-12-16T09:34+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "升息"
-          ]
         },
         {
           "category": "台灣市場",
@@ -16170,6 +16149,30 @@
         },
         {
           "category": "台灣市場",
+          "title": "台灣央行12/17會升息嗎？升息半碼對房貸、台股、房市影響一次看 - 商業周刊",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5",
+          "source": "商業周刊",
+          "published_at": "2026-12-15T08:00+00:00",
+          "keyword_score": -1,
+          "positive_terms": [],
+          "negative_terms": [
+            "升息"
+          ]
+        },
+        {
+          "category": "產業消息",
+          "title": "AI半導體盛世下的地緣政治變局 NVIDIA、台積電迎華府國安新考驗 - DIGITIMES",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdGUtZTBPcWRFWi1WNHNtYTRxSTB6WFJEaEd2THNSQnRwUHVIU3VycER2X1c5LW9wT2pFaXZVR3NJSWRHczFqNk83UHMtWTRXNmtWMFNjREVwNDBtejIweFpvbC1VT0gxa1RwTUpDN3Nad2JTQ1VQYll4Wk8zUlFnNlpBR0RZRWdDbXFQTlpB?oc=5",
+          "source": "DIGITIMES",
+          "published_at": "2026-12-14T01:26+00:00",
+          "keyword_score": -1,
+          "positive_terms": [],
+          "negative_terms": [
+            "地緣政治"
+          ]
+        },
+        {
+          "category": "台灣市場",
           "title": "【1214台股盤前】台股崩跌兩千點摜破所有均線，外資提款逾五百億，營收創高模範生鎖定【2465 麗臺】、【6672 騰輝電子-KY】、【3081 聯亞】｜豐雲學堂2026 年 12 月 - 永豐金證券",
           "url": "https://news.google.com/rss/articles/CBMipwVBVV95cUxNWlhhb3JsNWdoTE5pdmJQWllSU2FzaXUtbkhER2l6UGhzSDJyY2ZGVEhwMkdFNGZkRmw0NGpMYnh3NFc4VWl2M0xPaGhqZVF3NW9qajlGUW9LTXg1aWdjQWdUa0thVVFSTXNnbnhBRVhhajZsZDE0SUdXMVVXRzRzckgyVHQ1ZElEeFR4TnR0djdVQ2tIZW1iZGcxd3FEWGd4YjFNWHV0dExoa0VVZEgycmx2ZmEtMXJibGpNV2d2clMyNVpDQ0F1Vm5qS3JSMlhKMFVRNFVQTWNGRElmZ05rUl9YalQ4blZ1OFFuSVQ4bHNuMkZfelZ0QVJTdXBld2dZdUZqTXNRSmtXSnk3SnNicXc5UzZYaHNXc0x5bTFmZ1BHTzdZWk9QS3Z6VUU5NnZteWpOWjNCWEhtdE04V2FJeVlIdWVyMHFtZU14cDkxbEQyYzJSUU5JV0dsZXIweFZDQXdmdGZrdEhWYnNZcHR4R3hIeF96SWQ3MDEyQk92Nk1TSWx5SEt5aUYwM1ZhQUZVeVJSNUQ1MnFuUElXZXJTTmhzNWU2SnlQRjk5TXkzN3FDaUZFYjNYNGVtUGtVVFpuTEY5YnlaM1RiRWkycnBWVGtuT2EyM2tnYmtRbkZKQ2hNTmxfR1ctNmc2SmR1SkphZHk4VXNoRHFxUDBjNF9TMWJRWERHS2VqakhMN1hfWEJUMjMyTXVRY3NzVnRrTGxnWmFBNmZpX2RpZkNSOHkteTExRHg4TDFtR2JmeEp5Z05oRzJaZnM4ZzBVenQwaTJiRkp3b2llQXkxNmFCOUNzMHdHbkMwSkczQ3lJam1Xck9wUkdUYzMxOFdEc3BTZEl5SExYbjIyQlA0UUlkaXZERHVZaU1vUHM2VGtiNi1LRGRfRGZkTWk0?oc=5",
           "source": "永豐金證券",
@@ -16179,19 +16182,6 @@
             "營收創高"
           ],
           "negative_terms": []
-        },
-        {
-          "category": "國際市場",
-          "title": "We Warned You About the S&P 500 Selloff. Here’s What the Data Says About 2027 - I/O Fund",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5BY2RKTEc4Nk1NRF91MmxSV3BUSjFCaTE3SHlFMkF0SGxfUHpHZFJhRVZfVkl3U084amlDWTVGYVF4VFF3RG04VlVPMFJna3d6X2dJd2ZhTW8xTlZrVTRLcGlDb21fWHNi?oc=5",
-          "source": "I/O Fund",
-          "published_at": "2026-12-13T16:36+00:00",
-          "keyword_score": -2,
-          "positive_terms": [],
-          "negative_terms": [
-            "selloff",
-            "war"
-          ]
         },
         {
           "category": "國際市場",
@@ -16231,6 +16221,16 @@
           "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOOHo0dEVCUVZnaWN3WnBCaE9rTzlFVmJwd2FZTkRCTzE1T2RuZ3d0MG5lN1dEQXg5S1ZKSFA1WDVjTlMtZzk3SG9OOVpuM0VZaTN3Vk0xR1FpOWszRjM0MTlIYjh4MllPVVBSektCZ0lRbkhTVnF2cVRrdUxaOHlnOURFT1NIUkZkNGJmWlBtSzZ1V1FFNG4tYQ?oc=5",
           "source": "Gotrade",
           "published_at": "2026-12-09T06:55+00:00",
+          "keyword_score": 0,
+          "positive_terms": [],
+          "negative_terms": []
+        },
+        {
+          "category": "國際市場",
+          "title": "聯準會公布利率決策前夕 美股多收高 - 信吉衛視+",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMTlA3UUhWV0JsLTByYmJJZlB5Y21xTlMycE5xZEJ2YVlkOXd1ckxzQVZ0WVFZQW93RFE2c3MzbW9BUVFTa0tpZFJuSGlLWUxo?oc=5",
+          "source": "信吉衛視+",
+          "published_at": "2026-12-08T22:00+00:00",
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
@@ -16300,21 +16300,9 @@
           "keyword_score": 0,
           "positive_terms": [],
           "negative_terms": []
-        },
-        {
-          "category": "產業消息",
-          "title": "台積電在內！半導體產業崩盤 外媒點名「這3檔贏家」反而值得買進 - 自由財經",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFA5SGZsX28wSXNDUDl5UnBlQTJ6Qms3YnlIYlhTbjM5OFl5TjJyYVdBLXJndFY4X053OFVuOUhhVGlfdEI3OE1CMWYzeXo1RVk4YWNLTVhmbG8tYWFqUHdB0gFkQVVfeXFMUHpHNC1pa2ZVVElZZ2RSWGQ3aDRjXzUtQXU2ckNHYklQMFV4LUpyVU5pbHhrSjNCNGtTRWQySlllWmFBczlKaXdkZHI0MnQtcHVwcDZMQXpsRi1PVUR5dGVUNjl3TQ?oc=5",
-          "source": "自由財經",
-          "published_at": "2026-12-02T08:00+00:00",
-          "keyword_score": 0,
-          "positive_terms": [],
-          "negative_terms": []
         }
       ],
-      "source_errors": [
-        "國際市場新聞來源讀取失敗：HTTPError"
-      ],
+      "source_errors": [],
       "limitations": [
         "僅分析 RSS 新聞標題，不代表已閱讀全文或核實事件。",
         "關鍵字可能誤判語境、反諷及利多出盡等情況。",
@@ -16322,10 +16310,10 @@
       ]
     },
     "market_briefing": {
-      "generated_at_utc": "2026-12-17T02:31:26+00:00",
-      "taiwan_data_date": "2026-12-16",
+      "generated_at_utc": "2026-12-17T06:23:00+00:00",
+      "taiwan_data_date": "2026-12-17",
       "us_session_date": "2026-12-16",
-      "us_timezone_checked_at": "2026-12-16T21:31-05:00",
+      "us_timezone_checked_at": "2026-12-17T01:23-05:00",
       "us_market": [
         {
           "ticker": "^GSPC",
@@ -16343,7 +16331,7 @@
           "ticker": "^IXIC",
           "name": "NASDAQ",
           "date": "2026-12-16",
-          "close": 23448.498046875,
+          "close": 23448.5,
           "previous_close": 23106.4296875,
           "display_close": "23,448.50",
           "display_change": "+1.48%",
@@ -16472,87 +16460,21 @@
           "tone": "殖利率上升"
         }
       ],
-      "institutional": {
-        "date": "2026-12-16",
-        "foreign_net_ntd": 55664051,
-        "trust_net_ntd": 924596675,
-        "dealer_net_ntd": 3374744213,
-        "total_net_ntd": 4355004939,
-        "foreign_net_100m": 0.557,
-        "trust_net_100m": 9.246,
-        "dealer_net_100m": 33.747,
-        "total_net_100m": 43.55,
-        "source": "TWSE BFI82U",
-        "source_url": "https://www.twse.com.tw/rwd/zh/fund/BFI82U?response=html&dayDate=20261216&type=day",
-        "0050_foreign_net_shares": -21682152,
-        "0050_trust_net_shares": 4190266,
-        "0050_dealer_net_shares": -45524809,
-        "0050_total_net_shares": -63016695,
-        "0050_flow_source": "TWSE T86",
-        "0050_flow_source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=html&date=20261216&selectType=ALLBUT0999",
-        "fetched_at_utc": "2026-12-16T09:38:44+00:00"
-      },
-      "etf_0050_institutional": {
-        "date": "2026-12-16",
-        "foreign_net_shares": -21682152,
-        "trust_net_shares": 4190266,
-        "dealer_net_shares": -45524809,
-        "total_net_shares": -63016695,
-        "source_url": "https://www.twse.com.tw/rwd/zh/fund/T86?response=html&date=20261216&selectType=ALLBUT0999"
-      },
+      "institutional": null,
+      "etf_0050_institutional": null,
       "institutional_errors": [
+        "2026-12-17: T86找不到0050資料",
+        "2026-12-17: BFI82U無資料或非交易日",
         "2026-10-23: T86找不到0050資料",
         "2026-10-23: BFI82U無資料或非交易日"
       ],
       "events": [
         {
           "group": "台灣法人籌碼",
-          "title": "外資買超 0.6 億元",
-          "date": "2026-12-16",
-          "tone": "偏多",
-          "detail": "TWSE 三大法人買賣金額統計表；為全市場金額，不等於0050單一ETF的資金流。"
-        },
-        {
-          "group": "台灣法人籌碼",
-          "title": "投信買超 9.2 億元",
-          "date": "2026-12-16",
-          "tone": "偏多",
-          "detail": "TWSE 三大法人買賣金額統計表；為全市場金額，不等於0050單一ETF的資金流。"
-        },
-        {
-          "group": "台灣法人籌碼",
-          "title": "自營商買超 33.7 億元",
-          "date": "2026-12-16",
-          "tone": "偏多",
-          "detail": "TWSE 三大法人買賣金額統計表；為全市場金額，不等於0050單一ETF的資金流。"
-        },
-        {
-          "group": "台灣法人籌碼",
-          "title": "三大法人合計買超 43.5 億元",
-          "date": "2026-12-16",
-          "tone": "偏多",
-          "detail": "外資、投信及自營商合計；自營商自行買賣與避險部位合併計算。"
-        },
-        {
-          "group": "0050個別ETF籌碼",
-          "title": "0050外資賣超 21,682,152 股",
-          "date": "2026-12-16",
-          "tone": "偏空",
-          "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
-        },
-        {
-          "group": "0050個別ETF籌碼",
-          "title": "0050投信買超 4,190,266 股",
-          "date": "2026-12-16",
-          "tone": "偏多",
-          "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
-        },
-        {
-          "group": "0050個別ETF籌碼",
-          "title": "0050自營商賣超 45,524,809 股",
-          "date": "2026-12-16",
-          "tone": "偏空",
-          "detail": "TWSE T86 0050個別證券三大法人買賣超日報；單位為股。"
+          "title": "尚未取得前一台灣交易日法人資料",
+          "date": "2026-12-17",
+          "tone": "資料不足",
+          "detail": "TWSE BFI82U 未回傳有效資料；不以其他日期資料代替。"
         },
         {
           "group": "美股前夜",
@@ -16579,14 +16501,6 @@
         },
         {
           "group": "台灣新聞",
-          "title": "台灣央行12/17會升息嗎？升息半碼對房貸、台股、房市影響一次看 - 商業周刊",
-          "date": "2026-12-16T09:34+00:00",
-          "tone": "偏空",
-          "detail": "商業周刊｜可能影響：台灣政策、匯率、資金面及本地市場風險偏好；請點開全文核對。",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5"
-        },
-        {
-          "group": "台灣新聞",
           "title": "【1216台股盤前】權值股遭提款、加權重挫926點，外資期現貨雙殺、投信同步調節逾200億，營收創高策略逆勢鎖定【麗臺】、【微端】、【騰輝電子-KY】｜豐雲學堂2026 年 12 月 - 永豐金證券",
           "date": "2026-12-16T00:11+00:00",
           "tone": "偏多",
@@ -16600,6 +16514,14 @@
           "tone": "待判讀",
           "detail": "TradingView｜可能影響：台灣政策、匯率、資金面及本地市場風險偏好；請點開全文核對。",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5hUmtjb0o3R3JGZTRpRzA0VVB2WS1YalNyeWVBSzBINUw0Smt1RTRqcDItci02ZldWS3FqbHpMV1k5VUZqcVJCcHMwV3piRmUwZmN2anZWY1hfZmswRk9OUzN2T2Y?oc=5"
+        },
+        {
+          "group": "台灣新聞",
+          "title": "台灣央行12/17會升息嗎？升息半碼對房貸、台股、房市影響一次看 - 商業周刊",
+          "date": "2026-12-15T08:00+00:00",
+          "tone": "偏空",
+          "detail": "商業周刊｜可能影響：台灣政策、匯率、資金面及本地市場風險偏好；請點開全文核對。",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5"
         }
       ],
       "us_news": [
@@ -16633,19 +16555,6 @@
       "domestic_news": [
         {
           "category": "台灣市場",
-          "title": "台灣央行12/17會升息嗎？升息半碼對房貸、台股、房市影響一次看 - 商業周刊",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5",
-          "source": "商業周刊",
-          "published_at": "2026-12-16T09:34+00:00",
-          "keyword_score": -1,
-          "positive_terms": [],
-          "negative_terms": [
-            "升息"
-          ],
-          "published_at_taipei": "2026-12-16 17:34 台北時間"
-        },
-        {
-          "category": "台灣市場",
           "title": "【1216台股盤前】權值股遭提款、加權重挫926點，外資期現貨雙殺、投信同步調節逾200億，營收創高策略逆勢鎖定【麗臺】、【微端】、【騰輝電子-KY】｜豐雲學堂2026 年 12 月 - 永豐金證券",
           "url": "https://news.google.com/rss/articles/CBMi5gVBVV95cUxQVnJZYXRwQS05RDRYcS16RUhmV0Fpc2c3bm1fTjJCaDAxbUhLMXJsRHdMVHFiUTFEV1JwVW9jUVBEbVVqd0lmTEtILTRoR3diNUhIc1hTWk5QZHlZT1UtSkZ4NnNSekFKOFNqeGhtalZpeDBWVWoxU01FZ0RzZ0l3QUhybVpLbTRDUG9TNVJ0NHU5OWlpWVR1Um0zaHlFU2FBbnVZTmRtZVBHLWVZdnhydkNENTdEeG55UlNmZVFNOXo0WXhVOFI5d1YtYTZIWV9nZENnMDlBbkI2SlFqNHRIM1BGNnduZWRJcUR0N0xmRm9WQWtsd3AxUmJET1NmcTNSSWxhT0o5NXRtM21mRlNOSGRSOE1LWVpldUktdUhUdWd6VVNBT2xwY1BCME9TV05PeXlUbi1IU2JqWXU1YkJkT2NXMk92SDFJRnJPSzlLWHR0ME1GQlp5b0JHVWE5SDB1anBPVVBJeGF4NE9nWldNUnMwaHpkRklORV9vV19XUzlZT0FoSHRCVEszMEhvaFRPTDZBU3BRcGtIck93VGM4UEYySXRNQ1gxUkc5Y1Ruc2d4anY4bG1sVGZacW94RHgyNHMyMC16UDc2T3pRWUw2QmhsYVdyQW1Ja3JMc0p6cjlON1psUFJBOVZWYnpJcXRWRjBWVXZMLWUyWk85U3RYNWI3M1pRSm04N2I1MGpUVUV5YjNScGgtSFFaMDB5VzFTQXhFM2xRTkYzTVpEVDczYy13ZTBPLURXNnU1RWx0YVFxOHFtbEphTEFodHZ6dlAtY2JGdU9NbU85UGdVUmZnd2hZMjlpcjVMYjBMYUMxMTR4VzBzSE9QT1diZWlxdEdURXpLQldIWHR0VmJSZFFqZUhydzBOcUQwbDhTOXV6bk5CTU5vdGE3bjN6QTlwT2dTYjdJNHZ4eHdkdnowSHZrQXp6OEhOcUxqbDBINGRYSnZQUGhfNS1PS0V2M2VXUTZBcHZDeGNB?oc=5",
           "source": "永豐金證券",
@@ -16667,10 +16576,23 @@
           "positive_terms": [],
           "negative_terms": [],
           "published_at_taipei": "2026-12-16 00:30 台北時間"
+        },
+        {
+          "category": "台灣市場",
+          "title": "台灣央行12/17會升息嗎？升息半碼對房貸、台股、房市影響一次看 - 商業周刊",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1mNjl0N2Vwb2RUWE95aHI4WWtOcGhXNTVJNkxsSFVUOTNRVmQ3UjAzYmV6V0syZm5ueENGZ0hHc0JqTDhhd2FDbFc5MTdKVWZxVkt4ZUFXdFRpbm5jckR2d0M4RkJIdw?oc=5",
+          "source": "商業周刊",
+          "published_at": "2026-12-15T08:00+00:00",
+          "keyword_score": -1,
+          "positive_terms": [],
+          "negative_terms": [
+            "升息"
+          ],
+          "published_at_taipei": "2026-12-15 16:00 台北時間"
         }
       ],
       "industry_news": [],
-      "narrative": "美股科技與半導體觀察組合偏強，可能對台灣電子權值及0050開盤情緒形成支撐；仍需搭配台灣法人籌碼與匯率確認。 前一台灣交易日三大法人合計買超 43.5 億元。",
+      "narrative": "美股科技與半導體觀察組合偏強，可能對台灣電子權值及0050開盤情緒形成支撐；仍需搭配台灣法人籌碼與匯率確認。",
       "interpretation_note": "事件清單是可查證資料與規則式提示，不是因果判定；新聞標題關鍵字只供人工閱讀，不直接改寫模型機率。",
       "sources": [
         {

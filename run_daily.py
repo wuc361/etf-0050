@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 from data import load_market_data
 from features import build_features, adjusted_close, US_MARKET_TICKERS
-from model import fit_latest_model, save_report, evaluate_horizon, compare_models_walk_forward, prequential_model_selection_evaluation
+from model import fit_latest_model, save_report, evaluate_horizon, compare_models_walk_forward, prequential_model_selection_evaluation, select_model_features
 from news import collect_news
 from market_context import update_institutional_history, add_institutional_features, latest_institutional_features, build_market_briefing, sync_official_0050_latest, institutional_feature_status
 from evaluation import tradable_evaluation
@@ -159,11 +159,15 @@ def main():
     data = add_institutional_features(data, institutional_records)
     institutional_status = institutional_feature_status(
         institutional_records, trading_dates=data.index)
-    # Display-only until the coverage gate passes: latest_flow values are
-    # only injected below when matching f_twse_* columns exist in the model.
+    # Institutional flows are display/research only: the production model
+    # uses the 12 core features (model.CORE_FEATURES), so f_twse_* columns
+    # never enter training even after the coverage gate passes.  The gate
+    # status is still reported so the accumulated history stays auditable.
     latest_flow = latest_institutional_features(institutional_records, latest_taiwan_date)
     labeled = data.dropna(subset=["target_1d"]).copy()
-    features = [x for x in labeled.columns if x.startswith("f_")]
+    # Training-row accounting uses the production core feature set only;
+    # other f_* columns remain in `data` for display/research.
+    features = select_model_features(labeled)
     labeled = labeled.dropna(subset=features, how="all")
     if len(labeled) < 300:
         raise RuntimeError(f"Not enough labeled observations: {len(labeled)}")
@@ -404,7 +408,7 @@ def main():
         "explanation":{"model_interpretation":interpretation,"market_factors":factors,
                        "news":news,"market_briefing":market_briefing,
                        "summary":"交叉閱讀量化模型、前一個台灣交易日法人籌碼、前一個已完成美股交易時段及國內外新聞；新聞事件只作解釋參考，不直接改寫模型機率。市場恐慌規則獨立顯示，不隱藏改寫模型機率。"},
-        "model":{"name":selected_model,"probability_calibration":"sigmoid / purged chronological time-series folds","selection_method":model_comparison.get("method"),"selection_rule":model_comparison.get("selection_rule"),"probability_bounds":[0.01,0.99],"feature_count":len(feature_names),"training_rows":len(labeled)},
+        "model":{"name":selected_model,"probability_calibration":"sigmoid / purged chronological time-series folds","selection_method":model_comparison.get("method"),"selection_rule":model_comparison.get("selection_rule"),"probability_bounds":[0.01,0.99],"feature_count":len(feature_names),"features":list(feature_names),"feature_set":"core12 (model.CORE_FEATURES); other computed factors are display/research only","training_rows":len(labeled)},
         "data_source":"Yahoo Finance (unofficial; verify independently)",
         "reference_links":[
             {"name":"TWSE 臺灣證券交易所","url":"https://www.twse.com.tw/","purpose":"上市股票、三大法人與市場統計官方來源"},
@@ -421,14 +425,15 @@ def main():
             "尚未接入官方台灣交易日曆；目標交易日標籤為近似說明。",
             "美股主要市場特徵已按台灣開盤前可得的最近已完成美股交易時段對齊；其他市場時區及資料供應商延遲仍需持續監控。",
             "新聞僅為 RSS 標題關鍵字整理，尚未納入模型訓練或歷史回測；法人說明會及財報事件須有可回溯的歷史公告資料，才適合納入訓練。",
-            "TWSE法人資料回填目標250個交易日；歷史或覆蓋率未達門檻前僅顯示、不納入模型，避免缺值指標變成期間標記。",
+            "正式模型僅使用12個核心特徵（0050動能/波動/MA20乖離、SOX、NASDAQ、台積電ADR、VIX、美元兌台幣、加權指數、EWT）；其餘已計算因子（含法人、夜盤、成分股與技術指標）僅供顯示與研究，不入模。核心集於2026-12-11同窗口消融勝過77特徵集，但切換決策使用同一樣本外窗口，仍有選模偏誤，須以之後的即時前瞻窗口再驗證。",
+            "TWSE法人資料回填目標250個交易日；目前僅顯示與累積研究資料，不納入正式模型，避免缺值指標變成期間標記。",
             "正式模型以 prequential 方式選出：每一折只用更早折的表現選模，不用同一窗口選模後再報告贏家績效。",
             "標籤與報酬特徵使用配息/分割調整後價格；官方最新 bar 以 Yahoo 調整因子換算，Yahoo 尚未公布當日 Adj Close 時為近似值。",
             "close-to-close 與開盤跳空準確率包含盤前訊號無法取得的隔夜跳空；可交易評估以開盤進場、收盤出場並計入成本敏感度。",
             "美股市場摘要依紐約時間最後完成的常規交易時段判定；遇休市或資料供應商延遲時，會以實際資料日期顯示，不保證一定是前一個日曆日。",
             "2日及3日預測為獨立模型的累積方向分類，不是逐日價格路徑；期限越長，不確定性通常越高。",
             "多日回測已排除可能重疊的訓練標籤，但仍需持續檢驗模型穩定性。",
-            "台指期夜盤使用 TAIFEX 最新公開日報累積歷史；官方公開 API 非完整歷史查詢。夜盤特徵至少累積120個有效交易日後才納入模型，樣本不足時僅顯示行情，不調整模型機率。",
+            "台指期夜盤使用 TAIFEX 最新公開日報累積歷史；官方公開 API 非完整歷史查詢。夜盤資料目前僅顯示行情與累積研究樣本，不納入正式模型、不調整模型機率；未來須先證明樣本外增益才考慮入模。",
             "回測方向準確率不等同扣除交易成本後的投資報酬。"
         ]
     }

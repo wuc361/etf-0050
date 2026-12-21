@@ -18,6 +18,56 @@ from evaluation import calibration_report, wilson_interval
 # window that is then quoted as evidence (that selection inflates the report).
 PRODUCTION_MODEL = "Logistic Regression"
 
+# Production feature set: 12 pre-specified core features.
+#
+# A 2026-12-11 ablation on the same expanding-window OOS window
+# (2022-11-22..2026-12-10, n=981) found this core set beat the full
+# 77-feature set on target_1d (accuracy 0.689 vs 0.621, Brier 0.194 vs
+# 0.226) and on the opening-gap target, while open-to-close stayed ~50%
+# for both.  The core set was specified from the audit (0050 momentum /
+# volatility / MA20 gap + SOX, NASDAQ, TSM ADR, VIX, TWD FX, TWII, EWT),
+# not searched over subsets, but the switch decision still used that OOS
+# window, so it carries selection bias: treat the gap as evidence for
+# simplification, not as a guaranteed forward edge, and re-check on the
+# untouched forward window as live vintages accumulate.
+#
+# All other f_* columns (constituents, technicals, institutional flows,
+# TAIFEX night session, ...) are still computed and retained for display
+# and research, but they no longer enter any production model, evaluation
+# or candidate comparison.  Re-admitting a feature requires it to prove
+# out-of-sample value first; do not silently widen this tuple.
+CORE_FEATURES = (
+    "f_0050_TW_ret1",
+    "f_0050_TW_ret5",
+    "f_0050_volatility20",
+    "f_0050_ma20_gap",
+    "f_SOX_ret1",
+    "f_SOX_ret5",
+    "f_IXIC_ret1",
+    "f_TSM_ret1",
+    "f_VIX_ret1",
+    "f_TWD_X_ret1",
+    "f_TWII_ret1",
+    "f_EWT_ret1",
+)
+
+# Backwards-readable alias: the model feature set IS the core set.
+MODEL_FEATURES = CORE_FEATURES
+
+
+def select_model_features(data):
+    """Return the production feature list, failing loudly if any is absent.
+
+    Silently training on a subset (e.g. because a ticker download failed
+    and its column vanished) would change the model without anyone
+    noticing, so a missing core feature is an error, not a fallback.
+    """
+    columns = list(getattr(data, "columns", data))
+    missing = [name for name in CORE_FEATURES if name not in columns]
+    if missing:
+        raise ValueError(f"核心特徵缺失，拒絕以子集訓練模型：{missing}")
+    return list(CORE_FEATURES)
+
 OUT = Path("artifacts")
 OUT.mkdir(exist_ok=True)
 
@@ -91,7 +141,7 @@ def _horizon_from_target(target_col):
 
 def fit_latest_model(data, target_col="target", model_name="Logistic Regression"):
     df = data.dropna(subset=[target_col]).copy()
-    features = [c for c in df.columns if c.startswith("f_")]
+    features = select_model_features(df)
     model = _make_model(
         model_name, n_splits=5, horizon=_horizon_from_target(target_col),
         n_samples=len(df)).fit(df[features], df[target_col].astype(int))
@@ -106,7 +156,7 @@ def save_report(report, predictions):
 def evaluate_horizon(data, target_col, horizon=1, test_window=40, min_train=250, model_name="Logistic Regression"):
     """Purged expanding-window evaluation for one cumulative forecast horizon."""
     df = data.dropna(subset=[target_col]).copy()
-    features = [c for c in df.columns if c.startswith("f_")]
+    features = select_model_features(df)
     df = df.dropna(subset=features, how="all")
     if len(df) < min_train + 20:
         raise ValueError(f"{target_col} 有效資料不足：{len(df)} 筆")
@@ -180,6 +230,8 @@ def evaluate_horizon(data, target_col, horizon=1, test_window=40, min_train=250,
         "date_start": str(pred["date"].iloc[0]),
         "date_end": str(pred["date"].iloc[-1]),
         "model_name": model_name,
+        "feature_count": len(features),
+        "features": features,
     }
     return report, pred
 
@@ -187,7 +239,7 @@ def evaluate_horizon(data, target_col, horizon=1, test_window=40, min_train=250,
 def compare_models_walk_forward(data, target_col="target_1d", test_window=40, min_train=250):
     """Compare calibrated candidates on identical expanding-window out-of-sample folds."""
     df = data.dropna(subset=[target_col]).copy()
-    features = [col for col in df.columns if col.startswith("f_")]
+    features = select_model_features(df)
     df = df.dropna(subset=features, how="all")
     if len(df) < min_train + 20:
         return {"status": "insufficient_data", "models": [], "selected_model": "Logistic Regression"}
@@ -238,7 +290,8 @@ def compare_models_walk_forward(data, target_col="target_1d", test_window=40, mi
                 "candidate OOS results are exploratory and were not used to "
                 "select the production model on this window"),
             "selected_model": PRODUCTION_MODEL,
-            "production_model": PRODUCTION_MODEL, "models": reports}
+            "production_model": PRODUCTION_MODEL, "models": reports,
+            "feature_count": len(features), "features": features}
 
 
 def _select_from_past(reports):
@@ -263,7 +316,7 @@ def prequential_model_selection_evaluation(data, target_col="target_1d", horizon
     observed folds, which is legitimate for the next, unseen session.
     """
     df = data.dropna(subset=[target_col]).copy()
-    features = [col for col in df.columns if col.startswith("f_")]
+    features = select_model_features(df)
     df = df.dropna(subset=features, how="all")
     if len(df) < min_train + 20:
         raise ValueError(f"{target_col} 有效資料不足：{len(df)} 筆")
@@ -366,5 +419,7 @@ def prequential_model_selection_evaluation(data, target_col="target_1d", horizon
         "selection_counts": selection_counts,
         "selected_model_for_live": _select_from_past(candidate_reports),
         "candidate_models_exploratory": candidate_reports,
+        "feature_count": len(features),
+        "features": features,
     }
     return report, pred

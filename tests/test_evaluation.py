@@ -16,7 +16,8 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from evaluation import calibration_report, tradable_evaluation, wilson_interval
 from features import build_features
 from market_context import add_institutional_features, institutional_feature_status
-from model import purged_time_series_splits
+from model import (CORE_FEATURES, evaluate_horizon,
+                   purged_time_series_splits, select_model_features)
 from run_daily import build_next_session_row_with_metadata
 
 
@@ -98,11 +99,13 @@ class TestInstitutionalGate(unittest.TestCase):
         status = institutional_feature_status(records, trading_dates=data.index)
         self.assertFalse(status["in_model"])
 
-    def test_long_history_enters_model(self):
+    def test_long_history_columns_built_but_not_in_core_model(self):
         records, dates = self._records(260)
         data = pd.DataFrame(index=dates)
         out = add_institutional_features(data.copy(), records)
         self.assertIn("f_twse_total_net_100m", out.columns)
+        # Built for display/research only; production model is core12.
+        self.assertNotIn("f_twse_total_net_100m", CORE_FEATURES)
         # Shifted: first row has no prior-day value.
         self.assertTrue(pd.isna(out["f_twse_total_net_100m"].iloc[0]))
 
@@ -149,6 +152,62 @@ class TestCalibrationAndPurge(unittest.TestCase):
         splits = purged_time_series_splits(400, n_splits=3, purge=2)
         for train_idx, valid_idx in splits:
             self.assertLess(train_idx.max(), valid_idx.min() - 2)
+
+
+class TestCoreFeatureSet(unittest.TestCase):
+    EXPECTED = [
+        "f_0050_TW_ret1", "f_0050_TW_ret5", "f_0050_volatility20",
+        "f_0050_ma20_gap", "f_SOX_ret1", "f_SOX_ret5", "f_IXIC_ret1",
+        "f_TSM_ret1", "f_VIX_ret1", "f_TWD_X_ret1", "f_TWII_ret1",
+        "f_EWT_ret1",
+    ]
+
+    def test_core_set_is_exactly_the_12_pre_specified_features(self):
+        self.assertEqual(list(CORE_FEATURES), self.EXPECTED)
+
+    def test_extra_factors_are_ignored_not_trained_on(self):
+        columns = self.EXPECTED + ["f_2330_TW_ret1", "f_twse_total_net_100m",
+                                   "f_0050_rsi14", "f_taifex_night_ret"]
+        self.assertEqual(select_model_features(columns), self.EXPECTED)
+
+    def test_missing_core_feature_fails_loudly(self):
+        columns = [c for c in self.EXPECTED if c != "f_SOX_ret1"]
+        with self.assertRaises(ValueError):
+            select_model_features(columns)
+
+    def test_evaluation_reports_core12_despite_extra_columns(self):
+        rng = np.random.default_rng(7)
+        n = 340
+        dates = pd.bdate_range("2024-01-01", periods=n)
+        data = pd.DataFrame(
+            {name: rng.normal(0, 0.01, n) for name in self.EXPECTED},
+            index=dates)
+        # A perfectly predictive non-core column must not enter the model.
+        data["target_1d"] = (data["f_SOX_ret1"] > 0).astype(float)
+        data["f_leak_perfect"] = data["target_1d"]
+        data["ret_open_to_close"] = rng.normal(0, 0.01, n)
+        data["ret_close_to_close"] = rng.normal(0, 0.01, n)
+        data["ret_gap"] = rng.normal(0, 0.01, n)
+        report, _ = evaluate_horizon(data, "target_1d", horizon=1,
+                                     test_window=40, min_train=250)
+        self.assertEqual(report["feature_count"], 12)
+        self.assertEqual(report["features"], self.EXPECTED)
+
+    def test_feature_pipeline_still_builds_core_and_research_factors(self):
+        dates = pd.bdate_range("2026-01-05", periods=40)
+        rng = np.random.default_rng(3)
+        raw = {}
+        for ticker in ("0050.TW", "^SOX", "^IXIC", "TSM", "^VIX",
+                       "TWD=X", "^TWII", "EWT", "2330.TW"):
+            close = 100 * np.cumprod(1 + rng.normal(0, 0.01, len(dates)))
+            raw[ticker] = _frame(dates, close)
+        out = build_features(raw)
+        for name in self.EXPECTED:
+            self.assertIn(name, out.columns)
+        # Non-core factors are retained for display/research.
+        self.assertIn("f_2330_TW_ret1", out.columns)
+        self.assertIn("f_0050_rsi14", out.columns)
+        self.assertEqual(select_model_features(out), self.EXPECTED)
 
 
 if __name__ == "__main__":

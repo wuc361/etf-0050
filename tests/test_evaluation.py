@@ -106,6 +106,11 @@ class TestInstitutionalGate(unittest.TestCase):
         self.assertIn("f_twse_total_net_100m", out.columns)
         # Built for display/research only; production model is core12.
         self.assertNotIn("f_twse_total_net_100m", CORE_FEATURES)
+        # Status must not claim institutional features are in the model
+        # just because the history/coverage gate passed.
+        status = institutional_feature_status(records, trading_dates=dates)
+        self.assertTrue(status["gate_passed"])
+        self.assertFalse(status["in_model"])
         # Shifted: first row has no prior-day value.
         self.assertTrue(pd.isna(out["f_twse_total_net_100m"].iloc[0]))
 

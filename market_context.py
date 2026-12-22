@@ -52,13 +52,20 @@ def institutional_feature_status(records, trading_dates=None,
                     if window else 0.0)
     enough = len(valid_dates) >= min_history and (
         coverage is None or coverage >= min_coverage)
+    # Passing the history/coverage gate only means the research columns may
+    # be built.  The production model is the 12 core features
+    # (model.CORE_FEATURES); institutional flows are display/research only
+    # and never enter it, so ``in_model`` stays False regardless of the gate.
     return {
         "valid_sessions": len(valid_dates),
         "min_history_sessions": min_history,
         "coverage_last_window": coverage,
         "min_coverage": min_coverage,
-        "in_model": bool(enough),
-        "reason": ("history and coverage thresholds met" if enough else
+        "gate_passed": bool(enough),
+        "in_model": False,
+        "reason": ("history and coverage thresholds met; research columns "
+                   "built, but institutional features are not in the "
+                   "production core-12 model" if enough else
                    "insufficient institutional history/coverage; display only, not in model"),
     }
 
@@ -214,7 +221,7 @@ def add_institutional_features(data, records, min_history=MIN_INSTITUTIONAL_HIST
     status = institutional_feature_status(
         records, trading_dates=data.index, min_history=min_history)
     data.attrs["institutional_feature_status"] = status
-    if not records or not status["in_model"]:
+    if not records or not status["gate_passed"]:
         return data
     frame = pd.DataFrame(records)
     frame["date"] = pd.to_datetime(frame["date"])
